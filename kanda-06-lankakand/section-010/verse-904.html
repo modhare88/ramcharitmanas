@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Laṅkākāṇḍa Chhand (after Dohā 82) — Rāmcharitmānas: “सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Laṅkākāṇḍa Chhand (after Dohā 82) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Lankakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">लंकाकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 10</a><span>&rsaquo;</span>
+  <span class="here">Laṅkākāṇḍa Chhand (after Dohā 82)</span>
+</div>
+<h1>Laṅkākāṇḍa Chhand (after Dohā 82)</h1>
+<p class="meta">Lankakand &middot; लंकाकाण्ड &middot; Chhand (stanza)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">शिवः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Śiva (narrating to Pārvatī)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही।<br>पर्यो बीर बिकल उठाव दसमुख अतुल बल महिमा रही॥<br>ब्रह्मांड भवन बिराज जाकें एक सिर जिमि रज कनी।<br>तेहि चह उठावन मूढ़ रावन जान नहिं त्रिभुअन धनी॥</div>
+  <div class="verse-iast">so brahma datta pracaṃḍa sakti anaṃta ura lāgī sahī.<br>paryo bīra bikala uṭhāva dasamukha atula bala mahimā rahī..<br>brahmāṃḍa bhavana birāja jākeṃ eka sira jimi raja kanī.<br>tehi caha uṭhāvana mūḍha़ rāvana jāna nahiṃ tribhuana dhanī..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही ।<br>पर्यो बीर बिकल उठाव दसमुख अतुल बल महिमा रही॥<br>ब्रह्मांड भवन बिराज जाकें एक सिर जिमि रज कनी ।<br>तेहि चह उठावन मूढ़ रावन जान नहिं त्रिभुअन धनी॥</div><div class="vig-iast">so brahma datta pracaṃḍa sakti anaṃta ura lāgī sahī .<br>paryo bīra bikala uṭhāva dasamukha atula bala mahimā rahī..<br>brahmāṃḍa bhavana birāja jākeṃ eka sira jimi raja kanī .<br>tehi caha uṭhāvana mūḍha़ rāvana jāna nahiṃ tribhuana dhanī..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही पर्यो बीर बिकल उठाव दसमुख अतुल बल महिमा रही । ब्रह्मांड भवन बिराज जाकें एक सिर जिमि रज कनी तेहि उठावन चह मूढ़ रावन जान नहिं त्रिभुअन धनी ।</div><div class="vig-iast">so brahma datta pracaṇḍa sakti ananta ura lāgī sahī paryo bīra bikala uṭhāva dasamukha atula bala mahimā rahī । brahmāṇḍa bhavana birāja jākeṃ eka sira jimi raja kanī tehi uṭhāvana caha mūḍha़ rāvana jāna nahiṃ tribhuana dhanī ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>That Brahmā-given mighty śakti truly struck the boundless One&#x27;s breast; the hero fell, bewildered — the Ten-faced One tried to lift him, his unequalled strength&#x27;s glory gone. He in whose single hair-tip the universe&#x27;s mansion shines like a dust mote — him the fool Rāvaṇa tried to lift, knowing not the Lord of the three worlds.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ती ब्रह्मदत्त प्रचंड शक्ती खरोखर अनंताच्या छातीवर आदळली; वीर पडला, गोंधळलेला — दशमुखाने त्याला उचलण्याचा प्रयत्न केला, त्याच्या अतुल बलाची महिमा गेली. ज्याच्या एका केसाच्या टोकात ब्रह्मांडाचे भवन धुळीच्या कणासारखे शोभते — त्याला मूर्ख रावणाने उचलण्याचा प्रयत्न केला, त्रिभुवनाच्या धन्याला न ओळखता.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सो</span>
+    <span class="word-iast">so</span>
+  </div>
+  <div><span class="word-grammar">demonstrative; that</span></div>
+  
+  <p class="word-meaning lang-en">that</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती</p>
+  <div class="word-usage">
+    <div class="deva">सो ब्रह्म।</div>
+    <div class="usage-iast">so brahma.</div>
+    <div class="usage-meaning lang-en">That, Brahmā&#x27;s.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती, ब्रह्माची.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्म</span>
+    <span class="word-iast">brahma</span>
+  </div>
+  <div><span class="word-grammar">proper noun; Brahmā</span></div>
+  
+  <p class="word-meaning lang-en">Brahmā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मा</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्म दत्त।</div>
+    <div class="usage-iast">brahma datta.</div>
+    <div class="usage-meaning lang-en">Brahmā-given.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मदत्त.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दत्त</span>
+    <span class="word-iast">datta</span>
+  </div>
+  <div><span class="word-grammar">past participle; &#x27;given&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">given</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दत्त</p>
+  <div class="word-usage">
+    <div class="deva">दत्त प्रचंड।</div>
+    <div class="usage-iast">datta pracaṃṛa.</div>
+    <div class="usage-meaning lang-en">Given, mighty.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दत्त, प्रचंड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रचंड</span>
+    <span class="word-iast">pracaṃṛa</span>
+  </div>
+  <div><span class="word-grammar">adjective; mighty</span></div>
+  
+  <p class="word-meaning lang-en">mighty</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रचंड</p>
+  <div class="word-usage">
+    <div class="deva">प्रचंड सक्ति।</div>
+    <div class="usage-iast">pracaṃṛa sakti.</div>
+    <div class="usage-meaning lang-en">The mighty śakti.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रचंड शक्ती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सक्ति</span>
+    <span class="word-iast">sakti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit शक्तिः); śakti</span></div>
+  
+  <p class="word-meaning lang-en">śakti</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शक्ती</p>
+  <div class="word-usage">
+    <div class="deva">सक्ति अनंत।</div>
+    <div class="usage-iast">sakti anaṃta.</div>
+    <div class="usage-meaning lang-en">The śakti, the boundless One&#x27;s.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शक्ती, अनंताच्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनंत</span>
+    <span class="word-iast">anaṃta</span>
+  </div>
+  <div><span class="word-grammar">adjective; boundless</span></div>
+  
+  <p class="word-meaning lang-en">boundless</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंत</p>
+  <div class="word-usage">
+    <div class="deva">अनंत उर।</div>
+    <div class="usage-iast">anaṃta ura.</div>
+    <div class="usage-meaning lang-en">The boundless One&#x27;s breast.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनंताची छाती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उर</span>
+    <span class="word-iast">ura</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit उरः); breast</span></div>
+  
+  <p class="word-meaning lang-en">breast</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>छाती</p>
+  <div class="word-usage">
+    <div class="deva">उर लागी।</div>
+    <div class="usage-iast">ura lāgī.</div>
+    <div class="usage-meaning lang-en">It struck his breast.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती छातीवर आदळली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लागी</span>
+    <span class="word-iast">lāgī</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;struck&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">struck</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आदळली</p>
+  <div class="word-usage">
+    <div class="deva">लागी सही।</div>
+    <div class="usage-iast">lāgī sahī.</div>
+    <div class="usage-meaning lang-en">It truly struck.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती खरोखर आदळली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सही</span>
+    <span class="word-iast">sahī</span>
+  </div>
+  <div><span class="word-grammar">adverb; truly</span></div>
+  
+  <p class="word-meaning lang-en">truly</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर</p>
+  <div class="word-usage">
+    <div class="deva">सही पर्यो।</div>
+    <div class="usage-iast">sahī paryo.</div>
+    <div class="usage-meaning lang-en">Truly, he fell.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खरोखर, तो पडला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पर्यो</span>
+    <span class="word-iast">paryo</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;fell&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">fell</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पडला</p>
+  <div class="word-usage">
+    <div class="deva">पर्यो बीर।</div>
+    <div class="usage-iast">paryo bīra.</div>
+    <div class="usage-meaning lang-en">The hero fell.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर पडला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बीर</span>
+    <span class="word-iast">bīra</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit वीरः); hero</span></div>
+  
+  <p class="word-meaning lang-en">hero</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर</p>
+  <div class="word-usage">
+    <div class="deva">बीर बिकल।</div>
+    <div class="usage-iast">bīra bikala.</div>
+    <div class="usage-meaning lang-en">The hero, bewildered.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वीर, गोंधळलेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिकल</span>
+    <span class="word-iast">bikala</span>
+  </div>
+  <div><span class="word-grammar">adjective; bewildered</span></div>
+  
+  <p class="word-meaning lang-en">bewildered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोंधळलेला</p>
+  <div class="word-usage">
+    <div class="deva">बिकल उठाव।</div>
+    <div class="usage-iast">bikala uṭhāva.</div>
+    <div class="usage-meaning lang-en">Bewildered, to lift.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गोंधळलेला, उचलायला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उठाव</span>
+    <span class="word-iast">uṭhāva</span>
+  </div>
+  <div><span class="word-grammar">infinitive; &#x27;to lift&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">to lift</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचलायला</p>
+  <div class="word-usage">
+    <div class="deva">उठाव दसमुख।</div>
+    <div class="usage-iast">uṭhāva dasamukha.</div>
+    <div class="usage-meaning lang-en">To lift, the Ten-faced One.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचलायला, दशमुख.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दसमुख</span>
+    <span class="word-iast">dasamukha</span>
+  </div>
+  <div><span class="word-grammar">compound; Ten-faced One</span></div>
+  
+  <p class="word-meaning lang-en">Ten-faced One</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दशमुख</p>
+  <div class="word-usage">
+    <div class="deva">दसमुख अतुल।</div>
+    <div class="usage-iast">dasamukha atula.</div>
+    <div class="usage-meaning lang-en">The Ten-faced One, unequalled.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दशमुख, अतुल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अतुल</span>
+    <span class="word-iast">atula</span>
+  </div>
+  <div><span class="word-grammar">adjective; unequalled</span></div>
+  
+  <p class="word-meaning lang-en">unequalled</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतुल</p>
+  <div class="word-usage">
+    <div class="deva">अतुल बल।</div>
+    <div class="usage-iast">atula bala.</div>
+    <div class="usage-meaning lang-en">Unequalled strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अतुल बल.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बल</span>
+    <span class="word-iast">bala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit बलम्); strength</span></div>
+  
+  <p class="word-meaning lang-en">strength</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बल</p>
+  <div class="word-usage">
+    <div class="deva">बल महिमा।</div>
+    <div class="usage-iast">bala mahimā.</div>
+    <div class="usage-meaning lang-en">Strength&#x27;s glory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बलाची महिमा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महिमा</span>
+    <span class="word-iast">mahimā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit महिमा); glory</span></div>
+  
+  <p class="word-meaning lang-en">glory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महिमा</p>
+  <div class="word-usage">
+    <div class="deva">महिमा रही।</div>
+    <div class="usage-iast">mahimā rahī.</div>
+    <div class="usage-meaning lang-en">The glory remained.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>महिमा राहिली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रही</span>
+    <span class="word-iast">rahī</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;remained&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">remained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राहिली</p>
+  <div class="word-usage">
+    <div class="deva">रही ब्रह्मांड।</div>
+    <div class="usage-iast">rahī brahmāṃṛa.</div>
+    <div class="usage-meaning lang-en">It remained, the universe.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ती राहिली, ब्रह्मांड.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ब्रह्मांड</span>
+    <span class="word-iast">brahmāṃṛa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit ब्रह्माण्डम्); universe</span></div>
+  
+  <p class="word-meaning lang-en">universe</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मांड</p>
+  <div class="word-usage">
+    <div class="deva">ब्रह्मांड भवन।</div>
+    <div class="usage-iast">brahmāṃṛa bhavana.</div>
+    <div class="usage-meaning lang-en">The universe&#x27;s mansion.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ब्रह्मांडाचे भवन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भवन</span>
+    <span class="word-iast">bhavana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit भवनम्); mansion</span></div>
+  
+  <p class="word-meaning lang-en">mansion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवन</p>
+  <div class="word-usage">
+    <div class="deva">भवन बिराज।</div>
+    <div class="usage-iast">bhavana birāja.</div>
+    <div class="usage-meaning lang-en">The mansion shines.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भवन शोभते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिराज</span>
+    <span class="word-iast">birāja</span>
+  </div>
+  <div><span class="word-grammar">present; &#x27;shines&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">shines</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोभते</p>
+  <div class="word-usage">
+    <div class="deva">बिराज जाकें।</div>
+    <div class="usage-iast">birāja jākeṃ.</div>
+    <div class="usage-meaning lang-en">It shines, in whose.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते शोभते, ज्याच्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाकें</span>
+    <span class="word-iast">jākeṃ</span>
+  </div>
+  <div><span class="word-grammar">relative; in whose</span></div>
+  
+  <p class="word-meaning lang-en">in whose</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्या</p>
+  <div class="word-usage">
+    <div class="deva">जाकें एक।</div>
+    <div class="usage-iast">jākeṃ eka.</div>
+    <div class="usage-meaning lang-en">In whose single.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ज्याच्या एका.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">एक</span>
+    <span class="word-iast">eka</span>
+  </div>
+  <div><span class="word-grammar">numeral; single</span></div>
+  
+  <p class="word-meaning lang-en">single</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एका</p>
+  <div class="word-usage">
+    <div class="deva">एक सिर।</div>
+    <div class="usage-iast">eka sira.</div>
+    <div class="usage-meaning lang-en">A single hair-tip.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>एका केसाच्या टोकात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सिर</span>
+    <span class="word-iast">sira</span>
+  </div>
+  <div><span class="word-grammar">noun; hair-tip</span></div>
+  
+  <p class="word-meaning lang-en">hair-tip</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केसाचे टोक</p>
+  <div class="word-usage">
+    <div class="deva">सिर जिमि।</div>
+    <div class="usage-iast">sira jimi.</div>
+    <div class="usage-meaning lang-en">Hair-tip, like.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केसाचे टोक, सारखे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जिमि</span>
+    <span class="word-iast">jimi</span>
+  </div>
+  <div><span class="word-grammar">conjunction; like</span></div>
+  
+  <p class="word-meaning lang-en">like</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सारखे</p>
+  <div class="word-usage">
+    <div class="deva">जिमि रज।</div>
+    <div class="usage-iast">jimi raja.</div>
+    <div class="usage-meaning lang-en">Like dust.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धुळीसारखे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रज</span>
+    <span class="word-iast">raja</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit रजः); dust</span></div>
+  
+  <p class="word-meaning lang-en">dust</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धूळ</p>
+  <div class="word-usage">
+    <div class="deva">रज कनी।</div>
+    <div class="usage-iast">raja kanī.</div>
+    <div class="usage-meaning lang-en">A dust mote.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धुळीचा कण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कनी</span>
+    <span class="word-iast">kanī</span>
+  </div>
+  <div><span class="word-grammar">noun; mote</span></div>
+  
+  <p class="word-meaning lang-en">mote</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कण</p>
+  <div class="word-usage">
+    <div class="deva">कनी तेहि।</div>
+    <div class="usage-iast">kanī tehi.</div>
+    <div class="usage-meaning lang-en">Mote, him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कण, त्याला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तेहि</span>
+    <span class="word-iast">tehi</span>
+  </div>
+  <div><span class="word-grammar">pronoun; him</span></div>
+  
+  <p class="word-meaning lang-en">him</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला</p>
+  <div class="word-usage">
+    <div class="deva">तेहि चह।</div>
+    <div class="usage-iast">tehi caha.</div>
+    <div class="usage-meaning lang-en">Him, he tried.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला, त्याने प्रयत्न केला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चह</span>
+    <span class="word-iast">caha</span>
+  </div>
+  <div><span class="word-grammar">present; &#x27;tried&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">tried</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रयत्न केला</p>
+  <div class="word-usage">
+    <div class="deva">चह उठावन।</div>
+    <div class="usage-iast">caha uṭhāvana.</div>
+    <div class="usage-meaning lang-en">He tried to lift.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने उचलण्याचा प्रयत्न केला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उठावन</span>
+    <span class="word-iast">uṭhāvana</span>
+  </div>
+  <div><span class="word-grammar">infinitive; &#x27;to lift&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">to lift</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचलायला</p>
+  <div class="word-usage">
+    <div class="deva">उठावन मूढ़।</div>
+    <div class="usage-iast">uṭhāvana mūṛha.</div>
+    <div class="usage-meaning lang-en">To lift, the fool.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उचलायला, मूर्ख.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मूढ़</span>
+    <span class="word-iast">mūṛha</span>
+  </div>
+  <div><span class="word-grammar">adjective; fool</span></div>
+  
+  <p class="word-meaning lang-en">fool</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूर्ख</p>
+  <div class="word-usage">
+    <div class="deva">मूढ़ रावन।</div>
+    <div class="usage-iast">mūṛha rāvana.</div>
+    <div class="usage-meaning lang-en">The fool Rāvaṇa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मूर्ख रावण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रावन</span>
+    <span class="word-iast">rāvana</span>
+  </div>
+  <div><span class="word-grammar">proper noun; Rāvaṇa</span></div>
+  
+  <p class="word-meaning lang-en">Rāvaṇa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावण</p>
+  <div class="word-usage">
+    <div class="deva">रावन जान।</div>
+    <div class="usage-iast">rāvana jāna.</div>
+    <div class="usage-meaning lang-en">Rāvaṇa, knowing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रावण, ओळखत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जान</span>
+    <span class="word-iast">jāna</span>
+  </div>
+  <div><span class="word-grammar">present participle; &#x27;knowing&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">knowing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओळखत</p>
+  <div class="word-usage">
+    <div class="deva">जान नहिं।</div>
+    <div class="usage-iast">jāna nahiṃ.</div>
+    <div class="usage-meaning lang-en">Not knowing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>न ओळखता.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नहिं</span>
+    <span class="word-iast">nahiṃ</span>
+  </div>
+  <div><span class="word-grammar">negative; not</span></div>
+  
+  <p class="word-meaning lang-en">not</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>न</p>
+  <div class="word-usage">
+    <div class="deva">नहिं त्रिभुअन।</div>
+    <div class="usage-iast">nahiṃ tribhuana.</div>
+    <div class="usage-meaning lang-en">Not, of the three worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>न, त्रिभुवनाच्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">त्रिभुअन</span>
+    <span class="word-iast">tribhuana</span>
+  </div>
+  <div><span class="word-grammar">compound; three worlds</span></div>
+  
+  <p class="word-meaning lang-en">three worlds</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिभुवन</p>
+  <div class="word-usage">
+    <div class="deva">त्रिभुअन धनी।</div>
+    <div class="usage-iast">tribhuana dhanī.</div>
+    <div class="usage-meaning lang-en">The Lord of the three worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्रिभुवनाचा धनी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धनी</span>
+    <span class="word-iast">dhanī</span>
+  </div>
+  <div><span class="word-grammar">noun; Lord</span></div>
+  
+  <p class="word-meaning lang-en">Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनी</p>
+  <div class="word-usage">
+    <div class="deva">धनी सो।</div>
+    <div class="usage-iast">dhanī so.</div>
+    <div class="usage-meaning lang-en">The Lord, that.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनी, तो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही — &#x27;that Brahmā-given mighty śakti truly struck the boundless One&#x27;s breast&#x27;: अनंत उर — &#x27;the boundless One&#x27;s breast.&#x27; पर्यो बीर बिकल उठाव दसमुख अतुल बल महिमा रही — &#x27;the hero fell, bewildered — the Ten-faced One tried to lift him, his unequalled strength&#x27;s glory gone&#x27;: the irony — उठाव. ब्रह्मांड भवन बिराज जाकें एक सिर जिमि रज कनी — &#x27;he in whose single hair-tip the universe&#x27;s mansion shines like a dust mote&#x27;: रज कनी — &#x27;a dust mote.&#x27; तेहि चह उठावन मूढ़ रावन जान नहिं त्रिभुअन धनी — &#x27;him the fool Rāvaṇa tried to lift, knowing not the Lord of the three worlds&#x27;: मूढ़ — &#x27;fool.&#x27; Tulsī&#x27;s chhand: the lifting — the dust.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही — &#x27;ती ब्रह्मदत्त प्रचंड शक्ती खरोखर अनंताच्या छातीवर आदळली&#x27;: अनंत उर — &#x27;अनंताची छाती.&#x27; पर्यो बीर बिकल उठाव दसमुख अतुल बल महिमा रही — &#x27;वीर पडला, गोंधळलेला — दशमुखाने त्याला उचलण्याचा प्रयत्न केला, त्याच्या अतुल बलाची महिमा गेली&#x27;: विडंबना — उठाव. ब्रह्मांड भवन बिराज जाकें एक सिर जिमि रज कनी — &#x27;ज्याच्या एका केसाच्या टोकात ब्रह्मांडाचे भवन धुळीच्या कणासारखे शोभते&#x27;: रज कनी — &#x27;धुळीचा कण.&#x27; तेहि चह उठावन मूढ़ रावन जान नहिं त्रिभुअन धनी — &#x27;त्याला मूर्ख रावणाने उचलण्याचा प्रयत्न केला, त्रिभुवनाच्या धन्याला न ओळखता&#x27;: मूढ़ — &#x27;मूर्ख.&#x27; तुलसींचा छंद: उचलणे — धूळ.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>The ṭīkā bows to जाकें एक सिर जिमि रज कनी: &#x27;in whose SINGLE HAIR-TIP like a DUST MOTE&#x27; — ब्रह्मांड भवन बिराज — the universe&#x27;s mansion shines. The fool, the ṭīkā notes, tried to lift him — मूढ़ रावन उठावन.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टीका जाकें एक सिर जिमि रज कनी समोर नतमस्तक होते: &#x27;ज्याच्या एका केसाच्या टोकात धुळीच्या कणासारखे&#x27; — ब्रह्मांड भवन बिराज — ब्रह्मांडाचे भवन शोभते. मूर्खाने, टीका नोंदवते, त्याला उचलण्याचा प्रयत्न केला — मूढ़ रावन उठावन.</p></div></div>
+
+<div class="pagenav"><a href="verse-903.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Laṅkākāṇḍa Chaupaī (after Dohā 82)</div></a><a class="next" href="verse-905.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Laṅkākāṇḍa Dohā 83</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

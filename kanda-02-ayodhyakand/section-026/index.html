@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Section 26 — Ayodhyakand</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="lang-en">Section 26</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 26</span></span>
+</div>
+<h1><span class="lang-en">Section 26: The Queens&#x27; Night: Kausalyā&#x27;s Absolution and Janaka&#x27;s Praise</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 26: राण्यांची रात्र: कौसल्येची मुक्ती आणि जनकाची प्रशंसा</span></h1>
+<p class="meta"><span class="bl-en lang-en">Ayodhyakand &middot; 100 verses</span><span class="bl-mr lang-mr">अयोध्याकाण्ड · 100 पदे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Verses 2501–2600: Vasiṣṭha sends honoured gifts and the camp keeps the forest&#x27;s ritual round; the two hosts confess one longing — to dwell in the forest with Sītā-Rāma rather than return home, counting fourteen years as moments. The queens meet at night: Sunayanā accuses crooked fate (&#x27;splitting milk-foam with a thunderbolt&#x27;s edge&#x27;); Sumitrā and Kausalyā answer with karma&#x27;s theodicy — no one&#x27;s fault, the Lord&#x27;s command borne like a crown. Under Rāma&#x27;s oath Kausalyā absolves Bharata, cataloguing his virtues, and entrusts Sunayanā with her anxious scheme for him; Janaka clasps Sītā, praises her tapas sanctifying both clans, and begins his great hymn to Bharata&#x27;s inexpressible glory — before which gods, poets and sages fall silent.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>चरणे 2501–2600: वसिष्ठ आदराची भेटी पाठवतात आणि छावणी वनाचा विधीक्रम पाळते; दोन्ही समाज एकच इच्छा कबूल करतात — घरी परतण्यापेक्षा सीता-रामासोबत वनात राहणे, चौदा वर्षे क्षणांसारखी मोजून. राण्या रात्री भेटतात: सुनयना वाकड्या दैवावर आरोप करते (&#x27;दुधाचा फेस वज्राच्या धारेने फोडणारे&#x27;); सुमित्रा आणि कौसल्या कर्माच्या ईश्वरमीमांसेने उत्तर देतात — कोणाचाही दोष नाही, प्रभूची आज्ञा मुकुटासारखी वाहिली. रामाच्या शपथेखाली कौसल्या भरताला मुक्त करते, त्याच्या सद्गुणांची सूची करून, आणि सुनयनाकडे त्याच्यासाठीची चिंताग्रस्त योजना सोपवते; जनक सीतेला आलिंगन देतो, दोन्ही कुळे पवित्र करणाऱ्या तिच्या तपाची प्रशंसा करतो, आणि भरताच्या अवर्णनीय गौरवाचे महान स्तोत्र सुरू करतो — ज्यापुढे देव, कवी आणि मुनी मौन होतात.</p></div>
+<form class="goto" data-pat="verse-{k}.html" data-min="2501" data-max="2600"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="2501" max="2600" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="verse-2501.html">
+  <span class="verse-num">2501</span>
+  <span><span class="deva verse-first">सकल सोक-सङ्कुल नर नारी । सेा बासर बीतेउ बिनु बारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2502.html">
+  <span class="verse-num">2502</span>
+  <span><span class="deva verse-first">पसु-खग-मृगन्हन कीन्ह अहारू । प्रिय परिजन कर कवन बिचारू ॥४॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2503.html">
+  <span class="verse-num">2503</span>
+  <span><span class="deva verse-first">दोउ समाज निमिराज रघु-राज नहाने प्रात ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2504.html">
+  <span class="verse-num">2504</span>
+  <span><span class="deva verse-first">जे महिसुर दसरथ पुर बासी । जे मिथिलापति नगर निवासी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2505.html">
+  <span class="verse-num">2505</span>
+  <span><span class="deva verse-first">हंसबंस गुरु जनक पुरोधा । जिन्ह जग मग परमारथ साधा ॥१॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2506.html">
+  <span class="verse-num">2506</span>
+  <span><span class="deva verse-first">लगे कहन उपदेस अनेका । सहित धरम नय बिरति बिबेका ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2507.html">
+  <span class="verse-num">2507</span>
+  <span><span class="deva verse-first">कासिक कहि कहि कथा पुरानी । समुझाई सब सभा सुबानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2508.html">
+  <span class="verse-num">2508</span>
+  <span><span class="deva verse-first">तब रघुनाथ कौसिकहि कहेऊ । नाथ कालि जल बिनु सब रहेऊ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2509.html">
+  <span class="verse-num">2509</span>
+  <span><span class="deva verse-first">मुनि कह उचित कहत रघुराई। गयउ बीति दिन पहर अढ़ाई ॥३॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2510.html">
+  <span class="verse-num">2510</span>
+  <span><span class="deva verse-first">रिषि रुख लखि कह तिरहुति राजू । इहाँ उचित नहिँ असन अनाजू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2511.html">
+  <span class="verse-num">2511</span>
+  <span><span class="deva verse-first">कहा भूप भल सबहि सुहाना । पाइ रजायसु चले नहाना ॥४॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2512.html">
+  <span class="verse-num">2512</span>
+  <span><span class="deva verse-first">तेहि अवसर फल फूल दल, मूल अनेक प्रकार ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2513.html">
+  <span class="verse-num">2513</span>
+  <span><span class="deva verse-first">कामद से गिरि रामप्रसादा । अवलोकत अपहरत बिषादा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2514.html">
+  <span class="verse-num">2514</span>
+  <span><span class="deva verse-first">सर सरिता वन भूमि विभागा । जनु उमगत आनंद अनुरागा ॥१॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2515.html">
+  <span class="verse-num">2515</span>
+  <span><span class="deva verse-first">बेलि बिटप सब सफल सफूला । बोलत खग मृगं अलि अनुकूला ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2516.html">
+  <span class="verse-num">2516</span>
+  <span><span class="deva verse-first">तेहि अवसर बन अधिक उछाहू । त्रिबिधि समीर सुखद सब काहू ॥२॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2517.html">
+  <span class="verse-num">2517</span>
+  <span><span class="deva verse-first">जाइ न बरनि मनोहरताई । जनु महि करति जनक पहुनाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2518.html">
+  <span class="verse-num">2518</span>
+  <span><span class="deva verse-first">तब सब लोग नहाइ नहाई । राम- जनक- मुनि आयसु पाई ॥३॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2519.html">
+  <span class="verse-num">2519</span>
+  <span><span class="deva verse-first">देखि देखि तरुबर अनुरागे । जहाँ तहाँ पुरजन उतरन लागे ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2520.html">
+  <span class="verse-num">2520</span>
+  <span><span class="deva verse-first">दल फल मूल कन्द बिधि नाना । पावन सुन्दर सुधा समाना ॥४॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2521.html">
+  <span class="verse-num">2521</span>
+  <span><span class="deva verse-first">सादर सब कहँ राम-गुरु, पठये भरि भरि भार ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2522.html">
+  <span class="verse-num">2522</span>
+  <span><span class="deva verse-first">बो०-एहिबिधि बासर बीते चारी । राम निरखि नर नारि सुखारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2523.html">
+  <span class="verse-num">2523</span>
+  <span><span class="deva verse-first">दुहुॅं समाज असि रुचि मन माहीं । बिनु सिय-नाम फिरब मलनाहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2524.html">
+  <span class="verse-num">2524</span>
+  <span><span class="deva verse-first">सीताराम सङ्घ बन-बासू । कोटि अमरपुर सरिस सुपासू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2525.html">
+  <span class="verse-num">2525</span>
+  <span><span class="deva verse-first">परिहरि लखन-राम-वैदेही । जेहि घर भाव बाम बिधि तेही ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2526.html">
+  <span class="verse-num">2526</span>
+  <span><span class="deva verse-first">दाहिन दइउ होइ जब सबहीं। राम समीप बसिय बन तबहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2527.html">
+  <span class="verse-num">2527</span>
+  <span><span class="deva verse-first">मन्दाकिनि मज्जन तिहुँ काला। राम दरस मुद मङ्गल माला ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2528.html">
+  <span class="verse-num">2528</span>
+  <span><span class="deva verse-first">अटनरासगिरिन तापस थल । असन अमिय सम कन्द मूल फल ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2529.html">
+  <span class="verse-num">2529</span>
+  <span><span class="deva verse-first">सुख समेत सम्बत दुइ साता । पल सम होहिॅं न जनियहि जाता॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2530.html">
+  <span class="verse-num">2530</span>
+  <span><span class="deva verse-first">एहि सुख जोग न लोग सब, कहहिँ कहाँ अस भाग ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2531.html">
+  <span class="verse-num">2531</span>
+  <span><span class="deva verse-first">एहि बिधि सकल मनोरथ करहीॅं । बचन सप्रेम सुनत मनहरहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2532.html">
+  <span class="verse-num">2532</span>
+  <span><span class="deva verse-first">सीमा मातु तेहि समय पठाई । दासी देखि सुअवसर आई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2533.html">
+  <span class="verse-num">2533</span>
+  <span><span class="deva verse-first">सावकास सुनि सब सियसासू । आयड जनकराज रनिवासू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2534.html">
+  <span class="verse-num">2534</span>
+  <span><span class="deva verse-first">कौसल्या सादर सनमानी । आसन दिये समय सम आनी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2535.html">
+  <span class="verse-num">2535</span>
+  <span><span class="deva verse-first">सील सनेह सकल दुहुँ ओर । द्रवहिँ देखि सुनि कुलिस कठोरा ।</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2536.html">
+  <span class="verse-num">2536</span>
+  <span><span class="deva verse-first">पुलक सिथिल तनुबारि बिलोचन । महि नखलिखन लगीॅं सब सोचन ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2537.html">
+  <span class="verse-num">2537</span>
+  <span><span class="deva verse-first">सब सिय-शम प्रेम कि सि मूरति । जनु करुना बहु बेष बिसूरति ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2538.html">
+  <span class="verse-num">2538</span>
+  <span><span class="deva verse-first">सी-मातु कह बिधि बुधि बाँकी । जो पय-फेन फोर पबि टाँकी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2539.html">
+  <span class="verse-num">2539</span>
+  <span><span class="deva verse-first">सुनिय सुधा देखिय गरल सब करतूति कराल।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2540.html">
+  <span class="verse-num">2540</span>
+  <span><span class="deva verse-first">सुनि ससोच कह देबि सुमित्रा । बिधिगिति बड़ि बिपरीत विचित्रा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2541.html">
+  <span class="verse-num">2541</span>
+  <span><span class="deva verse-first">जो सृजि पालइ हरइ बहोरी। बालकेलि सम बिधि मति भोरी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2542.html">
+  <span class="verse-num">2542</span>
+  <span><span class="deva verse-first">कौसल्या कह दोस न काहू । करम-बिबस दुख-सुख छति लहू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2543.html">
+  <span class="verse-num">2543</span>
+  <span><span class="deva verse-first">कठिन करम-गति जान विधाता । जो सुभ असुभ सकल फल दाता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2544.html">
+  <span class="verse-num">2544</span>
+  <span><span class="deva verse-first">ईस रजाइ सीस सही के । उतपति थिति लय बिषहु अमी के ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2545.html">
+  <span class="verse-num">2545</span>
+  <span><span class="deva verse-first">देबि माह बस सोचिय बादी । विधि प्रपञ्च अस अचल अनादी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2546.html">
+  <span class="verse-num">2546</span>
+  <span><span class="deva verse-first">भूपति जियब मरच उर आनी । सोचिय सखि लखि निजहित हानी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2547.html">
+  <span class="verse-num">2547</span>
+  <span><span class="deva verse-first">सीयमातु कह सत्य सुबानी । सुकृती-अवधि अवधपति-रानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2548.html">
+  <span class="verse-num">2548</span>
+  <span><span class="deva verse-first">लखन-राम-सिय जाहु बन, भल परिनाम न पोच ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2549.html">
+  <span class="verse-num">2549</span>
+  <span><span class="deva verse-first">इस प्रसाद असीस तुम्हारी । सुत सुतबधू देवसरि-बारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2550.html">
+  <span class="verse-num">2550</span>
+  <span><span class="deva verse-first">राम सपथ मैं कीन्ह न काऊ । सो करि कहउँ सखी सतिभाऊ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2551.html">
+  <span class="verse-num">2551</span>
+  <span><span class="deva verse-first">भरत सील गुन बिनय बड़ाई । भायप भगति भरोस भलाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2552.html">
+  <span class="verse-num">2552</span>
+  <span><span class="deva verse-first">कहत सारदहु कर मति हीचे । सागर सीपि कि जाहिँ उलीचे॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2553.html">
+  <span class="verse-num">2553</span>
+  <span><span class="deva verse-first">जानउँ सदा भरत कुल दीपा । बार बार मोहि कहेउ महीपा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2554.html">
+  <span class="verse-num">2554</span>
+  <span><span class="deva verse-first">कसे कनक सनि पारिख पाये । पुरुष परिखियहि समय सुभाये ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2555.html">
+  <span class="verse-num">2555</span>
+  <span><span class="deva verse-first">अनुचित आजु कहब अस मोरा । लोक सनेह सयानप थोरा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2556.html">
+  <span class="verse-num">2556</span>
+  <span><span class="deva verse-first">सुनि सुरसरि सम पावनि बानी । भई सनेह बिकल सब रानी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2557.html">
+  <span class="verse-num">2557</span>
+  <span><span class="deva verse-first">कौसल्या कह धीर धरि, सुनहु देबि मिथिलेसि ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2558.html">
+  <span class="verse-num">2558</span>
+  <span><span class="deva verse-first">रानि राय सन सवसर पाई । अपनी माँति कहब समुझाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2559.html">
+  <span class="verse-num">2559</span>
+  <span><span class="deva verse-first">रखियहि लखन भरत गवनहिॅं बन । जैाँ यह मतमानइ महीप मन ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2560.html">
+  <span class="verse-num">2560</span>
+  <span><span class="deva verse-first">तौ मल जतन करब सुबिचारी। मेरे सोच भरत कर भारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2561.html">
+  <span class="verse-num">2561</span>
+  <span><span class="deva verse-first">गूढ़ सनेह भरत मन माहीॅं। रहे नीक मोहि लागत नाहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2562.html">
+  <span class="verse-num">2562</span>
+  <span><span class="deva verse-first">लखि सुभाउ सुनि सरल सुबानी । सब भइँ मग़न करुनरस सानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2563.html">
+  <span class="verse-num">2563</span>
+  <span><span class="deva verse-first">नम प्रसून भरि धन्य धन्य धुनि । सिथिल सनेह सिद्ध जोगी मुनि ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2564.html">
+  <span class="verse-num">2564</span>
+  <span><span class="deva verse-first">सब रनिवास बिथकि लखि रहेऊ । तब घरि धीर सुमित्रा कहेऊ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2565.html">
+  <span class="verse-num">2565</span>
+  <span><span class="deva verse-first">देषि दंड जुग जामिनि बीती । राम-मातु सुनि उठी सप्रीती ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2566.html">
+  <span class="verse-num">2566</span>
+  <span><span class="deva verse-first">दे०- बेगि पाउ घारिय थलहि, कह सनेह सतिभाय ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2567.html">
+  <span class="verse-num">2567</span>
+  <span><span class="deva verse-first">लखि सनेह सुनि बचन विनीता । जनक- प्रिया गहि पाय पुनीता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2568.html">
+  <span class="verse-num">2568</span>
+  <span><span class="deva verse-first">देबि उचित असि बिनय तुम्हारी । दसरथ-घरनि राम-मॅंहतारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2569.html">
+  <span class="verse-num">2569</span>
+  <span><span class="deva verse-first">प्रभु अपने नीचहु आदरहीॅं । अगिनि धूम गिरि-सिर-तृन धरहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2570.html">
+  <span class="verse-num">2570</span>
+  <span><span class="deva verse-first">सेवक राउ करम-मन-बानी । सदा सहाय महेस भवानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2571.html">
+  <span class="verse-num">2571</span>
+  <span><span class="deva verse-first">रउरे अङ्ग जोग जग को है । दीप सहाय कि दिनकर सोहै ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2572.html">
+  <span class="verse-num">2572</span>
+  <span><span class="deva verse-first">राम जाइ बन करि सुरकाजू । अचल अवधपुर करिहहिॅं राजू॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2573.html">
+  <span class="verse-num">2573</span>
+  <span><span class="deva verse-first">अमर नाग नर राम-बाहु-बल । सुख बसिहहिॅं अपने अपने थल ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2574.html">
+  <span class="verse-num">2574</span>
+  <span><span class="deva verse-first">यह सब जागबलिक कहि राखा । देबि न होइ मुधा मुनि भाखा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2575.html">
+  <span class="verse-num">2575</span>
+  <span><span class="deva verse-first">अस कहि पग परि प्रेम अति, सिय हित विनय सुनाइ ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2576.html">
+  <span class="verse-num">2576</span>
+  <span><span class="deva verse-first">प्रिय परिजनहि मिली बैदेही । जो जेहि जोग भाँति तेहि तेही ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2577.html">
+  <span class="verse-num">2577</span>
+  <span><span class="deva verse-first">तापस बेष जानकी देखी । सा सब बिकल विषाद बिसेखी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2578.html">
+  <span class="verse-num">2578</span>
+  <span><span class="deva verse-first">जनक राम-गुरु आयसु पाई । चले थलहि सिय देखी आई ।</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2579.html">
+  <span class="verse-num">2579</span>
+  <span><span class="deva verse-first">लीन्ह लाइ उर जनक जानकी । पाहुनि पावन प्रेम प्रान की ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2580.html">
+  <span class="verse-num">2580</span>
+  <span><span class="deva verse-first">उर उमगेउ अम्बुधि अनुरागू । भयउ भूप मन मनहुँ पयागू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2581.html">
+  <span class="verse-num">2581</span>
+  <span><span class="deva verse-first">सिय-सनेह बट बाढ़ल जोहा । ता पर राम-प्रेम-सिसु सोहा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2582.html">
+  <span class="verse-num">2582</span>
+  <span><span class="deva verse-first">चिरजीवी मुनि ज्ञान विकल जनु । बूड़त लहेंउ बाल-अवलम्बनु ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2583.html">
+  <span class="verse-num">2583</span>
+  <span><span class="deva verse-first">मोह मगन मति नहिँ बिंदेह की । महिमा सिय-रघुबर-सनेह की ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2584.html">
+  <span class="verse-num">2584</span>
+  <span><span class="deva verse-first">सिय पितु मातु सनेह बस, बिकल न सको सँभारि ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2585.html">
+  <span class="verse-num">2585</span>
+  <span><span class="deva verse-first">तापस बेष जनक सिय देखी । मयउ प्रेम परितोष बिसेखी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2586.html">
+  <span class="verse-num">2586</span>
+  <span><span class="deva verse-first">पुत्रि पवित्र किये कुल दोऊ । सुजस चबल जग कह सब कोऊ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2587.html">
+  <span class="verse-num">2587</span>
+  <span><span class="deva verse-first">जिति सुरसरि कीरति-सरि तोरी। गवन कीन्ह बिधि अंड करोरी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2588.html">
+  <span class="verse-num">2588</span>
+  <span><span class="deva verse-first">गंग अवनि थल तीनि बड़ेरे । एहि किय साधु समाज घनेरे ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2589.html">
+  <span class="verse-num">2589</span>
+  <span><span class="deva verse-first">पितु कह सत्य सनेह सुबानी। सीय &#x27;सकुच महँ मनहुँ समानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2590.html">
+  <span class="verse-num">2590</span>
+  <span><span class="deva verse-first">पुनि पितु मातु लीन्हि उर लाई । सिख आसिष हित दीन्हि सुहाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2591.html">
+  <span class="verse-num">2591</span>
+  <span><span class="deva verse-first">कहति न सीय सकुचि मन माहीॅं । इहाँ बसब रजनी मल नाहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2592.html">
+  <span class="verse-num">2592</span>
+  <span><span class="deva verse-first">लखि रुख रानि जनायेउ राऊ । हृदय सराहत सील सुभाऊ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2593.html">
+  <span class="verse-num">2593</span>
+  <span><span class="deva verse-first">बार बार मिलि भेॅंटि सिय, बिदा कीन्हि &#x27;सनमानि ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-2594.html">
+  <span class="verse-num">2594</span>
+  <span><span class="deva verse-first">सुनि भूपाल भरल व्यवहारू । सोन सुगन्ध सुधा ससि-सारू ।</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2595.html">
+  <span class="verse-num">2595</span>
+  <span><span class="deva verse-first">मूँदे सजल नयन पुलके तन । सुजस सराहन लगे मुदित मन ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2596.html">
+  <span class="verse-num">2596</span>
+  <span><span class="deva verse-first">सावधान सुनु सुमुखि सुलोचनि । भरत कथा भव-बन्ध बिमोचनि ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2597.html">
+  <span class="verse-num">2597</span>
+  <span><span class="deva verse-first">धरम राज-नय ब्रह्म- बिचारू । इहाँ जथामति मार प्रचारू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2598.html">
+  <span class="verse-num">2598</span>
+  <span><span class="deva verse-first">सो मति मोरि भरत महिमाहौॅं । कहइ काह छलि छुअति न छाहीॅं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2599.html">
+  <span class="verse-num">2599</span>
+  <span><span class="deva verse-first">बिधि गनपति अहिपति सिव सारद । कबि कोबिद बुध बुद्धि- बिसारद ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-2600.html">
+  <span class="verse-num">2600</span>
+  <span><span class="deva verse-first">भरत चरित कीरति करतूती । धरम सोल गुन बिमल बिभूती ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

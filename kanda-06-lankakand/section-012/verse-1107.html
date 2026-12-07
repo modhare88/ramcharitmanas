@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Laṅkākāṇḍa Dohā 101(ka) — Rāmcharitmānas: “ताके गुन गन कछु कहे जड़मति तुलसीदास।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Laṅkākāṇḍa Dohā 101(ka) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Lankakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">लंकाकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 12</a><span>&rsaquo;</span>
+  <span class="here">Laṅkākāṇḍa Dohā 101(ka)</span>
+</div>
+<h1>Laṅkākāṇḍa Dohā 101(ka)</h1>
+<p class="meta">Lankakand &middot; लंकाकाण्ड &middot; Dohā (couplet, 13-11-13-11)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">शिवः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Śiva (narrating to Pārvatī)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">दोहा</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Dohā</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">ताके गुन गन कछु कहे जड़मति तुलसीदास।<br>जिमि निज बल अनुरूप ते माछी उड़इ अकास॥101(क)॥</div>
+  <div class="verse-iast">tāke guna gana kachu kahe jaḍa़mati tulasīdāsa.<br>jimi nija bala anurūpa te māchī uḍa़i akāsa..101(ka)..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">ताके गुन गन कछु कहे जड़मति तुलसीदास ।<br>जिमि निज बल अनुरूप ते माछी उड़इ अकास ॥</div><div class="vig-iast">tāke guna gana kachu kahe jaḍa़mati tulasīdāsa .<br>jimi nija bala anurūpa te māchī uḍa़i akāsa ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">ताके गुन गन कछु कहे जड़मति तुलसीदास जिमि निज बल अनुरूप ते माछी उड़इ अकास ।</div><div class="vig-iast">tāke guna gana kachu kahe jaḍa़mati tulasīdāsa jimi nija bala anurūpa te māchī uḍa़i akāsa ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Of his virtues some tells dull-witted Tulsīdāsa — as a fish flies in the sky according to its own strength.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्या गुणांचे काही मंदबुद्धी तुलसीदास सांगतो — जसा मासा आपल्या बळाप्रमाणे आकाशात उडतो.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ताके</span>
+    <span class="word-iast">tāke</span>
+  </div>
+  <div><span class="word-grammar">genitive; his</span></div>
+  
+  <p class="word-meaning lang-en">his</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याच्या</p>
+  <div class="word-usage">
+    <div class="deva">ताके गुन।</div>
+    <div class="usage-iast">tāke guna.</div>
+    <div class="usage-meaning lang-en">His virtues.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याचे गुण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुन</span>
+    <span class="word-iast">guna</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit गुणः); virtues</span></div>
+  
+  <p class="word-meaning lang-en">virtues</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुण</p>
+  <div class="word-usage">
+    <div class="deva">गुन गन।</div>
+    <div class="usage-iast">guna gana.</div>
+    <div class="usage-meaning lang-en">Hosts of virtues.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुणांचे थवे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गन</span>
+    <span class="word-iast">gana</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit गणः); hosts</span></div>
+  
+  <p class="word-meaning lang-en">hosts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>थवे</p>
+  <div class="word-usage">
+    <div class="deva">गन कछु।</div>
+    <div class="usage-iast">gana kachu.</div>
+    <div class="usage-meaning lang-en">Some of the hosts.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काही थवे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कछु</span>
+    <span class="word-iast">kachu</span>
+  </div>
+  <div><span class="word-grammar">pronoun; some</span></div>
+  
+  <p class="word-meaning lang-en">some</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काही</p>
+  <div class="word-usage">
+    <div class="deva">कछु कहे।</div>
+    <div class="usage-iast">kachu kahe.</div>
+    <div class="usage-meaning lang-en">Some he tells.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>काही तो सांगतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कहे</span>
+    <span class="word-iast">kahe</span>
+  </div>
+  <div><span class="word-grammar">present; &#x27;tells&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">tells</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगतो</p>
+  <div class="word-usage">
+    <div class="deva">कहे जड़मति।</div>
+    <div class="usage-iast">kahe jaṛamati.</div>
+    <div class="usage-meaning lang-en">Tells, dull-witted.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सांगतो, मंदबुद्धी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जड़मति</span>
+    <span class="word-iast">jaṛamati</span>
+  </div>
+  <div><span class="word-grammar">adjective; dull-witted</span></div>
+  
+  <p class="word-meaning lang-en">dull-witted</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंदबुद्धी</p>
+  <div class="word-usage">
+    <div class="deva">जड़मति तुलसीदास।</div>
+    <div class="usage-iast">jaṛamati tulasīdāsa.</div>
+    <div class="usage-meaning lang-en">Dull-witted Tulsīdāsa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मंदबुद्धी तुलसीदास.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तुलसीदास</span>
+    <span class="word-iast">tulasīdāsa</span>
+  </div>
+  <div><span class="word-grammar">proper noun; Tulsīdāsa</span></div>
+  
+  <p class="word-meaning lang-en">Tulsīdāsa</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुलसीदास</p>
+  <div class="word-usage">
+    <div class="deva">तुलसीदास जिमि।</div>
+    <div class="usage-iast">tulasīdāsa jimi.</div>
+    <div class="usage-meaning lang-en">Tulsīdāsa, as.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तुलसीदास, जसा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जिमि</span>
+    <span class="word-iast">jimi</span>
+  </div>
+  <div><span class="word-grammar">conjunction; as</span></div>
+  
+  <p class="word-meaning lang-en">as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा</p>
+  <div class="word-usage">
+    <div class="deva">जिमि निज।</div>
+    <div class="usage-iast">jimi nija.</div>
+    <div class="usage-meaning lang-en">As his own.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा आपल्या.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निज</span>
+    <span class="word-iast">nija</span>
+  </div>
+  <div><span class="word-grammar">adjective; his own</span></div>
+  
+  <p class="word-meaning lang-en">his own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्या</p>
+  <div class="word-usage">
+    <div class="deva">निज बल।</div>
+    <div class="usage-iast">nija bala.</div>
+    <div class="usage-meaning lang-en">According to his own strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्या बळाप्रमाणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बल</span>
+    <span class="word-iast">bala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit बलम्); strength</span></div>
+  
+  <p class="word-meaning lang-en">strength</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळ</p>
+  <div class="word-usage">
+    <div class="deva">बल अनुरूप।</div>
+    <div class="usage-iast">bala anurūpa.</div>
+    <div class="usage-meaning lang-en">According to strength.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळाप्रमाणे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अनुरूप</span>
+    <span class="word-iast">anurūpa</span>
+  </div>
+  <div><span class="word-grammar">postposition; according to</span></div>
+  
+  <p class="word-meaning lang-en">according to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे</p>
+  <div class="word-usage">
+    <div class="deva">अनुरूप ते।</div>
+    <div class="usage-iast">anurūpa te.</div>
+    <div class="usage-meaning lang-en">According to, as.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रमाणे, जसा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ते</span>
+    <span class="word-iast">te</span>
+  </div>
+  <div><span class="word-grammar">demonstrative; as</span></div>
+  
+  <p class="word-meaning lang-en">as</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा</p>
+  <div class="word-usage">
+    <div class="deva">ते माछी।</div>
+    <div class="usage-iast">te māchī.</div>
+    <div class="usage-meaning lang-en">As a fish.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसा मासा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">माछी</span>
+    <span class="word-iast">māchī</span>
+  </div>
+  <div><span class="word-grammar">noun; fish</span></div>
+  
+  <p class="word-meaning lang-en">fish</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मासा</p>
+  <div class="word-usage">
+    <div class="deva">माछी उड़इ।</div>
+    <div class="usage-iast">māchī uṛai.</div>
+    <div class="usage-meaning lang-en">The fish flies.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मासा उडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उड़इ</span>
+    <span class="word-iast">uṛai</span>
+  </div>
+  <div><span class="word-grammar">present; &#x27;flies&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">flies</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उडतो</p>
+  <div class="word-usage">
+    <div class="deva">उड़इ अकास।</div>
+    <div class="usage-iast">uṛai akāsa.</div>
+    <div class="usage-meaning lang-en">It flies in the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो आकाशात उडतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अकास</span>
+    <span class="word-iast">akāsa</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit आकाशम्); sky</span></div>
+  
+  <p class="word-meaning lang-en">sky</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश</p>
+  <div class="word-usage">
+    <div class="deva">अकास कहे।</div>
+    <div class="usage-iast">akāsa kahe.</div>
+    <div class="usage-meaning lang-en">Sky, he tells.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश, तो सांगतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>ताके गुन गन कछु कहे जड़मति तुलसीदास — &#x27;of his virtues some tells dull-witted Tulsīdāsa&#x27;: जड़मति — &#x27;dull-witted.&#x27; जिमि निज बल अनुरूप ते माछी उड़इ अकास — &#x27;as a fish flies in the sky according to its own strength&#x27;: माछी उड़इ — &#x27;the fish flies.&#x27; Tulsī&#x27;s dohā 101(ka): the dull-witted — the fish.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ताके गुन गन कछु कहे जड़मति तुलसीदास — &#x27;त्याच्या गुणांचे काही मंदबुद्धी तुलसीदास सांगतो&#x27;: जड़मति — &#x27;मंदबुद्धी.&#x27; जिमि निज बल अनुरूप ते माछी उड़इ अकास — &#x27;जसा मासा आपल्या बळाप्रमाणे आकाशात उडतो&#x27;: माछी उड़इ — &#x27;मासा उडतो.&#x27; तुलसींचा दोहा 101(क): मंदबुद्धी — मासा.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>The ṭīkā notes जड़मति तुलसीदास: &#x27;DULL-WITTED TULSĪDĀSA&#x27; — ताके गुन गन कछु कहे — of his virtues some he tells. The telling, the ṭīkā observes, is humble — जिमि निज बल अनुरूप ते माछी उड़इ अकास.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>टीका जड़मति तुलसीदास नोंदवते: &#x27;मंदबुद्धी तुलसीदास&#x27; — ताके गुन गन कछु कहे — त्याच्या गुणांचे काही तो सांगतो. सांगणे, टीका नोंदवते, विनम्र आहे — जिमि निज बल अनुरूप ते माछी उड़इ अकास.</p></div></div>
+
+<div class="pagenav"><a href="verse-1106.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Laṅkākāṇḍa Chhand (after Dohā 100)</div></a><a class="next" href="verse-1108.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Laṅkākāṇḍa Dohā 101(kha)</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

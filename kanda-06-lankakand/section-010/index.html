@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Section 10 — Lankakand</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Lankakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">लंकाकाण्ड</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="lang-en">Section 10</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 10</span></span>
+</div>
+<h1><span class="lang-en">Section 10: The Last Sacrifice Wrecked: Rāvaṇa&#x27;s Final Battle</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 10: शेवटचा यज्ञ भंग: रावणाचे अंतिम युद्ध</span></h1>
+<p class="meta"><span class="bl-en lang-en">Lankakand &middot; 100 verses</span><span class="bl-mr lang-mr">लंकाकाण्ड · 100 पदे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Rāvaṇa hurls Brahmā&#x27;s śakti and fells Lakṣmaṇa; Hanumān&#x27;s fist answers, and Rāma himself rises to smash the Ten-faced One&#x27;s chariot. Fleeing to Laṅkā, Rāvaṇa begins a desperate sacrifice — the vānaras wreck it again — and he takes the field abandoning hope of life, for the final duel with Rāma.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रावण ब्रह्माची शक्ती फेकून लक्ष्मणाला पाडतो; हनुमानाची मुठी उत्तर देते, आणि राम स्वतः उठून दशमुखाचा रथ फोडतो. लंकेत पळून रावण हताश यज्ञ सुरू करतो — वानर तो पुन्हा भंग करतात — आणि तो जीवाची आशा सोडून अंतिम युद्धासाठी मैदानात उतरतो, रामाशी अंतिम द्वंद्वासाठी.</p></div>
+<form class="goto" data-pat="verse-{k}.html" data-min="901" data-max="1000"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="901" max="1000" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="verse-901.html">
+  <span class="verse-num">901</span>
+  <span><span class="deva verse-first">सत सत सर मारे दस भाला। गिरि सृंगन्ह जनु प्रबिसहिं ब्याला॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-902.html">
+  <span class="verse-num">902</span>
+  <span><span class="deva verse-first">पुनि सत सर मारा उर माहीं। परेउ धरनि तल सुधि कछु नाहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-903.html">
+  <span class="verse-num">903</span>
+  <span><span class="deva verse-first">उठा प्रबल पुनि मुरुछा जागी। छाड़िसि ब्रह्म दीन्हि जो साँगी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-904.html">
+  <span class="verse-num">904</span>
+  <span><span class="deva verse-first">सो ब्रह्म दत्त प्रचंड सक्ति अनंत उर लागी सही।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-905.html">
+  <span class="verse-num">905</span>
+  <span><span class="deva verse-first">देखि पवनसुत धायउ बोलत बचन कठोर।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-906.html">
+  <span class="verse-num">906</span>
+  <span><span class="deva verse-first">जानु टेकि कपि भूमि न गिरा। उठा सँभारि बहुत रिस भरा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-907.html">
+  <span class="verse-num">907</span>
+  <span><span class="deva verse-first">मुठिका एक ताहि कपि मारा। परेउ सैल जनु बज्र प्रहारा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-908.html">
+  <span class="verse-num">908</span>
+  <span><span class="deva verse-first">मुरुछा गै बहोरि सो जागा। कपि बल बिपुल सराहन लागा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-909.html">
+  <span class="verse-num">909</span>
+  <span><span class="deva verse-first">धिग धिग मम पौरुष धिग मोही। जौं तैं जिअत रहेसि सुरद्रोही॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-910.html">
+  <span class="verse-num">910</span>
+  <span><span class="deva verse-first">अस कहि लछिमन कहुँ कपि ल्यायो। देखि दसानन बिसमय पायो॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-911.html">
+  <span class="verse-num">911</span>
+  <span><span class="deva verse-first">कह रघुबीर समुझु जियँ भ्राता। तुम्ह कृतांत भच्छक सुर त्राता॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-912.html">
+  <span class="verse-num">912</span>
+  <span><span class="deva verse-first">सुनत बचन उठि बैठ कृपाला। गई गगन सो सकति कराला॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-913.html">
+  <span class="verse-num">913</span>
+  <span><span class="deva verse-first">पुनि कोदंड बान गहि धाए। रिपु सन्मुख अति आतुर आए॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-914.html">
+  <span class="verse-num">914</span>
+  <span><span class="deva verse-first">आतुर बहोरि बिभंजि स्यंदन सूत हति ब्याकुल कियो।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-915.html">
+  <span class="verse-num">915</span>
+  <span><span class="deva verse-first">उहाँ दसानन जागि करि करै लाग कछु जग्य।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-916.html">
+  <span class="verse-num">916</span>
+  <span><span class="deva verse-first">इहाँ बिभीषन सब सुधि पाई। सपदि जाइ रघुपतिहि सुनाई॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-917.html">
+  <span class="verse-num">917</span>
+  <span><span class="deva verse-first">नाथ करइ रावन एक जागा। सिद्ध भएँ नहिं मरिहि अभागा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-918.html">
+  <span class="verse-num">918</span>
+  <span><span class="deva verse-first">पठवहु नाथ बेगि भट बंदर। करहिं बिधंस आव दसकंधर॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-919.html">
+  <span class="verse-num">919</span>
+  <span><span class="deva verse-first">प्रात होत प्रभु सुभट पठाए। हनुमदादि अंगद सब धाए॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-920.html">
+  <span class="verse-num">920</span>
+  <span><span class="deva verse-first">कौतुक कूदि चढ़े कपि लंका। पैठे रावन भवन असंका॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-921.html">
+  <span class="verse-num">921</span>
+  <span><span class="deva verse-first">जग्य करत जबहीं सो देखा। सकल कपिन्ह भा क्रोध बिसेषा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-922.html">
+  <span class="verse-num">922</span>
+  <span><span class="deva verse-first">रन ते निलज भाजि गृह आवा। इहाँ आइ बक ध्यान लगावा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-923.html">
+  <span class="verse-num">923</span>
+  <span><span class="deva verse-first">अस कहि अंगद मारा लाता। चितव न सठ स्वारथ मन राता॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-924.html">
+  <span class="verse-num">924</span>
+  <span><span class="deva verse-first">नहिं चितव जब करि कोप कपि गहि दसन लातन्ह मारहीं।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-925.html">
+  <span class="verse-num">925</span>
+  <span><span class="deva verse-first">जग्य बिधंसि कुसल कपि आए रघुपति पास।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-926.html">
+  <span class="verse-num">926</span>
+  <span><span class="deva verse-first">चलत होहिं अति असुभ भयंकर। बैठहिं गीध उड़ाइ सिरन्ह पर॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-927.html">
+  <span class="verse-num">927</span>
+  <span><span class="deva verse-first">भयउ कालबस काहु न माना। कहेसि बजावहु जुद्ध निसाना॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-928.html">
+  <span class="verse-num">928</span>
+  <span><span class="deva verse-first">चली तमीचर अनी अपारा। बहु गज रथ पदाति असवारा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-929.html">
+  <span class="verse-num">929</span>
+  <span><span class="deva verse-first">प्रभु सन्मुख धाए खल कैंसें। सलभ समूह अनल कहँ जैंसें॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-930.html">
+  <span class="verse-num">930</span>
+  <span><span class="deva verse-first">इहाँ देवतन्ह अस्तुति कीन्ही। दारुन बिपति हमहि एहिं दीन्ही॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-931.html">
+  <span class="verse-num">931</span>
+  <span><span class="deva verse-first">अब जनि राम खेलावहु एही। अतिसय दुखित होति बैदेही॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-932.html">
+  <span class="verse-num">932</span>
+  <span><span class="deva verse-first">देव बचन सुनि प्रभु मुसकाना। उठि रघुबीर सुधारे बाना।</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-933.html">
+  <span class="verse-num">933</span>
+  <span><span class="deva verse-first">जटा जूट दृढ़ बाँधै माथे। सोहहिं सुमन बीच बिच गाथे॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-934.html">
+  <span class="verse-num">934</span>
+  <span><span class="deva verse-first">अरुन नयन बारिद तनु स्यामा। अखिल लोक लोचनाभिरामा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-935.html">
+  <span class="verse-num">935</span>
+  <span><span class="deva verse-first">कटितट परिकर कस्यो निषंगा। कर कोदंड कठिन सारंगा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-936.html">
+  <span class="verse-num">936</span>
+  <span><span class="deva verse-first">सारंग कर सुंदर निषंग सिलीमुखाकर कटि कस्यो।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-937.html">
+  <span class="verse-num">937</span>
+  <span><span class="deva verse-first">सोभा देखि हरषि सुर बरषहिं सुमन अपार।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-938.html">
+  <span class="verse-num">938</span>
+  <span><span class="deva verse-first">एहीं बीच निसाचर अनी। कसमसात आई अति घनी।</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-939.html">
+  <span class="verse-num">939</span>
+  <span><span class="deva verse-first">देखि चले सन्मुख कपि भट्टा। प्रलयकाल के जनु घन घट्टा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-940.html">
+  <span class="verse-num">940</span>
+  <span><span class="deva verse-first">बहु कृपान तरवारि चमंकहिं। जनु दहँ दिसि दामिनीं दमंकहिं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-941.html">
+  <span class="verse-num">941</span>
+  <span><span class="deva verse-first">गज रथ तुरग चिकार कठोरा। गर्जहिं मनहुँ बलाहक घोरा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-942.html">
+  <span class="verse-num">942</span>
+  <span><span class="deva verse-first">कपि लंगूर बिपुल नभ छाए। मनहुँ इंद्रधनु उए सुहाए॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-943.html">
+  <span class="verse-num">943</span>
+  <span><span class="deva verse-first">उठइ धूरि मानहुँ जलधारा। बान बुंद भै बृष्टि अपारा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-944.html">
+  <span class="verse-num">944</span>
+  <span><span class="deva verse-first">दुहुँ दिसि पर्बत करहिं प्रहारा। बज्रपात जनु बारहिं बारा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-945.html">
+  <span class="verse-num">945</span>
+  <span><span class="deva verse-first">रघुपति कोपि बान झरि लाई। घायल भै निसिचर समुदाई॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-946.html">
+  <span class="verse-num">946</span>
+  <span><span class="deva verse-first">लागत बान बीर चिक्करहीं। घुर्मि घुर्मि जहँ तहँ महि परहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-947.html">
+  <span class="verse-num">947</span>
+  <span><span class="deva verse-first">स्त्रवहिं सैल जनु निर्झर भारी। सोनित सरि कादर भयकारी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-948.html">
+  <span class="verse-num">948</span>
+  <span><span class="deva verse-first">कादर भयंकर रुधिर सरिता चली परम अपावनी।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-949.html">
+  <span class="verse-num">949</span>
+  <span><span class="deva verse-first">बीर परहिं जनु तीर तरु मज्जा बहु बह फेन।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-950.html">
+  <span class="verse-num">950</span>
+  <span><span class="deva verse-first">मज्जहि भूत पिसाच बेताला। प्रमथ महा झोटिंग कराला॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-951.html">
+  <span class="verse-num">951</span>
+  <span><span class="deva verse-first">काक कंक लै भुजा उड़ाहीं। एक ते छीनि एक लै खाहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-952.html">
+  <span class="verse-num">952</span>
+  <span><span class="deva verse-first">एक कहहिं ऐसिउ सौंघाई। सठहु तुम्हार दरिद्र न जाई॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-953.html">
+  <span class="verse-num">953</span>
+  <span><span class="deva verse-first">कहँरत भट घायल तट गिरे। जहँ तहँ मनहुँ अर्धजल परे॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-954.html">
+  <span class="verse-num">954</span>
+  <span><span class="deva verse-first">खैंचहिं गीध आँत तट भए। जनु बंसी खेलत चित दए॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-955.html">
+  <span class="verse-num">955</span>
+  <span><span class="deva verse-first">बहु भट बहहिं चढ़े खग जाहीं। जनु नावरि खेलहिं सरि माहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-956.html">
+  <span class="verse-num">956</span>
+  <span><span class="deva verse-first">जोगिनि भरि भरि खप्पर संचहिं। भूत पिसाच बधू नभ नंचहिं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-957.html">
+  <span class="verse-num">957</span>
+  <span><span class="deva verse-first">भट कपाल करताल बजावहिं। चामुंडा नाना बिधि गावहिं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-958.html">
+  <span class="verse-num">958</span>
+  <span><span class="deva verse-first">जंबुक निकर कटक्कट कट्टहिं। खाहिं हुआहिं अघाहिं दपट्टहिं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-959.html">
+  <span class="verse-num">959</span>
+  <span><span class="deva verse-first">कोटिन्ह रुंड मुंड बिनु डोल्लहिं। सीस परे महि जय जय बोल्लहिं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-960.html">
+  <span class="verse-num">960</span>
+  <span><span class="deva verse-first">बोल्लहिं जो जय जय मुंड रुंड प्रचंड सिर बिनु धावहीं।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-961.html">
+  <span class="verse-num">961</span>
+  <span><span class="deva verse-first">रावन हृदयँ बिचारा भा निसिचर संघार।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-962.html">
+  <span class="verse-num">962</span>
+  <span><span class="deva verse-first">देवन्ह प्रभुहि पयादें देखा। उपजा उर अति छोभ बिसेषा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-963.html">
+  <span class="verse-num">963</span>
+  <span><span class="deva verse-first">सुरपति निज रथ तुरत पठावा। हरष सहित मातलि लै आवा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-964.html">
+  <span class="verse-num">964</span>
+  <span><span class="deva verse-first">तेज पुंज रथ दिब्य अनूपा। हरषि चढ़े कोसलपुर भूपा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-965.html">
+  <span class="verse-num">965</span>
+  <span><span class="deva verse-first">चंचल तुरग मनोहर चारी। अजर अमर मन सम गतिकारी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-966.html">
+  <span class="verse-num">966</span>
+  <span><span class="deva verse-first">रथारूढ़ रघुनाथहि देखी। धाए कपि बलु पाइ बिसेषी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-967.html">
+  <span class="verse-num">967</span>
+  <span><span class="deva verse-first">सही न जाइ कपिन्ह कै मारी। तब रावन माया बिस्तारी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-968.html">
+  <span class="verse-num">968</span>
+  <span><span class="deva verse-first">सो माया रघुबीरहि बाँची। लछिमन कपिन्ह सो मानी साँची॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-969.html">
+  <span class="verse-num">969</span>
+  <span><span class="deva verse-first">देखी कपिन्ह निसाचर अनी। अनुज सहित बहु कोसलधनी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-970.html">
+  <span class="verse-num">970</span>
+  <span><span class="deva verse-first">बहु राम लछिमन देखि मर्कट भालु मन अति अपडरे।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-971.html">
+  <span class="verse-num">971</span>
+  <span><span class="deva verse-first">बहुरि राम सब तन चितइ बोले बचन गँभीर।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-972.html">
+  <span class="verse-num">972</span>
+  <span><span class="deva verse-first">अस कहि रथ रघुनाथ चलावा। बिप्र चरन पंकज सिरु नावा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-973.html">
+  <span class="verse-num">973</span>
+  <span><span class="deva verse-first">तब लंकेस क्रोध उर छावा। गर्जत तर्जत सन्मुख धावा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-974.html">
+  <span class="verse-num">974</span>
+  <span><span class="deva verse-first">जीतेहु जे भट संजुग माहीं। सुनु तापस मैं तिन्ह सम नाहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-975.html">
+  <span class="verse-num">975</span>
+  <span><span class="deva verse-first">रावन नाम जगत जस जाना। लोकप जाकें बंदीखाना॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-976.html">
+  <span class="verse-num">976</span>
+  <span><span class="deva verse-first">खर दूषन बिराध तुम्ह मारा। बधेहु ब्याध इव बालि बिचारा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-977.html">
+  <span class="verse-num">977</span>
+  <span><span class="deva verse-first">निसिचर निकर सुभट संघारेहु। कुंभकरन घननादहि मारेहु॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-978.html">
+  <span class="verse-num">978</span>
+  <span><span class="deva verse-first">आजु बयरु सबु लेउँ निबाही। जौं रन भूप भाजि नहिं जाहीं॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-979.html">
+  <span class="verse-num">979</span>
+  <span><span class="deva verse-first">आजु करउँ खलु काल हवाले। परेहु कठिन रावन के पाले॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-980.html">
+  <span class="verse-num">980</span>
+  <span><span class="deva verse-first">सुनि दुर्बचन कालबस जाना। बिहँसि बचन कह कृपानिधाना॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-981.html">
+  <span class="verse-num">981</span>
+  <span><span class="deva verse-first">सत्य सत्य सब तव प्रभुताई। जल्पसि जनि देखाउ मनुसाई॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-982.html">
+  <span class="verse-num">982</span>
+  <span><span class="deva verse-first">जनि जल्पना करि सुजसु नासहि नीति सुनहि करहि छमा।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-983.html">
+  <span class="verse-num">983</span>
+  <span><span class="deva verse-first">राम बचन सुनि बिहँसा मोहि सिखावत ग्यान।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-984.html">
+  <span class="verse-num">984</span>
+  <span><span class="deva verse-first">कहि दुर्बचन क्रुद्ध दसकंधर। कुलिस समान लाग छाँड़ै सर॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-985.html">
+  <span class="verse-num">985</span>
+  <span><span class="deva verse-first">नानाकार सिलीमुख धाए। दिसि अरु बिदिस गगन महि छाए॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-986.html">
+  <span class="verse-num">986</span>
+  <span><span class="deva verse-first">पावक सर छाँड़ेउ रघुबीरा। छन महुँ जरे निसाचर तीरा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-987.html">
+  <span class="verse-num">987</span>
+  <span><span class="deva verse-first">छाड़िसि तीब्र सक्ति खिसिआई। बान संग प्रभु फेरि चलाई॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-988.html">
+  <span class="verse-num">988</span>
+  <span><span class="deva verse-first">कोटिक चक्र त्रिसूल पबारै। बिनु प्रयास प्रभु काटि निवारै॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-989.html">
+  <span class="verse-num">989</span>
+  <span><span class="deva verse-first">निफल होहिं रावन सर कैसें। खल के सकल मनोरथ जैसें॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-990.html">
+  <span class="verse-num">990</span>
+  <span><span class="deva verse-first">तब सत बान सारथी मारेसि। परेउ भूमि जय राम पुकारेसि॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-991.html">
+  <span class="verse-num">991</span>
+  <span><span class="deva verse-first">राम कृपा करि सूत उठावा। तब प्रभु परम क्रोध कहुँ पावा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-992.html">
+  <span class="verse-num">992</span>
+  <span><span class="deva verse-first">भए क्रुद्ध जुद्ध बिरुद्ध रघुपति त्रोन सायक कसमसे।</span> <span class="meta"><span class="bl-en lang-en">· Chhand (stanza)</span><span class="bl-mr lang-mr">· छंद (कडवे)</span></span></span>
+</a>
+<a class="verse-link" href="verse-993.html">
+  <span class="verse-num">993</span>
+  <span><span class="deva verse-first">तानेउ चाप श्रवन लगि छाँड़े बिसिख कराल।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet, 13-11-13-11)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी, 13-11-13-11)</span></span></span>
+</a>
+<a class="verse-link" href="verse-994.html">
+  <span class="verse-num">994</span>
+  <span><span class="deva verse-first">चले बान सपच्छ जनु उरगा। प्रथमहिं हतेउ सारथी तुरगा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-995.html">
+  <span class="verse-num">995</span>
+  <span><span class="deva verse-first">रथ बिभंजि हति केतु पताका। गर्जा अति अंतर बल थाका॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-996.html">
+  <span class="verse-num">996</span>
+  <span><span class="deva verse-first">तुरत आन रथ चढ़ि खिसिआना। अस्त्र सस्त्र छाँड़ेसि बिधि नाना॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-997.html">
+  <span class="verse-num">997</span>
+  <span><span class="deva verse-first">बिफल होहिं सब उद्यम ताके। जिमि परद्रोह निरत मनसा के॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-998.html">
+  <span class="verse-num">998</span>
+  <span><span class="deva verse-first">तब रावन दस सूल चलावा। बाजि चारि महि मारि गिरावा॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-999.html">
+  <span class="verse-num">999</span>
+  <span><span class="deva verse-first">तुरग उठाइ कोपि रघुनायक। खैंचि सरासन छाँड़े सायक॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+<a class="verse-link" href="verse-1000.html">
+  <span class="verse-num">1000</span>
+  <span><span class="deva verse-first">रावन सिर सरोज बनचारी। चलि रघुबीर सिलीमुख धारी॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī</span><span class="bl-mr lang-mr">· चौपाई</span></span></span>
+</a>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

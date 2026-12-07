@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bālakāṇḍa Chhanda (after Dohā 323) — Rāmcharitmānas: “हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Bālakāṇḍa Chhanda (after Dohā 323) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Balkand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">बालकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 31</a><span>&rsaquo;</span>
+  <span class="here">Bālakāṇḍa Chhanda (after Dohā 323)</span>
+</div>
+<h1>Bālakāṇḍa Chhanda (after Dohā 323)</h1>
+<p class="meta">Balkand &middot; बालकाण्ड &middot; Chhanda (stanza)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">याज्ञवल्क्यः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Yājñavalkya</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई।<br>तिमि जनक रामहि सिय समरपी बिस्व कल कीरति नई॥<br>क्यों करै बिनय बिदेहु कियो बिदेहु मूरति सावँरीं।<br>करि होमु बिधिवत गाँठि जोरी होन लागीं भावँरीं॥४॥</div>
+  <div class="verse-iast">himavaṃta jimi girijā mahēsahi harihi śrī sāgara daī.<br>timi janaka rāmahi siya samarapī bisva kala kīrati naī..<br>kyōṃ karai binaya bidēhu kiyō bidēhu mūrati sāvaṃrīṃ.<br>kari hōmu bidhivata gāṃṭhi jōrī hōna lāgīṃ bhāvaṃrīṃ..4..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">हिमवंत जिमि गिरिजा महेसहि । हरिहि श्री । सागर दई ।<br>तिमि जनक रामहि सिय समरपी । बिस्व कल । कीरति नई ॥<br>क्यों करै बिनय बिदेहु । कियो बिदेहु । मूरति सावँरीं ।<br>करि होमु बिधिवत गाँठि जोरी । होन लागीं । भावँरीं ॥४॥</div><div class="vig-iast">himavaṃta jimi girijā mahēsahi . harihi śrī . sāgara daī ..<br>timi janaka rāmahi siya samarapī . bisva kala . kala kīrati naī ..<br>kyōṃ karai binaya bidēhu . kiyō bidēhu . mūrati sāvaṃrīṃ ..<br>kari hōmu bidhivata gāṃṭhi jōrī . hōna lāgīṃ . bhāvaṃrīṃ ..4..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई तिमि जनक रामहि सिय समरपी बिस्व कल कीरति नई क्यों करै बिनय बिदेहु कियो बिदेहु मूरति सावँरीं करि होमु बिधिवत गाँठि जोरी होन लागीं भावँरीं ।</div><div class="vig-iast">himavanta jimi girijā mahesahi harihi śrī sāgara daī timi janaka rāmahi siya samarapī bisva kala kīrati naī kyoṃ karai binaya bidehu kiyo bidehu mūrati sāvaṃrīṃ kari homu bidhivata gāṃṭhi jorī hona lāgīṃ bhāvaṃrīṃ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As Himavant gave Girijā to Maheśa and the ocean gave Śrī to Hari, so Janaka surrendered Sītā to Rāma — fair new fame in the world. How could Videha entreat! The dark image made him truly bodiless. Doing the homa duly, the knot was tied, and the circumambulations began.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जसे हिमवंताने गिरिजा महेसाला दिली, सागराने श्री हरिला दिली, तसे जनकाने रामाला सिया समर्पिली — बिस्वात कल कीरती नवी. बिदेहू बिनय कसा करेल! सावँरी मूर्तीने त्याला खरोखरच बिदेहू केले. होमू बिधिवत करून गाँठ जोडली, भावँरी होऊ लागल्या.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हिमवंत</span>
+    <span class="word-iast">himavaṃta</span>
+  </div>
+  <div><span class="word-grammar">noun masculine</span></div>
+  
+  <p class="word-meaning lang-en">Himavant</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हिमवंत</p>
+  <div class="word-usage">
+    <div class="deva">हिमवंत जिमि।</div>
+    <div class="usage-iast">himavaṃta jimi.</div>
+    <div class="usage-meaning lang-en">As Himavant.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जसे हिमवंताने.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गिरिजा</span>
+    <span class="word-iast">girijā</span>
+  </div>
+  <div><span class="word-grammar">noun feminine</span></div>
+  
+  <p class="word-meaning lang-en">Girijā</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिरिजा</p>
+  <div class="word-usage">
+    <div class="deva">गिरिजा महेसहि।</div>
+    <div class="usage-iast">girijā mahēsahi.</div>
+    <div class="usage-meaning lang-en">Girijā to Maheśa.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गिरिजा महेसाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">समरपी</span>
+    <span class="word-iast">samarapī</span>
+  </div>
+  <div><span class="word-grammar">verb past</span></div>
+  
+  <p class="word-meaning lang-en">surrendered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>समर्पिली</p>
+  <div class="word-usage">
+    <div class="deva">सिय समरपी।</div>
+    <div class="usage-iast">siya samarapī.</div>
+    <div class="usage-meaning lang-en">Surrendered Sītā.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सिया समर्पिली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिदेहु</span>
+    <span class="word-iast">bidēhu</span>
+  </div>
+  <div><span class="word-grammar">noun masculine</span></div>
+  
+  <p class="word-meaning lang-en">Videha</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिदेहू</p>
+  <div class="word-usage">
+    <div class="deva">बिनय बिदेहु।</div>
+    <div class="usage-iast">binaya bidēhu.</div>
+    <div class="usage-meaning lang-en">Videha entreat.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बिदेहू बिनय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सावँरीं</span>
+    <span class="word-iast">sāvaṃrīṃ</span>
+  </div>
+  <div><span class="word-grammar">adjective</span></div>
+  
+  <p class="word-meaning lang-en">dark</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सावँरी</p>
+  <div class="word-usage">
+    <div class="deva">मूरति सावँरीं।</div>
+    <div class="usage-iast">mūrati sāvaṃrīṃ.</div>
+    <div class="usage-meaning lang-en">The dark image.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सावँरी मूर्ती.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भावँरीं</span>
+    <span class="word-iast">bhāvaṃrīṃ</span>
+  </div>
+  <div><span class="word-grammar">noun feminine</span></div>
+  
+  <p class="word-meaning lang-en">circumambulations</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावँरी</p>
+  <div class="word-usage">
+    <div class="deva">होन भावँरीं।</div>
+    <div class="usage-iast">hōna bhāvaṃrīṃ.</div>
+    <div class="usage-meaning lang-en">The circumambulations began.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भावँरी होऊ लागल्या.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The kanyādānakathana: &#x27;himavaṃta jimi girijā mahēsahi harihi śrī sāgara daī&#x27; — &#x27;AS (jimi) HIMAVANT (himavaṃta) GAVE (daī) GIRIJĀ (girijā) TO MAHEŚA (mahēsahi) AND THE OCEAN (sāgara) GAVE ŚRĪ (śrī) TO HARI (harihi)&#x27;; &#x27;timi janaka rāmahi siya samarapī bisva kala kīrati naī&#x27; — &#x27;SO (timi) JANAKA (janaka) SURRENDERED (samarapī) SĪTĀ (siya) TO RĀMA (rāmahi) — FAIR (kala) NEW (naī) FAME (kīrati) IN THE WORLD (bisva)&#x27;; &#x27;kyōṃ karai binaya bidēhu kiyō bidēhu mūrati sāvaṃrīṃ&#x27; — &#x27;HOW (kyōṃ) COULD VIDEHA (bidēhu) ENTREAT (karai binaya)! THE DARK (sāvaṃrīṃ) IMAGE (mūrati) MADE (kiyō) HIM TRULY (bidēhu) BODILESS&#x27;; &#x27;kari hōmu bidhivata gāṃṭhi jōrī hōna lāgīṃ bhāvaṃrīṃ&#x27; — &#x27;DOING (kari) THE HOMA (hōmu) DULY (bidhivata), THE KNOT (gāṃṭhi) WAS TIED (jōrī), AND THE CIRCUMAMBULATIONS (bhāvaṃrīṃ) BEGAN (hōna lāgīṃ)&#x27;: the kanyādānakathana — &#x27;himavaṃta jimi girijā mahēsahi harihi śrī sāgara daī&#x27; (as Himavant gave Girijā to Maheśa and the ocean gave Śrī to Hari): the DṚṢṬĀNTA; &#x27;timi janaka rāmahi siya samarapī bisva kala kīrati naī&#x27; (so Janaka surrendered Sītā to Rāma — fair new fame in the world): the KANYĀDĀNA — &#x27;kyōṃ karai binaya bidēhu kiyō bidēhu mūrati sāvaṃrīṃ&#x27; (how could Videha entreat! The dark image made him truly bodiless): the BHĀVA; &#x27;kari hōmu bidhivata gāṃṭhi jōrī hōna lāgīṃ bhāvaṃrīṃ&#x27; (doing the homa duly, the knot was tied, and the circumambulations began): the VIDHI — &#x27;himavaṃta&#x27; — Himavant — the dṛṣṭānta&#x27;s; &#x27;samarapī&#x27; — surrendered — the kanyādāna&#x27;s; &#x27;bidēhu&#x27; — Videha — the bhāva&#x27;s; &#x27;bhāvaṃrīṃ&#x27; — circumambulations — the vidhi&#x27;s; the vidhi&#x27;s hetu: the bhakti — the janakasya.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कन्यादानकथन: &#x27;हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई&#x27; — &#x27;जिमि (जिमि) हिमवंताने (हिमवंत) गिरिजा (गिरिजा) महेसाला (महेसहि) दिली (दई), सागराने (सागर) श्री (श्री) हरिला (हरिहि) दिली&#x27;; &#x27;तिमि जनक रामहि सिय समरपी बिस्व कल कीरति नई&#x27; — &#x27;तिमि (तिमि) जनकाने (जनक) रामाला (रामहि) सिया (सिय) समर्पिली (समरपी) — बिस्वात (बिस्व) कल (कल) कीरती (कीरति) नवी (नई)&#x27;; &#x27;क्यों करै बिनय बिदेहु कियो बिदेहु मूरति सावँरीं&#x27; — &#x27;बिदेहू (बिदेहु) बिनय (बिनय) कसा (क्यों) करेल (करै)! सावँरी (सावँरीं) मूर्तीने (मूरति) त्याला बिदेहूच (बिदेहु) केले (कियो)&#x27;; &#x27;करि होमु बिधिवत गाँठि जोरी होन लागीं भावँरीं&#x27; — &#x27;होमू (होमु) बिधिवत (बिधिवत) करून (करि) गाँठ (गाँठि) जोडली (जोरी), भावँरी (भावँरीं) होऊ (होन) लागल्या (लागीं)&#x27;: कन्यादानकथन — &#x27;हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई&#x27; (जसे हिमवंताने गिरिजा महेसाला दिली, सागराने श्री हरिला दिली): दृष्टांत; &#x27;तिमि जनक रामहि सिय समरपी बिस्व कल कीरति नई&#x27; (तसे जनकाने रामाला सिया समर्पिली — बिस्वात कल कीरती नवी): कन्यादान — &#x27;क्यों करै बिनय बिदेहु कियो बिदेहु मूरति सावँरीं&#x27; (बिदेहू बिनय कसा करेल! सावँरी मूर्तीने त्याला बिदेहू केले): भाव; &#x27;करि होमु बिधिवत गाँठि जोरी होन लागीं भावँरीं&#x27; (होमू बिधिवत करून गाँठ जोडली, भावँरी होऊ लागल्या): विधी — &#x27;हिमवंत&#x27; — हिमवंत — दृष्टांताची; &#x27;समरपी&#x27; — समर्पिली — कन्यादानाची; &#x27;बिदेहु&#x27; — बिदेहू — भावाची; &#x27;भावँरीं&#x27; — भावँरी — विधीची; विधीचा हेतू: भक्ती — जनकाची.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar notes &#x27;himavaṃta jimi girijā mahēsahi harihi śrī sāgara daī&#x27; (as Himavant gave Girijā to Maheśa and the ocean gave Śrī to Hari): the DṚṢṬĀNTA — the ṭīkā&#x27;s Himavant: the dṛṣṭānta; &#x27;timi janaka rāmahi siya samarapī bisva kala kīrati naī&#x27; (so Janaka surrendered Sītā to Rāma — fair new fame in the world): the KANYĀDĀNA — the kanyādāna; &#x27;kyōṃ karai binaya bidēhu kiyō bidēhu mūrati sāvaṃrīṃ&#x27; (how could Videha entreat! The dark image made him truly bodiless): the BHĀVA — the bhāva; &#x27;kari hōmu bidhivata gāṃṭhi jōrī hōna lāgīṃ bhāvaṃrīṃ&#x27; (doing the homa duly, the knot was tied, and the circumambulations began): the VIDHI.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार &#x27;हिमवंत जिमि गिरिजा महेसहि हरिहि श्री सागर दई&#x27; (जसे हिमवंताने गिरिजा महेसाला दिली, सागराने श्री हरिला दिली) नोंदवतात: दृष्टांत — टीकेचे हिमवंत: दृष्टांत; &#x27;तिमि जनक रामहि सिय समरपी बिस्व कल कीरति नई&#x27; (तसे जनकाने रामाला सिया समर्पिली — बिस्वात कल कीरती नवी): कन्यादान — कन्यादान; &#x27;क्यों करै बिनय बिदेहु कियो बिदेहु मूरति सावँरीं&#x27; (बिदेहू बिनय कसा करेल! सावँरी मूर्तीने त्याला बिदेहू केले): भाव — भाव; &#x27;करि होमु बिधिवत गाँठि जोरी होन लागीं भावँरीं&#x27; (होमू बिधिवत करून गाँठ जोडली, भावँरी होऊ लागल्या): विधी.</p></div></div><div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa notes &#x27;himavaṃta&#x27; (Himavant): the HIMAVĀN — the Pīyūṣa&#x27;s Himavant: gave — Girijā; &#x27;samarapī&#x27; (surrendered): the SAMARPAṆA — the surrendering: Sītā — to Rāma; &#x27;bidēhu&#x27; (Videha): the VIDĒHA — the Videha: how — entreat; &#x27;bhāvaṃrīṃ&#x27; (circumambulations): the BHĀṂVARĪ — the circumambulations: began — duly.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार &#x27;हिमवंत&#x27; (हिमवंत) नोंदवतात: हिमवान — पीयूषकारांचा हिमवान: देणारा — गिरिजा; &#x27;समरपी&#x27; (समर्पिली): समर्पण — समर्पण: सियेचे — रामाला; &#x27;बिदेहु&#x27; (बिदेहू): विदेह — विदेह: कसा — बिनय; &#x27;भावँरीं&#x27; (भावँरी): भाँवरी — भाँवरी: होऊ लागलेल्या — बिधिवत.</p></div></div>
+
+<div class="pagenav"><a href="verse-3067.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Bālakāṇḍa Chhanda (after Dohā 323)</div></a><a class="next" href="verse-3069.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Bālakāṇḍa Dohā 324</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

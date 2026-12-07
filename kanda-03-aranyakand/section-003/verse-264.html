@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Araṇyakāṇḍa Chhand (after Araṇyakāṇḍa Dohā 19ख) — Rāmcharitmānas: “कटकटहिं ज़म्बुक भूत प्रेत पिसाच खर्पर सञ्चहीं।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Araṇyakāṇḍa Chhand (after Araṇyakāṇḍa Dohā 19ख) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Aranyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अरण्यकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 3</a><span>&rsaquo;</span>
+  <span class="here">Araṇyakāṇḍa Chhand (after Araṇyakāṇḍa Dohā 19ख)</span>
+</div>
+<h1>Araṇyakāṇḍa Chhand (after Araṇyakāṇḍa Dohā 19ख)</h1>
+<p class="meta">Aranyakand &middot; अरण्यकाण्ड &middot; Chhand</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">तुलसीदासः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Tulasīdāsa (narrator)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">कटकटहिं ज़म्बुक भूत प्रेत पिसाच खर्पर सञ्चहीं।<br>बेताल बीर कपाल ताल बजाइ जोगिनि नञ्चहीम् ॥<br>रघुबीर बान प्रचण्ड खण्डहिं भटन्ह के उर भुज सिरा।<br>जहँ तहँ परहिं उठि लरहिं धर धरु धरु करहिं भयकर गिरा ॥<br>अन्तावरीं गहि उड़त गीध पिसाच कर गहि धावहीम् ॥<br>सङ्ग्राम पुर बासी मनहुँ बहु बाल गुड़ई उड़आवहीम् ॥<br>मारे पछारे उर बिदारे बिपुल भट कहँरत परे।<br>अवलोकि निज दल बिकल भट तिसिरादि खर दूषन फिरे ॥<br>सर सक्ति तोमर परसु सूल कृपान एकहि बारहीं।<br>करि कोप श्रीरघुबीर पर अगनित निसाचर डारहीम् ॥<br>प्रभु निमिष महुँ रिपु सर निवारि पचारि डारे सायका।<br>दस दस बिसिख उर माझ मारे सकल निसिचर नायका ॥<br>महि परत उठि भट भिरत मरत न करत माया अति घनी।<br>सुर डरत चौदह सहस प्रेत बिलोकि एक अवध धनी ॥<br>सुर मुनि सभय प्रभु देखि मायानाथ अति कौतुक कर् यो।<br>देखहि परसपर राम करि सङ्ग्राम रिपुदल लरि मर् यो ॥</div>
+  <div class="verse-iast">kaṭakaṭahiṃ ja़mbuka bhūta preta pisāca kharpara sañcahīṃ.<br>betāla bīra kapāla tāla bajāi jogini nañcahīm ..<br>raghubīra bāna pracaṇḍa khaṇḍahiṃ bhaṭanha ke ura bhuja sirā.<br>jahm̐ tahm̐ parahiṃ uṭhi larahiṃ dhara dharu dharu karahiṃ bhayakara girā ..<br>antāvarīṃ gahi uḍa़ta gīdha pisāca kara gahi dhāvahīm ..<br>saṅgrāma pura bāsī manahum̐ bahu bāla guḍa़ī uḍa़āvahīm ..<br>māre pachāre ura bidāre bipula bhaṭa kahm̐rata pare.<br>avaloki nija dala bikala bhaṭa tisirādi khara dūṣana phire ..<br>sara sakti tomara parasu sūla kṛpāna ekahi bārahīṃ.<br>kari kopa śrīraghubīra para aganita nisācara ḍārahīm ..<br>prabhu nimiṣa mahum̐ ripu sara nivāri pacāri ḍāre sāyakā.<br>dasa dasa bisikha ura mājha māre sakala nisicara nāyakā ..<br>mahi parata uṭhi bhaṭa bhirata marata na karata māyā ati ghanī.<br>sura ḍarata caudaha sahasa preta biloki eka avadha dhanī ..<br>sura muni sabhaya prabhu dekhi māyānātha ati kautuka kar yo.<br>dekhahi parasapara rāma kari saṅgrāma ripudala lari mar yo ..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">कटकटहिं ज़म्बुक भूत प्रेत पिसाच खर्पर सञ्चहीं।<br>बेताल बीर कपाल ताल बजाइ जोगिनि नञ्चहीम् ॥<br>रघुबीर बान प्रचण्ड खण्डहिं भटन्ह के उर भुज सिरा।<br>जहँ तहँ परहिं उठि लरहिं धर धरु धरु करहिं भयकर गिरा ॥<br>अन्तावरीं गहि उड़त गीध पिसाच कर गहि धावहीम् ॥<br>सङ्ग्राम पुर बासी मनहुँ बहु बाल गुड़ई उड़आवहीम् ॥<br>मारे पछारे उर बिदारे बिपुल भट कहँरत परे।<br>अवलोकि निज दल बिकल भट तिसिरादि खर दूषन फिरे ॥<br>सर सक्ति तोमर परसु सूल कृपान एकहि बारहीं।<br>करि कोप श्रीरघुबीर पर अगनित निसाचर डारहीम् ॥<br>प्रभु निमिष महुँ रिपु सर निवारि पचारि डारे सायका।<br>दस दस बिसिख उर माझ मारे सकल निसिचर नायका ॥<br>महि परत उठि भट भिरत मरत न करत माया अति घनी।<br>सुर डरत चौदह सहस प्रेत बिलोकि एक अवध धनी ॥<br>सुर मुनि सभय प्रभु देखि मायानाथ अति कौतुक कर् यो।<br>देखहि परसपर राम करि सङ्ग्राम रिपुदल लरि मर् यो ॥</div><div class="vig-iast">kaṭakaṭahiṃ ja़mbuka bhūta preta pisāca kharpara sañcahīṃ.<br>betāla bīra kapāla tāla bajāi jogini nañcahīm ..<br>raghubīra bāna pracaṇḍa khaṇḍahiṃ bhaṭanha ke ura bhuja sirā.<br>jahm̐ tahm̐ parahiṃ uṭhi larahiṃ dhara dharu dharu karahiṃ bhayakara girā ..<br>antāvarīṃ gahi uḍa़ta gīdha pisāca kara gahi dhāvahīm ..<br>saṅgrāma pura bāsī manahum̐ bahu bāla guḍa़ī uḍa़āvahīm ..<br>māre pachāre ura bidāre bipula bhaṭa kahm̐rata pare.<br>avaloki nija dala bikala bhaṭa tisirādi khara dūṣana phire ..<br>sara sakti tomara parasu sūla kṛpāna ekahi bārahīṃ.<br>kari kopa śrīraghubīra para aganita nisācara ḍārahīm ..<br>prabhu nimiṣa mahum̐ ripu sara nivāri pacāri ḍāre sāyakā.<br>dasa dasa bisikha ura mājha māre sakala nisicara nāyakā ..<br>mahi parata uṭhi bhaṭa bhirata marata na karata māyā ati ghanī.<br>sura ḍarata caudaha sahasa preta biloki eka avadha dhanī ..<br>sura muni sabhaya prabhu dekhi māyānātha ati kautuka kar yo.<br>dekhahi parasapara rāma kari saṅgrāma ripudala lari mar yo ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">ज़म्बुक कटकटहिं भूत प्रेत पिसाच खर्पर सञ्चहीं । बेताल बीर कपाल ताल बजाइ जोगिनि नञ्चहीम् । रघुबीर बान प्रचण्ड भटन्ह के उर भुज सिरा खण्डहिं । जहँ तहँ परहिं उठि लरहिं धर धरु धरु करहिं भयकर गिरा । अन्तावरीं गहि उड़त गीध पिसाच कर गहि धावहीम् सङ्ग्राम पुर बासी मनहुँ बहु बाल गुड़ई उड़आवहीम् । मारे पछारे उर बिदारे बिपुल भट कहँरत परे । अवलोकि निज दल बिकल भट तिसिरादि खर दूषन फिरे । सर सक्ति तोमर परसु सूल कृपान एकहि बारहीं करि कोप श्रीरघुबीर पर अगनित निसाचर डारहीम् । प्रभु निमिष महुँ रिपु सर निवारि पचारि सायका डारे । दस दस बिसिख उर माझ मारे सकल निसिचर नायका । महि परत उठि भट भिरत मरत न माया अति घनी करत । सुर डरत चौदह सहस प्रेत बिलोकि एक अवध धनी । सुर मुनि सभय प्रभु देखि मायानाथ अति कौतुक कर् यो । देखहि परसपर राम करि सङ्ग्राम रिपुदल लरि मर् यो ।</div><div class="vig-iast">ja़mbuka kaṭakaṭahiṃ bhūta preta pisāca kharpara sañcahīṃ । betāla bīra kapāla tāla bajāi jogini nañcahīm । raghubīra bāna pracaṇḍa bhaṭanha ke ura bhuja sirā khaṇḍahiṃ । jahaṃ tahaṃ parahiṃ uṭhi larahiṃ dhara dharu dharu karahiṃ bhayakara girā । antāvarīṃ gahi uḍa़ta gīdha pisāca kara gahi dhāvahīm saṅgrāma pura bāsī manahuṃ bahu bāla guḍa़ī uḍa़āvahīm । māre pachāre ura bidāre bipula bhaṭa kahaṃrata pare । avaloki nija dala bikala bhaṭa tisirādi khara dūṣana phire । sara sakti tomara parasu sūla kṛpāna ekahi bārahīṃ kari kopa śrīraghubīra para aganita nisācara ḍārahīm । prabhu nimiṣa mahuṃ ripu sara nivāri pacāri sāyakā ḍāre । dasa dasa bisikha ura mājha māre sakala nisicara nāyakā । mahi parata uṭhi bhaṭa bhirata marata na māyā ati ghanī karata । sura ḍarata caudaha sahasa preta biloki eka avadha dhanī । sura muni sabhaya prabhu dekhi māyānātha ati kautuka kar yo । dekhahi parasapara rāma kari saṅgrāma ripudala lari mar yo ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Jackals crunch, ghosts and goblins and fiends gather skulls; Bhairavas clash skull-cymbals and yoginīs dance. Raghuvīra&#x27;s fierce arrows shatter the warriors&#x27; breasts, arms, heads; everywhere they fall, rise, fight - Seize! seize! - with dreadful cries. Vultures fly clutching entrails, fiends run clutching hands - like city boys flying many kites. Struck down, felled, breasts torn, many warriors lay wailing. Seeing his host distressed, the warrior Triśirā and Khara-Dūṣaṇa returned. Arrows, spears, javelins, axes, lances, swords - all at once, in wrath, the countless night-rangers hurled at Śrī Raghuvīra. In a moment the Lord warded off the foes&#x27; arrows and twanged and loosed His shafts; ten-ten arrows He struck in the breasts of all the demon chiefs. Falling on the earth, rising, clashing, dying - yet making dense māyā. The gods feared, beholding fourteen thousand ghosts against the one lord of Avadh. The gods and sages, afraid, beheld the Lord - the master of māyā made great sport: they saw Rāma after Rāma, fighting the foe&#x27;s host, slaying as they fought.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कोल्हे कडकडाट करतात, भूते, प्रेते आणि पिशाच कवट्या गोळा करतात; भैरव कपाल-टाळ वाजवतात आणि योगिनी नाचतात. रघुवीराचे प्रचंड बाण योद्ध्यांची छाती, भुज, मस्तके फोडतात; जिकडे तिकडे ते पडतात, उठतात, लढतात - पकडा! पकडा! - भयंकर किंकाळ्यांसह. गिधाडे आतडी धरून उडतात, पिशाच हात धरून धावतात - जणू शहरातील मुले अनेक पतंग उडवतात. मारले गेले, पछाडले गेले, छाती फाटली, अनेक योद्धे किंकाळत पडले. आपली सेना व्याकुळ पाहून योद्धा त्रिशिरा आणि खर-दूषण परतले. बाण, शक्ती, तोमर, परशू, सूल, कृपाण - एकाच वेळी, क्रोधाने, असंख्य निशाचरांनी श्रीरघुवीरावर फेकले. क्षणात प्रभूने शत्रूंचे बाण निवारले आणि प्रत्यंचा वाजवून बाण सोडले; दहा-दहा बाण त्याने सर्व निशाचर नायकांच्या छातीत मारले. पृथ्वीवर पडत, उठत, भिडत, मरत - तरी दाट माया करत. देव घाबरले, अवधच्या एका धन्याविरुद्ध चौदा हजार प्रेते पाहून. देव आणि मुनी, भयभीत, प्रभूला पाहत होते - मायानाथाने मोठी क्रीडा केली: त्यांनी रामामागून राम पाहिला, शत्रूसेनेशी लढताना, लढता लढता मारताना.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ज़म्बुक</span>
+    <span class="word-iast">zambuka</span>
+  </div>
+  <div><span class="word-grammar">noun; jackals</span></div>
+  
+  <p class="word-meaning lang-en">jackals</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोल्हे</p>
+  <div class="word-usage">
+    <div class="deva">कटकटहिं ज़म्बुक।</div>
+    <div class="usage-iast">kaṭakaṭahiṃ zambuka.</div>
+    <div class="usage-meaning lang-en">The jackals crunch.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कोल्हे कडकडाट करतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जोगिनि</span>
+    <span class="word-iast">jogini</span>
+  </div>
+  <div><span class="word-grammar">noun; yoginīs (fierce goddesses)</span></div>
+  
+  <p class="word-meaning lang-en">yoginīs</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगिनी</p>
+  <div class="word-usage">
+    <div class="deva">नञ्चहीम् जोगिनि।</div>
+    <div class="usage-iast">nañcahīm jogini.</div>
+    <div class="usage-meaning lang-en">The yoginīs dance.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योगिनी नाचतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">अन्तावरीं</span>
+    <span class="word-iast">antāvarīṃ</span>
+  </div>
+  <div><span class="word-grammar">noun; entrails</span></div>
+  
+  <p class="word-meaning lang-en">intestines</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आतडी</p>
+  <div class="word-usage">
+    <div class="deva">अन्तावरीं गहि उड़त।</div>
+    <div class="usage-iast">antāvarīṃ gahi uṛata.</div>
+    <div class="usage-meaning lang-en">Flying, clutching entrails.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आतडी धरून उडतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गुड़ई</span>
+    <span class="word-iast">guṛaī</span>
+  </div>
+  <div><span class="word-grammar">noun; kites</span></div>
+  
+  <p class="word-meaning lang-en">kites</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पतंग</p>
+  <div class="word-usage">
+    <div class="deva">गुड़ई उड़आवहीम्।</div>
+    <div class="usage-iast">guṛaī uṛāvahīm.</div>
+    <div class="usage-meaning lang-en">They fly kites.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते पतंग उडवतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मायानाथ</span>
+    <span class="word-iast">māyānātha</span>
+  </div>
+  <div><span class="word-grammar">noun; master of māyā</span></div>
+  
+  <p class="word-meaning lang-en">the Lord of illusion</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायानाथ</p>
+  <div class="word-usage">
+    <div class="deva">मायानाथ कौतुक कर् यो।</div>
+    <div class="usage-iast">māyānātha kautuka kar yo.</div>
+    <div class="usage-meaning lang-en">The master of māyā made sport.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मायानाथाने क्रीडा केली.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>This is the Mānas&#x27;s most cinematic chhand - and its most theologically loaded. The first movement is the śmaśāna-carnival: jackals, bhūtas, yoginīs dancing with skull-cymbals - war as a festival of the fierce goddesses, the battlefield become a cremation ground celebrating. The second movement is military: Triśirā, Khara, Dūṣaṇa rally; countless weapons fly &#x27;ekahi bārahīṃ&#x27; (all at once); Rāma in &#x27;nimiṣa&#x27; (a blink) wards them off and plants &#x27;dasa dasa bisikha&#x27; (ten arrows each) in every chief&#x27;s breast. Then the miracle: &#x27;sura muni sabhaya prabhu dekhi, māyānātha ati kautuka karyo - dekhahi paraspara Rāma&#x27; - the gods behold Rāma after Rāma: the Lord multiplies, one Rāma per demon, &#x27;ripudala lari maryo&#x27; - slaying as they fought. The many are met by the Many - unity expressing itself as multitude to answer multitude. The gods &#x27;feared&#x27; (sura ḍarata) seeing fourteen thousand against one - even heaven did the arithmetic of despair before witnessing the mathematics of grace.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>हा मानसाचा सर्वात चित्रमय छंद आहे - आणि सर्वात धर्मशास्त्रीयदृष्ट्या भरलेला. पहिली हालचाल स्मशान-उत्सव आहे: कोल्हे, भूते, कपाल-टाळ वाजवणाऱ्या नाचणाऱ्या योगिनी - भयंकर देवतांचा उत्सव म्हणून युद्ध, रणभूमी स्मशान बनून साजरी करते. दुसरी हालचाल लष्करी आहे: त्रिशिरा, खर, दूषण पुन्हा एकत्र येतात; असंख्य शस्त्रे &#x27;एकहि बारहीं&#x27; (एकाच वेळी) उडतात; राम &#x27;निमिष&#x27; (डोळ्याची पापणी) मध्ये त्यांना निवारतो आणि प्रत्येक नायकाच्या छातीत &#x27;दस दस बिसिख&#x27; (दहा-दहा बाण) रोवतो. मग चमत्कार: &#x27;सुर मुनि सभय प्रभु देखि, मायानाथ अति कौतुक कर् यो - देखहि परसपर राम&#x27; - देव रामामागून राम पाहतात: प्रभू गुणित होतो, प्रत्येक राक्षसासाठी एक राम, &#x27;रिपुदल लरि मर् यो&#x27; - लढता लढता मारताना. अनेकांना अनेक भेटतात - समूहाला उत्तर देण्यासाठी समूह म्हणून व्यक्त होणारी एकता. देव &#x27;घाबरले&#x27; (सुर डरत) एकाविरुद्ध चौदा हजार पाहून - कृपेचे गणित पाहण्यापूर्वी स्वर्गानेही निराशेचे अंकगणित केले.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mānas Pīyūṣa</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa calls dekhahi paraspara Rāma the chhand&#x27;s doctrinal summit: the One becomes many without ceasing to be One - this is no māyā-trick but the Lord&#x27;s aiśvarya (sovereignty), the same power by which Kṛṣṇa multiplied for the gopīs. The commentator notes the gods&#x27; fear as their confession: even heaven computes by numbers until grace shows its arithmetic.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूष देखहि परसपर राम ला छंदाचे सैद्धान्तिक शिखर म्हणतो: एक अनेक होतो, एक राहूनच - ही मायेची युक्ती नव्हे, तर प्रभूचे ऐश्वर्य (सार्वभौमता), तीच शक्ती जिने कृष्ण गोपींसाठी गुणित झाला. टीकाकार देवांच्या भीतीला त्यांची कबुली मानतो: कृपा आपले अंकगणित दाखवेपर्यंत स्वर्गही संख्यांनी हिशेब करतो.</p></div></div><div class="commentary"><div class="src">Gītā Press ṭīkā</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar&#x27;s ṭīkā reads the śmaśāna imagery (jackals, yoginīs, skulls) as the battle&#x27;s true metaphysics: this is Dakṣiṇāmūrti&#x27;s dance-floor - destruction as worship, the fierce goddesses celebrating adharma&#x27;s dissolution. The ṭīkā adds that every demon saw his own Rāma: each jīva meets the Lord alone - multitude is no shelter from the personal encounter.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दारांची टीका स्मशान-प्रतिमांना (कोल्हे, योगिनी, कवट्या) युद्धाचे खरे तत्त्वज्ञान मानते: हे दक्षिणामूर्तीचे नृत्यांगण आहे - उपासना म्हणून विनाश, अधर्माच्या विलयाचा भयंकर देवतांकडून उत्सव. टीका जोडते की प्रत्येक राक्षसाने आपला राम पाहिला: प्रत्येक जीव प्रभूला एकटाच भेटतो - वैयक्तिक भेटीपासून समूह आश्रय नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-263.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Araṇyakāṇḍa Chhand (after Araṇyakāṇḍa Dohā 19ख)</div></a><a class="next" href="verse-265.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Araṇyakāṇḍa Dohā 20क</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

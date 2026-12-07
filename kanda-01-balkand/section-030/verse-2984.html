@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bālakāṇḍa Chhanda (after Dohā 315) — Rāmcharitmānas: “जनु बाजि बेषु बनाइ मनसिजु राम हित अति सोहई।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Bālakāṇḍa Chhanda (after Dohā 315) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Balkand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">बालकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 30</a><span>&rsaquo;</span>
+  <span class="here">Bālakāṇḍa Chhanda (after Dohā 315)</span>
+</div>
+<h1>Bālakāṇḍa Chhanda (after Dohā 315)</h1>
+<p class="meta">Balkand &middot; बालकाण्ड &middot; Chhanda (stanza)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">याज्ञवल्क्यः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Yājñavalkya</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">जनु बाजि बेषु बनाइ मनसिजु राम हित अति सोहई।<br>आपनें बय बल रूप गुन गति सकल भुवन बिमोहई॥<br>जगमगाति जीनु जराव जोति सुमोति मनि मानिक लगे।<br>किंकिनि ललाम लगामु ललित बिलोकिसुर नर मुनि ठगे॥</div>
+  <div class="verse-iast">janu bāji beṣu banāi manasiju rāma hita ati sohaī.<br>āpanauṃ baya bala rūpa guna gati sakala bhuvana bimohai..<br>jagamgāti jīnu jarāva joti sumoti mani mānika lage.<br>kiṃkini lalāma lagāmu lalita bilokisura nara muni ṭhage..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">जनु बाजि बेषु बनाइ । मनसिजु राम हित । अति सोहई ॥<br>आपनें बय बल रूप गुन गति । सकल भुवन बिमोहई ॥<br>जगमगाति जीनु जराव जोति । सुमोति मनि मानिक लगे ॥<br>किंकिनि ललाम लगामु ललित । बिलोकिसुर नर मुनि ठगे ॥</div><div class="vig-iast">janu bāji beṣu banāi . manasiju rāma hita . ati sohaī ..<br>āpanauṃ baya bala rūpa guna gati . sakala bhuvana bimohai ..<br>jagamgāti jīnu jarāva joti . sumoti mani mānika lage ..<br>kiṃkini lalāma lagāmu lalita . bilokisura nara muni ṭhage ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">जनु बाजि बेषु बनाइ मनसिजु राम हित अति सोहई आपनें बय बल रूप गुन गति सकल भुवन बिमोहई जगमगाति जीनु जराव जोति सुमोति मनि मानिक लगे किंकिनि ललाम लगामु ललित बिलोकिसुर नर मुनि ठगे ।</div><div class="vig-iast">janu bāji beṣu banāi manasiju rāma hita ati sohaī āpaneṃ baya bala rūpa guna gati sakala bhuvana bimohaī jagamagāti jīnu jarāva joti sumoti mani mānika lage kiṅkini lalāma lagāmu lalita bilokisura nara muni ṭhage ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>As if Manasija (Kāma), taking a horse&#x27;s form for Rāma&#x27;s sake, shone exceedingly; with his age, strength, beauty, virtues, and gait he enchanted all worlds. The glittering jewel-studded saddle glowed with light, set with fine gems and rubies; seeing its lovely bridle with bells, gods, men, and sages were spellbound.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जणू मनसिजाने (कामदेवाने) रामासाठी घोड्याचा वेश धारण करून अत्यंत शोभला; आपले वय, बळ, रूप, गुण आणि गती यांनी तो सर्व लोकांना मोहित करतो. झगमगणारी रत्नजडित खोगीर प्रकाशाने तळपत होती, उत्तम मणी आणि माणिके बसवलेली; घंटा असलेला सुंदर लगाम पाहून देव, मानव आणि मुनी ठगले गेले.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मनसिजु</span>
+    <span class="word-iast">manasiju</span>
+  </div>
+  <div><span class="word-grammar">noun masculine</span></div>
+  
+  <p class="word-meaning lang-en">Manasija (Kāma)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनसिज</p>
+  <div class="word-usage">
+    <div class="deva">जनु मनसिजु।</div>
+    <div class="usage-iast">janu manasiju.</div>
+    <div class="usage-meaning lang-en">As if Manasija.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जणू मनसिज.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बिमोहई</span>
+    <span class="word-iast">bimohai</span>
+  </div>
+  <div><span class="word-grammar">verb present 3rd sg.</span></div>
+  
+  <p class="word-meaning lang-en">enchants</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मोहित करतो</p>
+  <div class="word-usage">
+    <div class="deva">भुवन बिमोहई।</div>
+    <div class="usage-iast">bhuvana bimohai.</div>
+    <div class="usage-meaning lang-en">Enchants the worlds.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लोकांना मोहित करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जीनु</span>
+    <span class="word-iast">jīnu</span>
+  </div>
+  <div><span class="word-grammar">noun neuter</span></div>
+  
+  <p class="word-meaning lang-en">saddle</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खोगीर</p>
+  <div class="word-usage">
+    <div class="deva">जगमगाति जीनु।</div>
+    <div class="usage-iast">jagamgāti jīnu.</div>
+    <div class="usage-meaning lang-en">The glittering saddle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झगमगणारे खोगीर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किंकिनि</span>
+    <span class="word-iast">kiṃkini</span>
+  </div>
+  <div><span class="word-grammar">noun feminine</span></div>
+  
+  <p class="word-meaning lang-en">small bell</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घंटा</p>
+  <div class="word-usage">
+    <div class="deva">किंकिनि लगामु।</div>
+    <div class="usage-iast">kiṃkini lagāmu.</div>
+    <div class="usage-meaning lang-en">The bell-adorned bridle.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>घंटा असलेला लगाम.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">ठगे</span>
+    <span class="word-iast">ṭhage</span>
+  </div>
+  <div><span class="word-grammar">verb past 3rd pl.</span></div>
+  
+  <p class="word-meaning lang-en">were spellbound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ठगले गेले</p>
+  <div class="word-usage">
+    <div class="deva">मुनि ठगे।</div>
+    <div class="usage-iast">muni ṭhage.</div>
+    <div class="usage-meaning lang-en">The sages were spellbound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मुनी ठगले गेले.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The chhanda: &#x27;janu bāji beṣu banāi manasiju rāma hita ati sohaī&#x27; — &#x27;AS IF (janu) MANASIJA (manasiju), TAKING (banāi) a HORSE&#x27;S (bāji) FORM (beṣu) for RĀMA&#x27;S (rāma hita) SAKE, SHONE (sohaī) EXCEEDINGLY (ati)&#x27;; &#x27;āpanauṃ baya bala rūpa guna gati sakala bhuvana bimohai&#x27; — &#x27;with his AGE (baya), STRENGTH (bala), BEAUTY (rūpa), VIRTUES (guna), GAIT (gati) he ENCHANTS (bimohai) ALL (sakala) WORLDS (bhuvana)&#x27;; &#x27;jagamgāti jīnu jarāva joti sumoti mani mānika lage&#x27; — &#x27;the GLITTERING (jagamgāti) SADDLE (jīnu), INLAID (jarāva), GLOWED (joti) with light, set with FINE (sumoti) GEMS (mani) and RUBIES (mānika)&#x27;; &#x27;kiṃkini lalāma lagāmu lalita bilokisura nara muni ṭhage&#x27; — &#x27;SEEING (biloki) the LOVELY (lalita) BRIDLE (lagāmu) with BELLS (kiṃkini), GODS (sura), MEN (nara), SAGES (muni) were SPELLBOUND (ṭhage)&#x27;: the chhanda — &#x27;manasiju&#x27; (Manasija): the KĀMA-RŪPA — Kāma as the horse; &#x27;bimohai&#x27; (enchants): the MOHANA — the enchantment; &#x27;ṭhage&#x27; (spellbound): the STAMBHA — the spellbound gods.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>छंद: &#x27;जनु बाजि बेषु बनाइ मनसिजु राम हित अति सोहई&#x27; — &#x27;जणू (जनु) मनसिजाने (मनसिजु) रामासाठी (राम हित) घोड्याचा (बाजि) वेश (बेषु) धारण करून (बनाइ) अत्यंत (अति) शोभला (सोहई)&#x27;; &#x27;आपनें बय बल रूप गुन गति सकल भुवन बिमोहई&#x27; — &#x27;आपले वय (बय), बळ (बल), रूप (रूप), गुण (गुन), गती (गति) यांनी तो सर्व (सकल) लोकांना (भुवन) मोहित (बिमोहई) करतो&#x27;; &#x27;जगमगाति जीनु जराव जोति सुमोति मनि मानिक लगे&#x27; — &#x27;झगमगणारे (जगमगाति) खोगीर (जीनु), जडाव (जराव) केलेले, प्रकाशाने (जोति) तळपत होते, उत्तम (सुमोति) मणी (मनि) आणि माणिके (मानिक) बसवलेली&#x27;; &#x27;किंकिनि ललाम लगामु ललित बिलोकिसुर नर मुनि ठगे&#x27; — &#x27;घंटा (किंकिनि) असलेला सुंदर (ललित) लगाम (लगामु) पाहून (बिलोकि) देव (सुर), मानव (नर), मुनी (मुनि) ठगले (ठगे) गेले&#x27;: छंद — &#x27;मनसिजु&#x27; (मनसिज): कामरूप — घोडा म्हणून कामदेव; &#x27;बिमोहई&#x27; (मोहित करतो): मोहन — मोहिनी; &#x27;ठगे&#x27; (ठगले गेले): स्तंभ — स्तंभित देव.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar notes &#x27;manasiju&#x27; (Manasija): the KĀMA — Kāma, mind-born; &#x27;bimohai&#x27; (enchants): the MOHANA-ŚAKTI — the power to enchant; &#x27;jīnu jarāva&#x27; (inlaid saddle): the AIŚVARYA — the splendour; &#x27;ṭhage&#x27; (spellbound): the STAMBHANA — the spellbinding.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार &#x27;मनसिजु&#x27; (मनसिज) नोंदवतात: काम — मनोज; &#x27;बिमोहई&#x27; (मोहित करतो): मोहनशक्ती — मोहित करण्याची शक्ती; &#x27;जीनु जराव&#x27; (जडाव खोगीर): ऐश्वर्य — वैभव; &#x27;ठगे&#x27; (ठगले गेले): स्तंभन — स्तंभित करणे.</p></div></div><div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa notes &#x27;rāma hita&#x27; (for Rāma&#x27;s sake): the SEVĀ — the Pīyūṣa&#x27;s service: even Kāma serves Rāma; &#x27;sakala bhuvana&#x27; (all worlds): the TRAILOKYA — the three worlds; &#x27;sura nara muni&#x27; (gods, men, sages): the TRIVIDHA-DRAṢṬĀ — the three kinds of seers.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार &#x27;राम हित&#x27; (रामासाठी) नोंदवतात: सेवा — पीयूषकारांची सेवा: कामदेवही रामाची सेवा करतो; &#x27;सकल भुवन&#x27; (सर्व लोक): त्रैलोक्य — तिन्ही लोक; &#x27;सुर नर मुनि&#x27; (देव, मानव, मुनी): त्रिविधद्रष्टा — तीन प्रकारचे द्रष्टे.</p></div></div>
+
+<div class="pagenav"><a href="verse-2983.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Bālakāṇḍa Chaupaī (after Dohā 315) (caraṇs 3–4)</div></a><a class="next" href="verse-2985.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Bālakāṇḍa Dohā 316</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

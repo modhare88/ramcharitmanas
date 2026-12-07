@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayodhyākāṇḍa Chaupaī (after Dohā 183) — Rāmcharitmānas: “तात भरत अस काहे न कहहू । प्रान समान राम प्रिय अहहू ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Ayodhyākāṇḍa Chaupaī (after Dohā 183) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 17</a><span>&rsaquo;</span>
+  <span class="here">Ayodhyākāṇḍa Chaupaī (after Dohā 183)</span>
+</div>
+<h1>Ayodhyākāṇḍa Chaupaī (after Dohā 183)</h1>
+<p class="meta">Ayodhyakand &middot; अयोध्याकाण्ड &middot; Chaupaī</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">वसिष्ठः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Vasiṣṭha (to Bharata)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">चौपाई</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Caupāī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">तात भरत अस काहे न कहहू । प्रान समान राम प्रिय अहहू ।</div>
+  <div class="verse-iast">tāta bharata asa kāhe na kahahū . prāna samāna rāma priya ahahū .</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">तात भरत अस काहे न कहहू । प्रान समान राम प्रिय अहहू ।</div><div class="vig-iast">tāta bharata asa kāhe na kahahū . prāna samāna rāma priya ahahū .</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">तात भरत अस काहे न कहहू । प्रान समान राम प्रिय अहहू ।</div><div class="vig-iast">tāta bharata asa kāhe na kahahū । prāna samāna rāma priya ahahū ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Dear Bharata, why do you speak thus? You are as dear to Rāma as his own life.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>प्रिय भरता, असे का बोलतोस? तू रामाला प्राणासमान प्रिय आहेस.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">तात</span>
+    <span class="word-iast">tāta</span>
+  </div>
+  <div><span class="word-grammar">vocative: dear child, dear son (guru&#x27;s affectionate address)</span></div>
+  
+  <p class="word-meaning lang-en">dear child</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय बाळा</p>
+  <div class="word-usage">
+    <div class="deva">तात, सुनहु बचन मोरा।</div>
+    <div class="usage-iast">tāta, sunahu bacana morā.</div>
+    <div class="usage-meaning lang-en">Dear child, hear my words.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय बाळा, माझे शब्द ऐक.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">काहे</span>
+    <span class="word-iast">kāhe</span>
+  </div>
+  <div><span class="word-grammar">interrogative: why, wherefore</span></div>
+  
+  <p class="word-meaning lang-en">why</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>का</p>
+  <div class="word-usage">
+    <div class="deva">काहे न कहहु सत्य बाता।</div>
+    <div class="usage-iast">kāhe na kahahu satya bātā.</div>
+    <div class="usage-meaning lang-en">Why do you not speak the true words?</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सत्य गोष्ट का बोलत नाहीस?</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रान समान</span>
+    <span class="word-iast">prāna samāna</span>
+  </div>
+  <div><span class="word-grammar">phrase: प्रान (life) + समान (like, equal); dear as life</span></div>
+  
+  <p class="word-meaning lang-en">dear as life</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्राणासमान</p>
+  <div class="word-usage">
+    <div class="deva">प्रान-समान प्रिय मोहि रामा।</div>
+    <div class="usage-iast">prāna-samāna priya mohi rāmā.</div>
+    <div class="usage-meaning lang-en">Rāma is dear to me as life.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>राम मला प्राणासमान प्रिय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रिय</span>
+    <span class="word-iast">priya</span>
+  </div>
+  <div><span class="word-grammar">adjective: dear, beloved</span></div>
+  
+  <p class="word-meaning lang-en">dear</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रिय</p>
+  <div class="word-usage">
+    <div class="deva">प्रिय-जन कहँ तजत न नाथा।</div>
+    <div class="usage-iast">priya-jana kaham̐ tajata na nāthā.</div>
+    <div class="usage-meaning lang-en">The Lord abandons not His dear folk.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नाथ आपल्या प्रिय जनांना सोडत नाहीत.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The guru speaks — not with doctrine first, but with a question: &#x27;Dear Bharata, why do you speak thus?&#x27; Before correcting, he loosens the knot. And then the revealed fact, stated flatly: you are dear to Rāma as his own life. Against Bharata&#x27;s &#x27;except me,&#x27; Vasiṣṭha sets heaven&#x27;s census: no exceptions. The bhakta learns how the guru works with despair — not by arguing the sufferer out of it, but by stating the larger truth so quietly that self-accusation begins to sound like what it is: a grief talking, not a fact.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गुरू बोलतात — आधी सिद्धान्ताने नव्हे, तर प्रश्नाने: &#x27;प्रिय भरता, असे का बोलतोस?&#x27; दुरुस्त करण्याआधी, ते गाठ सैल करतात. आणि मग प्रकट सत्य, सपाटपणे सांगितलेले: तू रामाला प्राणासमान प्रिय आहेस. भरतांच्या &#x27;मी वगळता&#x27; विरुद्ध वसिष्ठ स्वर्गाची जनगणना मांडतात: अपवाद नाहीत. भक्त गुरू नैराश्याशी कसे वागतात हे शिकतो — दुःखिताला त्यातून युक्तिवादाने बाहेर काढून नव्हे, तर मोठे सत्य इतक्या शांतपणे सांगून की आत्मारोप ते जे आहे तसे वाटू लागते: बोलणारे दुःख, तथ्य नव्हे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar&#x27;s ṭīkā identifies the speaker as Vasiṣṭha: &#x27;tāta&#x27; — dear child — is the guru&#x27;s address, tender and authoritative at once. The question &#x27;asa kāhe na kahahū&#x27; — why do you speak thus? — is read not as rebuke but as the guru&#x27;s refusal to accept Bharata&#x27;s self-accusation at face value. &#x27;Prāna samāna&#x27; — dear as life: the ṭīkā notes Vasiṣṭha corrects Bharata&#x27;s &#x27;mo binu&#x27; (except me) of verse 1633 with revealed fact — Rāma&#x27;s love does not except Bharata; it excepts no one.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दारांची टीका वक्ता वसिष्ठ म्हणून ओळखते: &#x27;तात&#x27; — प्रिय बाळा — गुरूंचे संबोधन, एकाच वेळी मृदु आणि अधिकृत. &#x27;अस काहे न कहहू&#x27; — असे का बोलतोस? — प्रश्न फटकार म्हणून नव्हे, तर भरतांच्या आत्मारोपाला दर्शनी मूल्याने स्वीकारण्यास गुरूंचा नकार म्हणून वाचला आहे. &#x27;प्रान समान&#x27; — प्राणासमान: टीका नोंदवते की वसिष्ठ 1633 च्या भरतांच्या &#x27;मो बिनु&#x27; (मी वगळता) ची प्रकट सत्याने दुरुस्ती करतात — रामांचे प्रेम भरतांना वगळत नाही; ते कोणालाही वगळत नाही.</p></div></div><div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa hears the guru&#x27;s pedagogy: he does not begin with doctrine but with a question — &#x27;why do you speak thus?&#x27; The commentator notes this is the Mānas&#x27;s method with the despairing: first loosen the knot of self-accusation with a question, then retie with truth. &#x27;Rāma priya ahahū&#x27; is stated as fact, not comfort: Vasiṣṭha speaks from jñāna-dṛṣṭi (wisdom-vision), seeing the love that Bharata&#x27;s grief hides from himself.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार गुरूंची अध्यापनपद्धती ऐकतात: ते सिद्धान्ताने सुरुवात करत नाहीत, तर प्रश्नाने — &#x27;असे का बोलतोस?&#x27; टीकाकार नोंदवतात की ही निराशांशी मानसाची पद्धत: आधी प्रश्नाने आत्मारोपाची गाठ सैल करा, मग सत्याने पुन्हा बांधा. &#x27;राम प्रिय अहहू&#x27; तथ्य म्हणून सांगितले आहे, सांत्वन म्हणून नव्हे: वसिष्ठ ज्ञानदृष्टीने बोलतात, ते प्रेम पाहत जे भरतांचे दुःख त्यांच्यापासून लपवते.</p></div></div>
+
+<div class="pagenav"><a href="verse-1658.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 183)</div></a><a class="next" href="verse-1660.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 183)</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

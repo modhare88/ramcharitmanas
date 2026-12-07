@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayodhyākāṇḍa Chhand (after Dohā 99) — Rāmcharitmānas: “पद-कमल धाइ चढाइ नाव न, नाथ उतराई वहाँ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Ayodhyākāṇḍa Chhand (after Dohā 99) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 10</a><span>&rsaquo;</span>
+  <span class="here">Ayodhyākāṇḍa Chhand (after Dohā 99)</span>
+</div>
+<h1>Ayodhyākāṇḍa Chhand (after Dohā 99)</h1>
+<p class="meta">Ayodhyakand &middot; अयोध्याकाण्ड &middot; Chhand (stanza)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">केवटः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Kevata (the ferryman)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">पद-कमल धाइ चढाइ नाव न, नाथ उतराई वहाँ।<br>मोहि राम रोउरि-आन दसरथ, सपथ सब साँची कहाँ ।<br>बरु तीर मारहु लखन पै जब, लगि न पाय पखारिहौँ ।<br>तबलगि न तुलसीदास-नाथ, कृपाल पार उतारिहाँ ॥४॥</div>
+  <div class="verse-iast">pada-kamala dhāi caḍhāi nāva na, nātha utarāī vahām̐.<br>mohi rāma rouri-āna dasaratha, sapatha saba sām̐cī kahām̐ .<br>baru tīra mārahu lakhana pai jaba, lagi na pāya pakhārihaum̐ .<br>tabalagi na tulasīdāsa-nātha, kṛpāla pāra utārihām̐ ..4..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">पद-कमल धाइ चढाइ नाव न, नाथ उतराई वहाँ।<br>मोहि राम रोउरि-आन दसरथ, सपथ सब साँची कहाँ ।<br>बरु तीर मारहु लखन पै जब, लगि न पाय पखारिहौँ ।<br>तबलगि न तुलसीदास-नाथ, कृपाल पार उतारिहाँ ॥४॥</div><div class="vig-iast">pada-kamala dhāi caḍhāi nāva na, nātha utarāī vahām̐.<br>mohi rāma rouri-āna dasaratha, sapatha saba sām̐cī kahām̐ .<br>baru tīra mārahu lakhana pai jaba, lagi na pāya pakhārihaum̐ .<br>tabalagi na tulasīdāsa-nātha, kṛpāla pāra utārihām̐ ..4..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">नाथ पद-कमल धाइ चढाइ नाव न उतराई वहाँ मोहि राम रोउरि-आन दसरथ सपथ सब साँची कहाँ । बरु तीर मारहु लखन पै जब लगि न पाय पखारिहौँ तबलगि न तुलसीदास-नाथ कृपाल पार उतारिहाँ ।</div><div class="vig-iast">nātha pada-kamala dhāi caḍhāi nāva na utarāī vahāṃ mohi rāma rouri-āna dasaratha sapatha saba sāṃcī kahāṃ । baru tīra mārahu lakhana pai jaba lagi na pāya pakhārihauṃ tabalagi na tulasīdāsa-nātha kṛpāla pāra utārihāṃ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>I shall not take You aboard, Lord, till I have washed Your lotus feet — and I want no fare. By Rāma, by your own oath, by Daśaratha — I swear I speak the truth: shoot your arrows at me if you will, Lakṣmaṇa — but until I have washed Your feet, O gracious Lord of Tulsidas, I shall not ferry You across.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>तुमचे चरणकमल धुतल्याशिवाय मी तुम्हाला नावेत चढवणार नाही, नाथ — आणि मला भाडे नको. रामाची, तुमची स्वतःची, दशरथाची शपथ — मी खरे सांगतो: लक्ष्मणा, हवे तर माझ्यावर बाण मारा — पण तुमचे पाय धुतल्याशिवाय, हे तुलसीदासांच्या कृपाळू नाथा, मी तुम्हाला पार नेणार नाही.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">धाइ</span>
+    <span class="word-iast">dhāi</span>
+  </div>
+  <div><span class="word-grammar">absolutive (conjunctive participle) of धोना (to wash); &#x27;having washed&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having washed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धुऊन</p>
+  <div class="word-usage">
+    <div class="deva">पाय धाइ आसन बैठारे।</div>
+    <div class="usage-iast">pāya dhāi āsana baiṭhāre.</div>
+    <div class="usage-meaning lang-en">Having washed the feet, they seated him.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाय धुऊन त्यांनी त्याला बसवले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चढाइ</span>
+    <span class="word-iast">caḍhāi</span>
+  </div>
+  <div><span class="word-grammar">causative absolutive of चढ़ना (to board, climb); &#x27;having caused to embark&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having taken aboard, having caused to board</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>नावेत चढवून</p>
+  <div class="word-usage">
+    <div class="deva">सबन को नाव चढाइ पार उतारे।</div>
+    <div class="usage-iast">sabana ko nāva caḍhāi pāra utāre.</div>
+    <div class="usage-meaning lang-en">Having taken everyone aboard, he ferried them across.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्वांना नावेत चढवून त्याने पार नेले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उतराई</span>
+    <span class="word-iast">utarāī</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine; fare paid for being ferried across</span></div>
+  
+  <p class="word-meaning lang-en">ferry-fare, crossing fee</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उतराई, पार नेण्याचे भाडे</p>
+  <div class="word-usage">
+    <div class="deva">केवट ने उतराई न लीन्ही।</div>
+    <div class="usage-iast">kevaṭa ne utarāī na līnhī.</div>
+    <div class="usage-meaning lang-en">The ferryman took no fare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केवटाने भाडे घेतले नाही.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">आन</span>
+    <span class="word-iast">āna</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine; oath, vow (आन = pledge)</span></div>
+  
+  <p class="word-meaning lang-en">oath, solemn pledge</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शपथ, आण</p>
+  <div class="word-usage">
+    <div class="deva">राम की आन खाता हूँ।</div>
+    <div class="usage-iast">rāma kī āna khātā hūṃ.</div>
+    <div class="usage-meaning lang-en">I swear by Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी रामाची शपथ घेतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बरु</span>
+    <span class="word-iast">baru</span>
+  </div>
+  <div><span class="word-grammar">adverb; &#x27;rather, sooner&#x27; — expressing preference</span></div>
+  
+  <p class="word-meaning lang-en">rather, sooner</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उलट, आधीच</p>
+  <div class="word-usage">
+    <div class="deva">बरु मरिहौं, पै झूठ न बोलिहौं।</div>
+    <div class="usage-iast">baru marihauṃ, pai jhūṭha na bolihauṃ.</div>
+    <div class="usage-meaning lang-en">I would rather die than speak a lie.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>खोटे बोलण्यापेक्षा मी मरायला तयार आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मारहु</span>
+    <span class="word-iast">mārahu</span>
+  </div>
+  <div><span class="word-grammar">imperative plural (respectful) of मारना (to strike, shoot)</span></div>
+  
+  <p class="word-meaning lang-en">strike, shoot (respectful plural)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारा (आदरार्थी)</p>
+  <div class="word-usage">
+    <div class="deva">तीर मारहु, पीछे न हटहु।</div>
+    <div class="usage-iast">tīra mārahu, pīche na haṭahu.</div>
+    <div class="usage-meaning lang-en">Shoot the arrow, do not step back.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण मारा, मागे हटू नका.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पखारिहौं</span>
+    <span class="word-iast">pakhārihauṃ</span>
+  </div>
+  <div><span class="word-grammar">1st singular future of पखारना (to wash the feet)</span></div>
+  
+  <p class="word-meaning lang-en">I shall wash</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी धुईन</p>
+  <div class="word-usage">
+    <div class="deva">प्रभु-पाय पखारिहौं प्रेम सहित।</div>
+    <div class="usage-iast">prabhu-pāya pakhārihauṃ prema sahita.</div>
+    <div class="usage-meaning lang-en">I shall wash the Lord&#x27;s feet with love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी प्रभूचे पाय प्रेमाने धुईन.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उतारिहौं</span>
+    <span class="word-iast">utārihauṃ</span>
+  </div>
+  <div><span class="word-grammar">1st singular future of उतारना (to ferry across, take over)</span></div>
+  
+  <p class="word-meaning lang-en">I shall ferry across</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी पार नेईन</p>
+  <div class="word-usage">
+    <div class="deva">सबन को पार उतारिहौं।</div>
+    <div class="usage-iast">sabana ko pāra utārihauṃ.</div>
+    <div class="usage-meaning lang-en">I shall ferry everyone across.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मी सर्वांना पार नेईन.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Prose can no longer hold this love, so it breaks into song — the chhand erupts. Kevata stakes everything on one washing of the feet: his boat, his livelihood, even his life (let Lakṣmaṇa shoot!). The triple oath binds the Lord by what He holds dearest — His name, His word, His father. This is the madness of prem, which the world calls stubbornness and the saints call firmness. When love is total, even defying God becomes a form of worship.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गद्याला हे प्रेम आता धरता येत नाही, म्हणून ते गीतात फुटते — छन्द उसळतो. केवट एका चरणधुण्यावर सर्व पणाला लावतो: आपली नाव, आपली उपजीविका, आपले प्राणसुद्धा (लक्ष्मणा, बाण मार!). तिहेरी शपथ प्रभूला त्यांना सर्वाधिक प्रिय असलेल्याने बांधते — त्यांचे नाव, त्यांचे वचन, त्यांचे पिता. हेच प्रेमाचे वेड आहे, जिला जग हट्ट म्हणते आणि संत दृढता म्हणतात. जेव्हा प्रेम संपूर्ण असते, तेव्हा देवाला विरोध करणेही उपासनेचे रूप बनते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa dwells on the triple oath — by Rāma (the Lord&#x27;s own name), by राउरि आन (the Lord&#x27;s own oath), and by Daśaratha: Kevata binds heaven and earth, showing his grasp of what truly binds the Lord — His own word and His father&#x27;s. तुलसीदास-नाथ is read as the poet signing his name into the verse, claiming this gracious Lord as his own personal deity.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार तिहेरी शपथेवर लक्ष केंद्रित करतात — रामाची (प्रभूचेच नाव), राउरि आन (प्रभूचीच शपथ) आणि दशरथाची: केवट स्वर्ग आणि पृथ्वी बांधून टाकतो, प्रभूला खरोखर काय बांधते हे त्याला कळते — त्यांचेच वचन आणि त्यांच्या पित्याचे. &#x27;तुलसीदास-नाथ&#x27; हे कवीने आपले नाव श्लोकात सही केल्यासारखे वाचले आहे — हा कृपाळू प्रभू आपलेच आराध्य म्हणून दावा करणे.</p></div></div><div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar notes that the martial, defiant rhythm of the chhand suits the boatman&#x27;s resolve, and glosses बरु (rather, sooner) and the future forms पखारिहौं/उतारिहौं. The ṭīkā observes the logic of prem: Kevata prefers Lakṣmaṇa&#x27;s arrows to missing the foot-washing — love&#x27;s arithmetic inverts all ordinary calculation.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार नोंदवतात की छन्दाची लढाऊ, हट्टी लय नावाड्याच्या निर्धाराला शोभते, आणि बरु (उलट, आधी) व भविष्यकाळी रूपे पखारिहौं/उतारिहौं स्पष्ट करतात. टीका प्रेमाचे गणित नोंदवते: केवटाला चरण धुणे हुकण्यापेक्षा लक्ष्मणाचे बाण परवडतात — प्रेमाचे अंकगणित सर्व सामान्य हिशेब उलटे करते.</p></div></div><div class="commentary"><div class="src">Rambhadracharya (Mānas-bhāva)</div><div class="lang-en"><div class="trans-label">English</div><p>Rambhadracharya marvels at Tulsidas&#x27;s artistry: the lowliest character of the kāṇḍa is given the grandest metre — the chhand — ennobling the boatman. The verse&#x27;s sound-sculpture, with its hammering futures (पखारिहौं... उतारिहौं), enacts a will that no god and no brother can bend. This, he says, is dṛḍhatā — the firmness of love the Gītā calls sthitaprajñatā in another guise.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामभद्राचार्य तुलसीदासांच्या कलेवर चकित होतात: काण्डातील सर्वात हीन पात्राला सर्वात भव्य वृत्त — छन्द — दिले आहे, नावाड्याला उन्नत करणारे. भविष्यकाळांच्या ठोश्यासारख्या नादाने (पखारिहौं... उतारिहौं) वाजणारे या श्लोकाचे नादशिल्प अशी इच्छाशक्ती साकारते जिला कोणी देव वा भाऊ वाकवू शकत नाही. हीच दृढता — प्रेमाची स्थिरता, जिला गीता दुसऱ्या रूपात स्थितप्रज्ञता म्हणते — असे ते म्हणतात.</p></div></div>
+
+<div class="pagenav"><a href="verse-903.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 99)</div></a><a class="next" href="verse-905.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Ayodhyākāṇḍa Soraṭhā 100</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

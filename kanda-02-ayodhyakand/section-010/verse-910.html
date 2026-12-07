@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100) — Rāmcharitmānas: “पद-नख निरखि देवसरि हरषी । सुनि प्रभु बचन माहि मति करषी।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 10</a><span>&rsaquo;</span>
+  <span class="here">Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100)</span>
+</div>
+<h1>Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100)</h1>
+<p class="meta">Ayodhyakand &middot; अयोध्याकाण्ड &middot; Chaupaī</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">तुलसीदासः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Tulasīdāsa (narrator)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">चौपाई</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Caupāī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">पद-नख निरखि देवसरि हरषी । सुनि प्रभु बचन माहि मति करषी।</div>
+  <div class="verse-iast">pada-nakha nirakhi devasari haraṣī . suni prabhu bacana māhi mati karaṣī.</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">पद-नख निरखि देवसरि हरषी । सुनि प्रभु बचन माहि मति करषी।</div><div class="vig-iast">pada-nakha nirakhi devasari haraṣī . suni prabhu bacana māhi mati karaṣī.</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">पद-नख निरखि देवसरि हरषी । सुनि प्रभु बचन माहि मति करषी ।</div><div class="vig-iast">pada-nakha nirakhi devasari haraṣī । suni prabhu bacana māhi mati karaṣī ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Beholding the nails of His feet, the divine river (Gaṅgā) rejoiced; hearing the Lord&#x27;s words draws my mind with delight.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याच्या चरणांच्या नखांचे दर्शन घेऊन दिव्य नदी (गंगा) हर्षली; प्रभूचे बोलणे ऐकून माझे मन आनंदाने ओढले जाते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पद-नख</span>
+    <span class="word-iast">pada-nakha</span>
+  </div>
+  <div><span class="word-grammar">compound: पद (feet) + नख (nails); &#x27;toenails&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">the nails of the feet, toenails</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पायांची नखे</p>
+  <div class="word-usage">
+    <div class="deva">पद-नख की छबि मन मोहति।</div>
+    <div class="usage-iast">pada-nakha kī chabi mana mohati.</div>
+    <div class="usage-meaning lang-en">The beauty of the toenails enchants the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पायांच्या नखांची शोभा मन मोहते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निरखि</span>
+    <span class="word-iast">nirakhi</span>
+  </div>
+  <div><span class="word-grammar">absolutive of निरखना (to behold closely); &#x27;having beheld&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having beheld, on seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून</p>
+  <div class="word-usage">
+    <div class="deva">छबि निरखि नयन जुड़ाए।</div>
+    <div class="usage-iast">chabi nirakhi nayana juṛāe.</div>
+    <div class="usage-meaning lang-en">Beholding the beauty, the eyes were soothed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>शोभा पाहून डोळे शांत झाले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देवसरि</span>
+    <span class="word-iast">devasari</span>
+  </div>
+  <div><span class="word-grammar">compound: देव (divine) + सरि (सरित्, river); the Gaṅgā</span></div>
+  
+  <p class="word-meaning lang-en">the divine river (Gaṅgā)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य नदी (गंगा)</p>
+  <div class="word-usage">
+    <div class="deva">देवसरि के तट संत बसत।</div>
+    <div class="usage-iast">devasari ke taṭa santa basata.</div>
+    <div class="usage-meaning lang-en">Saints dwell on the divine river&#x27;s banks.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दिव्य नदीच्या काठी संत राहतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरषी</span>
+    <span class="word-iast">haraṣī</span>
+  </div>
+  <div><span class="word-grammar">past 3rd singular feminine of हरषना (to rejoice)</span></div>
+  
+  <p class="word-meaning lang-en">rejoiced</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हर्षली</p>
+  <div class="word-usage">
+    <div class="deva">यह सुनि सब हरषी।</div>
+    <div class="usage-iast">yaha suni saba haraṣī.</div>
+    <div class="usage-meaning lang-en">Hearing this, all rejoiced.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>हे ऐकून सर्व हर्षले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मोहिँ</span>
+    <span class="word-iast">mohiṃ</span>
+  </div>
+  <div><span class="word-grammar">dative of मैं (to me); the poet refers to himself</span></div>
+  
+  <p class="word-meaning lang-en">to me, my</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला, माझे</p>
+  <div class="word-usage">
+    <div class="deva">मोहिँ यह कथा अति प्रिय लागति।</div>
+    <div class="usage-iast">mohiṃ yaha kathā ati priya lāgati.</div>
+    <div class="usage-meaning lang-en">This story feels most dear to me.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मला ही कथा अत्यंत प्रिय वाटते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करषी</span>
+    <span class="word-iast">karaṣī</span>
+  </div>
+  <div><span class="word-grammar">present 3rd singular of करषना (to draw, attract); &#x27;draws&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">draws, attracts</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ओढते</p>
+  <div class="word-usage">
+    <div class="deva">प्रभु-छबि मति करषी।</div>
+    <div class="usage-iast">prabhu-chabi mati karaṣī.</div>
+    <div class="usage-meaning lang-en">The Lord&#x27;s beauty draws the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभूची शोभा मन ओढते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Even Gaṅgā, the great purifier of the worlds, feels herself purified and rejoices at the sight of those toenails — grace flows both ways in the economy of love. And the poet confesses his own enchantment: hearing the Lord&#x27;s words draws my mind. The storyteller is himself caught by the story. That is the test of true kathā — it must first conquer its teller.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>जगांना पावन करणारी गंगा स्वतः त्या नखांच्या दर्शनाने पावन झाल्यासारखी वाटून हर्षते — प्रेमाच्या अर्थव्यवस्थेत कृपा दोन्ही दिशांनी वाहते. आणि कवी आपलीच मोहिनी कबूल करतो: प्रभूचे बोलणे ऐकून माझे मन ओढले जाते. कथाकारच आपल्या कथेने पकडला जातो. खरी कथेची हीच कसोटी आहे — तिने आधी आपल्या सांगणाऱ्याला जिंकले पाहिजे.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa notes देवसरि हरषी — Gaṅgā&#x27;s joy: she who purifies the worlds is herself blessed by the touch of the feet, and rejoices. And मोहिँ मति करषी is the signature of authentic bhakti-kāvya: the poet confesses himself the first listener, caught by his own story. True kathā always includes the narrator&#x27;s surrender.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार &#x27;देवसरि हरषी&#x27; नोंदवतात — गंगेचा आनंद: जी जगांना पावन करते तीच चरणस्पर्शाने धन्य होते आणि हर्षते. आणि &#x27;मोहिँ मति करषी&#x27; ही प्रामाणिक भक्तिकाव्याची सही आहे: कवी स्वतःला पहिला श्रोता म्हणून कबूल करतो, आपल्याच कथेने पकडला गेलेला. खरी कथा नेहमी निवेदकाच्या शरणागतीसह असते.</p></div></div><div class="commentary"><div class="src">Rambhadracharya (Mānas-bhāva)</div><div class="lang-en"><div class="trans-label">English</div><p>Rambhadracharya dwells on the verse&#x27;s dhvani (suggestion): the inanimate river rejoices — in Tulsidas&#x27;s cosmos, all creation participates in the līlā. The toenails (पद-नख) are singled out because even the lowliest part of the Lord&#x27;s form carries the highest sanctity; nothing about Him is ordinary.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>रामभद्राचार्य श्लोकाच्या ध्वनीवर (सूचनावर) लक्ष केंद्रित करतात: निर्जीव नदी हर्षते — तुलसीदासांच्या विश्वात सारी सृष्टी लीलात सहभागी होते. पायांची नखे (पद-नख) विशेषतः निवडली आहेत कारण प्रभूच्या रूपाचा सर्वात हीन भागही सर्वोच्च पावित्र्य वाहतो; त्यांच्याबद्दल काहीही सामान्य नाही.</p></div></div>
+
+<div class="pagenav"><a href="verse-909.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100)</div></a><a class="next" href="verse-911.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Ayodhyākāṇḍa Chaupaī (after Soraṭhā 100)</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

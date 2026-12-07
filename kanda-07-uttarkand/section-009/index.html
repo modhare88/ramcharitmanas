@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Section 9 — Uttarkand</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Uttarkand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">उत्तरकाण्ड</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="lang-en">Section 9</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 9</span></span>
+</div>
+<h1><span class="lang-en">Section 9: Delusion and Grace: Universes in the Belly</span><span class="lang-sep"> &middot; </span><span class="lang-mr">विभाग 9: मोह आणि कृपा: उदरातील विश्वं</span></h1>
+<p class="meta"><span class="bl-en lang-en">Uttarkand &middot; 100 verses</span><span class="bl-mr lang-mr">उत्तरकाण्ड · 100 पदे</span></p>
+<div class="lang-en"><div class="trans-label">English</div><p>Kākabhuśuṇḍi explains Rāma&#x27;s nature — He destroys the servant&#x27;s pride as a mother lances a child&#x27;s boil — then tells his own story: how wondering at the child Rāma invoked Rāma-sent māyā, and the famous chase began, the little arm always two fingers away through Brahmaloka and the seven veils. Laughing, Rāma swallowed him; in the belly&#x27;s midst the crow saw hosts of universes — each with its own Brahmā, Viṣṇu, Śiva, Ayodhyā, Daśaratha and sons, and Rāma&#x27;s avatāra, yet the same Rāma in all. A hundred years in each world, then return to the āśrama, the second entry, bewilderment — till Rāma&#x27;s smile expelled him, the lotus-hand on his head removed all delusion, and seeing the Lord&#x27;s devotee-tenderness, special love arose in his heart.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>काकभुशुण्डी रामाचं स्वरूप स्पष्ट करतात — आई बाळाचा फोड चिरते तसा तो सेवकाचा गर्व नष्ट करतात — मग स्वतःची कथा सांगतात: बालरामाविषयी आश्चर्याने रामप्रेरित माया कशी बोलावली, आणि प्रसिद्ध पाठलाग सुरू झाला, चिमुकला बाहू ब्रह्मलोक आणि सप्तावरणांतून नेहमी दोन बोटं दूर. हसत रामाने त्याला गिळलं; उदराच्या मध्ये कावळ्याने ब्रह्मांडांचे समूह पाहिले — प्रत्येकात स्वतःचा ब्रह्मा, विष्णू, शिव, अयोध्या, दशरथ-पुत्र आणि रामावतार, तरी सर्वांत तोच राम. प्रत्येक विश्वात शंभर वर्षं, मग आश्रमात परतणं, दुसरा प्रवेश, संभ्रम — शेवटी रामाच्या हास्याने त्याला बाहेर काढलं, कमलहस्त मस्तकी ठेवून सर्व मोह दूर केला, आणि प्रभूचं भक्तवात्सल्य पाहून हृदयात विशेष प्रेम निर्माण झालं.</p></div>
+<form class="goto" data-pat="verse-{k}.html" data-min="801" data-max="900"><span><span class="bl-en lang-en">Go to</span><span class="bl-mr lang-mr">येथे जा</span>:</span><label><span class="bl-en lang-en">verse</span><span class="bl-mr lang-mr">श्लोक</span> <input name="k" type="number" min="801" max="900" required></label><button type="submit"><span class="bl-en lang-en">Go</span><span class="bl-mr lang-mr">जा</span></button></form>
+<h2><span class="lang-en">Verses</span><span class="lang-mr"><br>श्लोक</span></h2>
+
+<a class="verse-link" href="verse-801.html">
+  <span class="verse-num">801</span>
+  <span><span class="deva verse-first">उदर माझ सुनु अंडज राया। देखेउँ बहु ब्रह्मांड निकाया ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-802.html">
+  <span class="verse-num">802</span>
+  <span><span class="deva verse-first">अति बिचित्र तहँ लोक अनेका। रचना अधिक एक ते एका ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-803.html">
+  <span class="verse-num">803</span>
+  <span><span class="deva verse-first">कोटिन्ह चतुरानन गौरीसा। अगनित उडगन रबि रजनीसा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-804.html">
+  <span class="verse-num">804</span>
+  <span><span class="deva verse-first">अगनित लोकपाल जम काला। अगनित भूधर भूमि बिसाला ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-805.html">
+  <span class="verse-num">805</span>
+  <span><span class="deva verse-first">सागर सरि सर बिपिन अपारा। नाना भाँति सृष्टि बिस्तारा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-806.html">
+  <span class="verse-num">806</span>
+  <span><span class="deva verse-first">सुर मुनि सिद्ध नाग नर किंनर। चारि प्रकार जीव सचराचर ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-807.html">
+  <span class="verse-num">807</span>
+  <span><span class="deva verse-first">जो नहिं देखा नहिं सुना जो मनहूँ न समाइ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-808.html">
+  <span class="verse-num">808</span>
+  <span><span class="deva verse-first">एक एक ब्रह्मांड महुँ रहउँ बरष सत एक।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-809.html">
+  <span class="verse-num">809</span>
+  <span><span class="deva verse-first">लोक लोक प्रति भिन्न बिधाता। भिन्न बिष्नु सिव मनु दिसित्राता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-810.html">
+  <span class="verse-num">810</span>
+  <span><span class="deva verse-first">नर गंधर्ब भूत बेताला। किंनर निसिचर पसु खग ब्याला ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-811.html">
+  <span class="verse-num">811</span>
+  <span><span class="deva verse-first">देव दनुज गन नाना जाती। सकल जीव तहँ आनहि भाँती ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-812.html">
+  <span class="verse-num">812</span>
+  <span><span class="deva verse-first">महि सरि सागर सर गिरि नाना। सब प्रपंच तहँ आनइ आना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-813.html">
+  <span class="verse-num">813</span>
+  <span><span class="deva verse-first">अंडकोस प्रति प्रति निज रुपा। देखेउँ जिनस अनेक अनूपा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-814.html">
+  <span class="verse-num">814</span>
+  <span><span class="deva verse-first">अवधपुरी प्रति भुवन निनारी। सरजू भिन्न भिन्न नर नारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-815.html">
+  <span class="verse-num">815</span>
+  <span><span class="deva verse-first">दसरथ कौसल्या सुनु ताता। बिबिध रूप भरतादिक भ्राता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-816.html">
+  <span class="verse-num">816</span>
+  <span><span class="deva verse-first">प्रति ब्रह्मांड राम अवतारा। देखउँ बालबिनोद अपारा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-817.html">
+  <span class="verse-num">817</span>
+  <span><span class="deva verse-first">भिन्न भिन्न मै दीख सबु अति बिचित्र हरिजान।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-818.html">
+  <span class="verse-num">818</span>
+  <span><span class="deva verse-first">सोइ सिसुपन सोइ सोभा सोइ कृपाल रघुबीर।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-819.html">
+  <span class="verse-num">819</span>
+  <span><span class="deva verse-first">भ्रमत मोहि ब्रह्मांड अनेका। बीते मनहुँ कल्प सत एका ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-820.html">
+  <span class="verse-num">820</span>
+  <span><span class="deva verse-first">फिरत फिरत निज आश्रम आयउँ। तहँ पुनि रहि कछु काल गवाँयउँ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-821.html">
+  <span class="verse-num">821</span>
+  <span><span class="deva verse-first">निज प्रभु जन्म अवध सुनि पायउँ। निर्भर प्रेम हरषि उठि धायउँ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-822.html">
+  <span class="verse-num">822</span>
+  <span><span class="deva verse-first">देखउँ जन्म महोत्सव जाई। जेहि बिधि प्रथम कहा मैं गाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-823.html">
+  <span class="verse-num">823</span>
+  <span><span class="deva verse-first">राम उदर देखेउँ जग नाना। देखत बनइ न जाइ बखाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-824.html">
+  <span class="verse-num">824</span>
+  <span><span class="deva verse-first">तहँ पुनि देखेउँ राम सुजाना। माया पति कृपाल भगवाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-825.html">
+  <span class="verse-num">825</span>
+  <span><span class="deva verse-first">करउँ बिचार बहोरि बहोरी। मोह कलिल ब्यापित मति मोरी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-826.html">
+  <span class="verse-num">826</span>
+  <span><span class="deva verse-first">उभय घरी महँ मैं सब देखा। भयउँ भ्रमित मन मोह बिसेषा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-827.html">
+  <span class="verse-num">827</span>
+  <span><span class="deva verse-first">देखि कृपाल बिकल मोहि बिहँसे तब रघुबीर।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-828.html">
+  <span class="verse-num">828</span>
+  <span><span class="deva verse-first">सोइ लरिकाई मो सन करन लगे पुनि राम।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-829.html">
+  <span class="verse-num">829</span>
+  <span><span class="deva verse-first">देखि चरित यह सो प्रभुताई। समुझत देह दसा बिसराई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-830.html">
+  <span class="verse-num">830</span>
+  <span><span class="deva verse-first">धरनि परेउँ मुख आव न बाता। त्राहि त्राहि आरत जन त्राता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-831.html">
+  <span class="verse-num">831</span>
+  <span><span class="deva verse-first">प्रेमाकुल प्रभु मोहि बिलोकी। निज माया प्रभुता तब रोकी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-832.html">
+  <span class="verse-num">832</span>
+  <span><span class="deva verse-first">कर सरोज प्रभु मम सिर धरेऊ। दीनदयाल सकल दुख हरेऊ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-833.html">
+  <span class="verse-num">833</span>
+  <span><span class="deva verse-first">कीन्ह राम मोहि बिगत बिमोहा। सेवक सुखद कृपा संदोहा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-834.html">
+  <span class="verse-num">834</span>
+  <span><span class="deva verse-first">प्रभुता प्रथम बिचारि बिचारी। मन महँ होइ हरष अति भारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-835.html">
+  <span class="verse-num">835</span>
+  <span><span class="deva verse-first">भगत बछलता प्रभु कै देखी। उपजी मम उर प्रीति बिसेषी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-836.html">
+  <span class="verse-num">836</span>
+  <span><span class="deva verse-first">सजल नयन पुलकित कर जोरी। कीन्हिउँ बहु बिधि बिनय बहोरी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-837.html">
+  <span class="verse-num">837</span>
+  <span><span class="deva verse-first">सुनि सप्रेम मम बानी देखि दीन निज दास।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-838.html">
+  <span class="verse-num">838</span>
+  <span><span class="deva verse-first">काकभसुंडि मागु बर अति प्रसन्न मोहि जानि।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-839.html">
+  <span class="verse-num">839</span>
+  <span><span class="deva verse-first">ग्यान बिबेक बिरति बिग्याना। मुनि दुर्लभ गुन जे जग नाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-840.html">
+  <span class="verse-num">840</span>
+  <span><span class="deva verse-first">आजु देउँ सब संसय नाहीं। मागु जो तोहि भाव मन माहीं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-841.html">
+  <span class="verse-num">841</span>
+  <span><span class="deva verse-first">सुनि प्रभु बचन अधिक अनुरागेउँ। मन अनुमान करन तब लागेऊँ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-842.html">
+  <span class="verse-num">842</span>
+  <span><span class="deva verse-first">प्रभु कह देन सकल सुख सही। भगति आपनी देन न कही ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-843.html">
+  <span class="verse-num">843</span>
+  <span><span class="deva verse-first">भगति हीन गुन सब सुख ऐसे। लवन बिना बहु बिंजन जैसे ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-844.html">
+  <span class="verse-num">844</span>
+  <span><span class="deva verse-first">भजन हीन सुख कवने काजा। अस बिचारि बोलेउँ खगराजा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-845.html">
+  <span class="verse-num">845</span>
+  <span><span class="deva verse-first">जौं प्रभु होइ प्रसन्न बर देहू। मो पर करहु कृपा अरु नेहू ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-846.html">
+  <span class="verse-num">846</span>
+  <span><span class="deva verse-first">मन भावत बर मागउँ स्वामी। तुम्ह उदार उर अंतरजामी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-847.html">
+  <span class="verse-num">847</span>
+  <span><span class="deva verse-first">अबिरल भगति बिसुध्द तव श्रुति पुरान जो गाव।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-848.html">
+  <span class="verse-num">848</span>
+  <span><span class="deva verse-first">भगत कल्पतरु प्रनत हित कृपा सिंधु सुख धाम।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-849.html">
+  <span class="verse-num">849</span>
+  <span><span class="deva verse-first">एवमस्तु कहि रघुकुलनायक। बोले बचन परम सुखदायक ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-850.html">
+  <span class="verse-num">850</span>
+  <span><span class="deva verse-first">सुनु बायस तैं सहज सयाना। काहे न मागसि अस बरदाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-851.html">
+  <span class="verse-num">851</span>
+  <span><span class="deva verse-first">सब सुख खानि भगति तैं मागी। नहिं जग कोउ तोहि सम बड़भागी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-852.html">
+  <span class="verse-num">852</span>
+  <span><span class="deva verse-first">जो मुनि कोटि जतन नहिं लहहीं। जे जप जोग अनल तन दहहीं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-853.html">
+  <span class="verse-num">853</span>
+  <span><span class="deva verse-first">रीझेउँ देखि तोरि चतुराई। मागेहु भगति मोहि अति भाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-854.html">
+  <span class="verse-num">854</span>
+  <span><span class="deva verse-first">सुनु बिहंग प्रसाद अब मोरें। सब सुभ गुन बसिहहिं उर तोरें ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-855.html">
+  <span class="verse-num">855</span>
+  <span><span class="deva verse-first">भगति ग्यान बिग्यान बिरागा। जोग चरित्र रहस्य बिभागा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-856.html">
+  <span class="verse-num">856</span>
+  <span><span class="deva verse-first">जानब तैं सबही कर भेदा। मम प्रसाद नहिं साधन खेदा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-857.html">
+  <span class="verse-num">857</span>
+  <span><span class="deva verse-first">माया संभव भ्रम सब अब न ब्यापिहहिं तोहि।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-858.html">
+  <span class="verse-num">858</span>
+  <span><span class="deva verse-first">मोहि भगत प्रिय संतत अस बिचारि सुनु काग।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-859.html">
+  <span class="verse-num">859</span>
+  <span><span class="deva verse-first">अब सुनु परम बिमल मम बानी। सत्य सुगम निगमादि बखानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-860.html">
+  <span class="verse-num">860</span>
+  <span><span class="deva verse-first">निज सिद्धांत सुनावउँ तोही। सुनु मन धरु सब तजि भजु मोही ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-861.html">
+  <span class="verse-num">861</span>
+  <span><span class="deva verse-first">मम माया संभव संसारा। जीव चराचर बिबिधि प्रकारा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-862.html">
+  <span class="verse-num">862</span>
+  <span><span class="deva verse-first">सब मम प्रिय सब मम उपजाए। सब ते अधिक मनुज मोहि भाए ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-863.html">
+  <span class="verse-num">863</span>
+  <span><span class="deva verse-first">तिन्ह महँ द्विज द्विज महँ श्रुतिधारी। तिन्ह महुँ निगम धरम अनुसारी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-864.html">
+  <span class="verse-num">864</span>
+  <span><span class="deva verse-first">तिन्ह महँ प्रिय बिरक्त पुनि ग्यानी। ग्यानिहु ते अति प्रिय बिग्यानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-865.html">
+  <span class="verse-num">865</span>
+  <span><span class="deva verse-first">तिन्ह ते पुनि मोहि प्रिय निज दासा। जेहि गति मोरि न दूसरि आसा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-866.html">
+  <span class="verse-num">866</span>
+  <span><span class="deva verse-first">पुनि पुनि सत्य कहुँ तोहि पाहीं। मोहि सेवक सम प्रिय कोउ नाहीं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-867.html">
+  <span class="verse-num">867</span>
+  <span><span class="deva verse-first">भगति हीन बिरंचि किन होई। सब जीवहु सम प्रिय मोहि सोई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-868.html">
+  <span class="verse-num">868</span>
+  <span><span class="deva verse-first">भगतिवंत अति नीचु प्रानी। मोहि प्रानप्रिय असि मम बानी ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-869.html">
+  <span class="verse-num">869</span>
+  <span><span class="deva verse-first">सुचि सुसील सेवक सुमति प्रिय कहु काहि न लाग।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-870.html">
+  <span class="verse-num">870</span>
+  <span><span class="deva verse-first">एक पिता के बिपुल कुमारा। होहिं पृथक गुन सील अचारा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-871.html">
+  <span class="verse-num">871</span>
+  <span><span class="deva verse-first">कोउ पंडिंत कोउ तापस ग्याता। कोउ धनवंत सूर कोउ दाता ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-872.html">
+  <span class="verse-num">872</span>
+  <span><span class="deva verse-first">कोउ सर्बग्य धर्मरत कोई। सब पर पितहि प्रीति सम होई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-873.html">
+  <span class="verse-num">873</span>
+  <span><span class="deva verse-first">कोउ पितु भगत बचन मन कर्मा। सपनेहुँ जान न दूसर धर्मा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-874.html">
+  <span class="verse-num">874</span>
+  <span><span class="deva verse-first">सो सुत प्रिय पितु प्रान समाना। जद्यपि सो सब भाँति अयाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-875.html">
+  <span class="verse-num">875</span>
+  <span><span class="deva verse-first">एहि बिधि जीव चराचर जेते। त्रिजग देव नर असुर समेते ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-876.html">
+  <span class="verse-num">876</span>
+  <span><span class="deva verse-first">अखिल बिस्व यह मोर उपाया। सब पर मोहि बराबरि दाया ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-877.html">
+  <span class="verse-num">877</span>
+  <span><span class="deva verse-first">तिन्ह महँ जो परिहरि मद माया। भजै मोहि मन बच अरू काया ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-878.html">
+  <span class="verse-num">878</span>
+  <span><span class="deva verse-first">पुरूष नपुंसक नारि वा जीव चराचर कोइ।</span> <span class="meta"><span class="bl-en lang-en">· Dohā (couplet)</span><span class="bl-mr lang-mr">· दोहा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-879.html">
+  <span class="verse-num">879</span>
+  <span><span class="deva verse-first">सत्य कहुँ खग तोहि सुचि सेवक मम प्रानप्रिय।</span> <span class="meta"><span class="bl-en lang-en">· Soraṭhā (couplet)</span><span class="bl-mr lang-mr">· सोरठा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-880.html">
+  <span class="verse-num">880</span>
+  <span><span class="deva verse-first">कबहूँ काल न ब्यापिहि तोही। सुमिरेसु भजेसु निरंतर मोही ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-881.html">
+  <span class="verse-num">881</span>
+  <span><span class="deva verse-first">प्रभु बचनामृत सुनि न अघाऊँ। तनु पुलकित मन अति हरषाऊँ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-882.html">
+  <span class="verse-num">882</span>
+  <span><span class="deva verse-first">सो सुख जानि मन अरु काना। नहिं रसना पहिं जाइ बखाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-883.html">
+  <span class="verse-num">883</span>
+  <span><span class="deva verse-first">प्रभु सोभा सुख जानहिं नयना। कहि किमि सकहिं तिन्हहि नहिं बयना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-884.html">
+  <span class="verse-num">884</span>
+  <span><span class="deva verse-first">बहु बिधि मोहि प्रबोधि सुख देई। लगे करन सिसु कौतुक तेई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-885.html">
+  <span class="verse-num">885</span>
+  <span><span class="deva verse-first">सजल नयन कछु मुख करि रूखा। चितइ मातु लागी अति भूखा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-886.html">
+  <span class="verse-num">886</span>
+  <span><span class="deva verse-first">देखि मातु आतुर उठि धाई। कहि मृदु बचन लिए उर लाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-887.html">
+  <span class="verse-num">887</span>
+  <span><span class="deva verse-first">गोद राखि कराव पय पाना। रघुपति चरित ललित कर गाना ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-888.html">
+  <span class="verse-num">888</span>
+  <span><span class="deva verse-first">जेहि सुख लागि पुरारि असुभ बेष कृत सिव सुखद।</span> <span class="meta"><span class="bl-en lang-en">· Soraṭhā (couplet)</span><span class="bl-mr lang-mr">· सोरठा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-889.html">
+  <span class="verse-num">889</span>
+  <span><span class="deva verse-first">सोइ सुख लवलेस जिन्ह बारक सपनेहुँ लहेउ।</span> <span class="meta"><span class="bl-en lang-en">· Soraṭhā (couplet)</span><span class="bl-mr lang-mr">· सोरठा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-890.html">
+  <span class="verse-num">890</span>
+  <span><span class="deva verse-first">मैं पुनि अवध रहेउँ कछु काला। देखेउँ बालबिनोद रसाला ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-891.html">
+  <span class="verse-num">891</span>
+  <span><span class="deva verse-first">राम प्रसाद भगति बर पायउँ। प्रभु पद बंदि निजाश्रम आयउँ ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-892.html">
+  <span class="verse-num">892</span>
+  <span><span class="deva verse-first">तब ते मोहि न ब्यापी माया। जब ते रघुनायक अपनाया ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-893.html">
+  <span class="verse-num">893</span>
+  <span><span class="deva verse-first">यह सब गुप्त चरित मैं गावा। हरि मायाँ जिमि मोहि नचावा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-894.html">
+  <span class="verse-num">894</span>
+  <span><span class="deva verse-first">निज अनुभव अब कहउँ खगेसा। बिनु हरि भजन न जाहि कलेसा ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-895.html">
+  <span class="verse-num">895</span>
+  <span><span class="deva verse-first">राम कृपा बिनु सुनु खगराई। जानि न जाइ राम प्रभुताई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-896.html">
+  <span class="verse-num">896</span>
+  <span><span class="deva verse-first">जानें बिनु न होइ परतीती। बिनु परतीति होइ नहिं प्रीती ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-897.html">
+  <span class="verse-num">897</span>
+  <span><span class="deva verse-first">प्रीति बिना नहिं भगति दिढ़ाई। जिमि खगपति जल कै चिकनाई ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+<a class="verse-link" href="verse-898.html">
+  <span class="verse-num">898</span>
+  <span><span class="deva verse-first">बिनु गुर होइ कि ग्यान ग्यान कि होइ बिराग बिनु।</span> <span class="meta"><span class="bl-en lang-en">· Soraṭhā (couplet)</span><span class="bl-mr lang-mr">· सोरठा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-899.html">
+  <span class="verse-num">899</span>
+  <span><span class="deva verse-first">कोउ बिश्राम कि पाव तात सहज संतोष बिनु।</span> <span class="meta"><span class="bl-en lang-en">· Soraṭhā (couplet)</span><span class="bl-mr lang-mr">· सोरठा (द्विपदी)</span></span></span>
+</a>
+<a class="verse-link" href="verse-900.html">
+  <span class="verse-num">900</span>
+  <span><span class="deva verse-first">बिनु संतोष न काम नसाहीं। काम अछत सुख सपनेहुँ नाहीं ॥</span> <span class="meta"><span class="bl-en lang-en">· Chaupaī (2-caraṇ line)</span><span class="bl-mr lang-mr">· चौपाई (2 चरणांची ओळ)</span></span></span>
+</a>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+<script>(function(){document.querySelectorAll('form.goto').forEach(function(f){f.addEventListener('submit',function(e){e.preventDefault();
+var k=parseInt(f.k.value,10),m=parseInt(f.getAttribute('data-max'),10),n=parseInt(f.getAttribute('data-min'),10)||1;
+if(!k||k<n||k>m){f.k.setCustomValidity(n+'–'+m);f.k.reportValidity();return;}f.k.setCustomValidity('');
+location.href=f.getAttribute('data-pat').replace('{k}',k);});});})();</script>
+</body>
+</html>

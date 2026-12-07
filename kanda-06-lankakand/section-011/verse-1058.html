@@ -1,0 +1,677 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Laṅkākāṇḍa Chhand (after Dohā 96) — Rāmcharitmānas: “गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Laṅkākāṇḍa Chhand (after Dohā 96) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Lankakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">लंकाकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 11</a><span>&rsaquo;</span>
+  <span class="here">Laṅkākāṇḍa Chhand (after Dohā 96)</span>
+</div>
+<h1>Laṅkākāṇḍa Chhand (after Dohā 96)</h1>
+<p class="meta">Lankakand &middot; लंकाकाण्ड &middot; Chhand (stanza)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">शिवः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Śiva (narrating to Pārvatī)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">छंद</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Chanda</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो।<br>संभारि उठि दसकंठ घोर कठोर रव गर्जत भयो॥<br>करि दाप चाप चढ़ाइ दस संधानि सर बहु बरषई।<br>किए सकल भट घायल भयाकुल देखि निज बल हरषई॥</div>
+  <div class="verse-iast">gahi bhūmi pār yo lāta mār yo bālisuta prabhu pahiṃ gayo.<br>saṃbhāri uṭhi dasakaṃṭha ghora kaṭhora rava garjata bhayo..<br>kari dāpa cāpa caḍha़āi dasa saṃdhāni sara bahu baraṣaī.<br>kie sakala bhaṭa ghāyala bhayākula dekhi nija bala haraṣaī..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो ।<br>संभारि उठि दसकंठ घोर कठोर रव गर्जत भयो॥<br>करि दाप चाप चढ़ाइ दस संधानि सर बहु बरषई ।<br>किए सकल भट घायल भयाकुल देखि निज बल हरषई॥</div><div class="vig-iast">gahi bhūmi pār yo lāta mār yo bālisuta prabhu pahiṃ gayo .<br>saṃbhāri uṭhi dasakaṃṭha ghora kaṭhora rava garjata bhayo..<br>kari dāpa cāpa caḍha़āi dasa saṃdhāni sara bahu baraṣaī .<br>kie sakala bhaṭa ghāyala bhayākula dekhi nija bala haraṣaī..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो । संभारि उठि दसकंठ घोर कठोर रव गर्जत भयो । करि दाप चाप चढ़ाइ दस संधानि सर बहु बरषई । किए सकल भट घायल भयाकुल देखि निज बल हरषई ।</div><div class="vig-iast">gahi bhūmi pār yo lāta mār yo bālisuta prabhu pahiṃ gayo । sambhāri uṭhi dasakaṇṭha ghora kaṭhora rava garjata bhayo । kari dāpa cāpa caḍha़ाi dasa sandhāni sara bahu baraṣaī । kie sakala bhaṭa ghāyala bhayākula dekhi nija bala haraṣaī ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Grabbing him, he slammed him to earth, kicked him; Bāli&#x27;s son went to the Lord. Recovering, Daśakaṃṭha rose, roaring a dread harsh sound. Boasting, stringing all ten bows, fitting arrows, he rained many; he wounded all the warriors and made them fearful, rejoicing at his own might.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>त्याला धरून त्याने जमिनीवर आपटले, लाथ मारली; बालीपुत्र प्रभूंकडे गेला. सावरून दशकंठ उठला, भयंकर कठोर आवाजात गर्जत. बढाई मारत, दहाही धनुष्ये ताणून, बाण लावून त्याने अनेक वर्षावले; त्याने सर्व योद्ध्यांना जखमी केले आणि भयभीत केले, आपल्या बळाने आनंदित होत.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गहि</span>
+    <span class="word-iast">gahi</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;grabbing&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">grabbing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धरून</p>
+  <div class="word-usage">
+    <div class="deva">गहि भूमि।</div>
+    <div class="usage-iast">gahi bhūmi.</div>
+    <div class="usage-meaning lang-en">Grabbing, to earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धरून, जमिनीवर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भूमि</span>
+    <span class="word-iast">bhūmi</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit भूमिः); earth</span></div>
+  
+  <p class="word-meaning lang-en">earth</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जमीन</p>
+  <div class="word-usage">
+    <div class="deva">भूमि पार् यो।</div>
+    <div class="usage-iast">bhūmi pāryo.</div>
+    <div class="usage-meaning lang-en">He slammed him to earth.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला जमिनीवर आपटले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पार् यो</span>
+    <span class="word-iast">pāryo</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;slammed&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">slammed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपटले</p>
+  <div class="word-usage">
+    <div class="deva">पार् यो लात।</div>
+    <div class="usage-iast">pāryo lāta.</div>
+    <div class="usage-meaning lang-en">He slammed, a kick.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याला आपटले, लाथ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">लात</span>
+    <span class="word-iast">lāta</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit लात); kick</span></div>
+  
+  <p class="word-meaning lang-en">kick</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लाथ</p>
+  <div class="word-usage">
+    <div class="deva">लात मार् यो।</div>
+    <div class="usage-iast">lāta māryo.</div>
+    <div class="usage-meaning lang-en">He kicked.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने लाथ मारली.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मार् यो</span>
+    <span class="word-iast">māryo</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;kicked&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">kicked</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारली</p>
+  <div class="word-usage">
+    <div class="deva">मार् यो बालिसुत।</div>
+    <div class="usage-iast">māryo bālisuta.</div>
+    <div class="usage-meaning lang-en">He kicked, Bāli&#x27;s son.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने मारली, बालीपुत्र.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बालिसुत</span>
+    <span class="word-iast">bālisuta</span>
+  </div>
+  <div><span class="word-grammar">compound; Bāli&#x27;s son</span></div>
+  
+  <p class="word-meaning lang-en">Bāli&#x27;s son</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बालीपुत्र</p>
+  <div class="word-usage">
+    <div class="deva">बालिसुत प्रभु।</div>
+    <div class="usage-iast">bālisuta prabhu.</div>
+    <div class="usage-meaning lang-en">Bāli&#x27;s son, the Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बालीपुत्र, प्रभू.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">प्रभु</span>
+    <span class="word-iast">prabhu</span>
+  </div>
+  <div><span class="word-grammar">noun; the Lord</span></div>
+  
+  <p class="word-meaning lang-en">Lord</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभू</p>
+  <div class="word-usage">
+    <div class="deva">प्रभु पहिं।</div>
+    <div class="usage-iast">prabhu pahiṃ.</div>
+    <div class="usage-meaning lang-en">To the Lord.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रभूंकडे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">पहिं</span>
+    <span class="word-iast">pahiṃ</span>
+  </div>
+  <div><span class="word-grammar">postposition; to</span></div>
+  
+  <p class="word-meaning lang-en">to</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कडे</p>
+  <div class="word-usage">
+    <div class="deva">पहिं गयो।</div>
+    <div class="usage-iast">pahiṃ gayo.</div>
+    <div class="usage-meaning lang-en">To, he went.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कडे, तो गेला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गयो</span>
+    <span class="word-iast">gayo</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;went&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">went</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गेला</p>
+  <div class="word-usage">
+    <div class="deva">गयो संभारि।</div>
+    <div class="usage-iast">gayo saṃbhāri.</div>
+    <div class="usage-meaning lang-en">He went, recovering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो गेला, सावरून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संभारि</span>
+    <span class="word-iast">saṃbhāri</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;recovering&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">recovering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सावरून</p>
+  <div class="word-usage">
+    <div class="deva">संभारि उठि।</div>
+    <div class="usage-iast">saṃbhāri uṭhi.</div>
+    <div class="usage-meaning lang-en">Recovering, rising.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सावरून, उठत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">उठि</span>
+    <span class="word-iast">uṭhi</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;rising&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">rising</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उठत</p>
+  <div class="word-usage">
+    <div class="deva">उठि दसकंठ।</div>
+    <div class="usage-iast">uṭhi dasakaṃṭha.</div>
+    <div class="usage-meaning lang-en">Rising, Daśakaṃṭha.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>उठत, दशकंठ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दसकंठ</span>
+    <span class="word-iast">dasakaṃṭha</span>
+  </div>
+  <div><span class="word-grammar">proper noun; Daśakaṃṭha</span></div>
+  
+  <p class="word-meaning lang-en">Daśakaṃṭha</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दशकंठ</p>
+  <div class="word-usage">
+    <div class="deva">दसकंठ घोर।</div>
+    <div class="usage-iast">dasakaṃṭha ghora.</div>
+    <div class="usage-meaning lang-en">Daśakaṃṭha, dread.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दशकंठ, भयंकर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">घोर</span>
+    <span class="word-iast">ghora</span>
+  </div>
+  <div><span class="word-grammar">adjective; dread</span></div>
+  
+  <p class="word-meaning lang-en">dread</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर</p>
+  <div class="word-usage">
+    <div class="deva">घोर कठोर।</div>
+    <div class="usage-iast">ghora kaṭhora.</div>
+    <div class="usage-meaning lang-en">Dread and harsh.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयंकर आणि कठोर.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कठोर</span>
+    <span class="word-iast">kaṭhora</span>
+  </div>
+  <div><span class="word-grammar">adjective; harsh</span></div>
+  
+  <p class="word-meaning lang-en">harsh</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कठोर</p>
+  <div class="word-usage">
+    <div class="deva">कठोर रव।</div>
+    <div class="usage-iast">kaṭhora rava.</div>
+    <div class="usage-meaning lang-en">Harsh sound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कठोर आवाज.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">रव</span>
+    <span class="word-iast">rava</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit रवः); sound</span></div>
+  
+  <p class="word-meaning lang-en">sound</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आवाज</p>
+  <div class="word-usage">
+    <div class="deva">रव गर्जत।</div>
+    <div class="usage-iast">rava garjata.</div>
+    <div class="usage-meaning lang-en">Roaring sound.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गर्जणारा आवाज.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गर्जत</span>
+    <span class="word-iast">garjata</span>
+  </div>
+  <div><span class="word-grammar">present participle; &#x27;roaring&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">roaring</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गर्जत</p>
+  <div class="word-usage">
+    <div class="deva">गर्जत भयो।</div>
+    <div class="usage-iast">garjata bhayo.</div>
+    <div class="usage-meaning lang-en">Roaring, he became.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गर्जत, तो झाला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयो</span>
+    <span class="word-iast">bhayo</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;became&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">became</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>झाला</p>
+  <div class="word-usage">
+    <div class="deva">भयो करि।</div>
+    <div class="usage-iast">bhayo kari.</div>
+    <div class="usage-meaning lang-en">He became, making.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>तो झाला, मारत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करि</span>
+    <span class="word-iast">kari</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;making&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">making</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मारत</p>
+  <div class="word-usage">
+    <div class="deva">करि दाप।</div>
+    <div class="usage-iast">kari dāpa.</div>
+    <div class="usage-meaning lang-en">Making boast.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बढाई मारत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दाप</span>
+    <span class="word-iast">dāpa</span>
+  </div>
+  <div><span class="word-grammar">noun; boast</span></div>
+  
+  <p class="word-meaning lang-en">boast</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बढाई</p>
+  <div class="word-usage">
+    <div class="deva">दाप चाप।</div>
+    <div class="usage-iast">dāpa cāpa.</div>
+    <div class="usage-meaning lang-en">Boast, bows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बढाई, धनुष्ये.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चाप</span>
+    <span class="word-iast">cāpa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit चापः); bows</span></div>
+  
+  <p class="word-meaning lang-en">bows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुष्ये</p>
+  <div class="word-usage">
+    <div class="deva">चाप चढ़ाइ।</div>
+    <div class="usage-iast">cāpa caṛhāi.</div>
+    <div class="usage-meaning lang-en">Stringing the bows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>धनुष्ये ताणून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">चढ़ाइ</span>
+    <span class="word-iast">caṛhāi</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;stringing&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">stringing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ताणून</p>
+  <div class="word-usage">
+    <div class="deva">चढ़ाइ दस।</div>
+    <div class="usage-iast">caṛhāi dasa.</div>
+    <div class="usage-meaning lang-en">Stringing ten.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ताणून, दहा.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दस</span>
+    <span class="word-iast">dasa</span>
+  </div>
+  <div><span class="word-grammar">adjective; ten</span></div>
+  
+  <p class="word-meaning lang-en">ten</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दहा</p>
+  <div class="word-usage">
+    <div class="deva">दस संधानि।</div>
+    <div class="usage-iast">dasa saṃdhāni.</div>
+    <div class="usage-meaning lang-en">Ten, fitting.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दहा, लावून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">संधानि</span>
+    <span class="word-iast">saṃdhāni</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;fitting&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">fitting</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>लावून</p>
+  <div class="word-usage">
+    <div class="deva">संधानि सर।</div>
+    <div class="usage-iast">saṃdhāni sara.</div>
+    <div class="usage-meaning lang-en">Fitting arrows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण लावून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सर</span>
+    <span class="word-iast">sara</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit शरः); arrows</span></div>
+  
+  <p class="word-meaning lang-en">arrows</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बाण</p>
+  <div class="word-usage">
+    <div class="deva">सर बहु।</div>
+    <div class="usage-iast">sara bahu.</div>
+    <div class="usage-meaning lang-en">Many arrows.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक बाण.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहु</span>
+    <span class="word-iast">bahu</span>
+  </div>
+  <div><span class="word-grammar">adjective; many</span></div>
+  
+  <p class="word-meaning lang-en">many</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक</p>
+  <div class="word-usage">
+    <div class="deva">बहु बरषई।</div>
+    <div class="usage-iast">bahu baraṣai.</div>
+    <div class="usage-meaning lang-en">He rained many.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने अनेक वर्षावले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बरषई</span>
+    <span class="word-iast">baraṣai</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;rained&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">rained</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्षावले</p>
+  <div class="word-usage">
+    <div class="deva">बरषई किए।</div>
+    <div class="usage-iast">baraṣai kie.</div>
+    <div class="usage-meaning lang-en">He rained, he made.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने वर्षावले, त्याने केले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">किए</span>
+    <span class="word-iast">kie</span>
+  </div>
+  <div><span class="word-grammar">past; &#x27;made&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">made</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>केले</p>
+  <div class="word-usage">
+    <div class="deva">किए सकल।</div>
+    <div class="usage-iast">kie sakala.</div>
+    <div class="usage-meaning lang-en">He made all.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>त्याने सर्व केले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar">adjective; all</span></div>
+  
+  <p class="word-meaning lang-en">all</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व</p>
+  <div class="word-usage">
+    <div class="deva">सकल भट।</div>
+    <div class="usage-iast">sakala bhaṭa.</div>
+    <div class="usage-meaning lang-en">All the warriors.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व योद्धे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भट</span>
+    <span class="word-iast">bhaṭa</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (Sanskrit भटः); warriors</span></div>
+  
+  <p class="word-meaning lang-en">warriors</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योद्धे</p>
+  <div class="word-usage">
+    <div class="deva">भट घायल।</div>
+    <div class="usage-iast">bhaṭa ghāyala.</div>
+    <div class="usage-meaning lang-en">The warriors wounded.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>योद्धे जखमी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">घायल</span>
+    <span class="word-iast">ghāyala</span>
+  </div>
+  <div><span class="word-grammar">past participle; &#x27;wounded&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">wounded</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जखमी</p>
+  <div class="word-usage">
+    <div class="deva">घायल भयाकुल।</div>
+    <div class="usage-iast">ghāyala bhayākula.</div>
+    <div class="usage-meaning lang-en">Wounded and fearful.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जखमी आणि भयभीत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भयाकुल</span>
+    <span class="word-iast">bhayākula</span>
+  </div>
+  <div><span class="word-grammar">adjective; fearful</span></div>
+  
+  <p class="word-meaning lang-en">fearful</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयभीत</p>
+  <div class="word-usage">
+    <div class="deva">भयाकुल देखि।</div>
+    <div class="usage-iast">bhayākula dekhi.</div>
+    <div class="usage-meaning lang-en">Fearful, seeing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>भयभीत, पाहून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">देखि</span>
+    <span class="word-iast">dekhi</span>
+  </div>
+  <div><span class="word-grammar">absolutive; &#x27;seeing&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">seeing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून</p>
+  <div class="word-usage">
+    <div class="deva">देखि निज।</div>
+    <div class="usage-iast">dekhi nija.</div>
+    <div class="usage-meaning lang-en">Seeing, his own.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>पाहून, आपले.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">निज</span>
+    <span class="word-iast">nija</span>
+  </div>
+  <div><span class="word-grammar">pronoun; own</span></div>
+  
+  <p class="word-meaning lang-en">own</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपले</p>
+  <div class="word-usage">
+    <div class="deva">निज बल।</div>
+    <div class="usage-iast">nija bala.</div>
+    <div class="usage-meaning lang-en">His own might.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपले बळ.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बल</span>
+    <span class="word-iast">bala</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit बलम्); might</span></div>
+  
+  <p class="word-meaning lang-en">might</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळ</p>
+  <div class="word-usage">
+    <div class="deva">बल हरषई।</div>
+    <div class="usage-iast">bala haraṣai.</div>
+    <div class="usage-meaning lang-en">Rejoicing at his might.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>बळाने आनंदित होत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">हरषई</span>
+    <span class="word-iast">haraṣai</span>
+  </div>
+  <div><span class="word-grammar">present; &#x27;rejoicing&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">rejoicing</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनंदित होत</p>
+  <div class="word-usage">
+    <div class="deva">हरषई गहि।</div>
+    <div class="usage-iast">haraṣai gahi.</div>
+    <div class="usage-meaning lang-en">Rejoicing, grabbing.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आनंदित होत, धरून.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो — &#x27;grabbing him, he slammed him to earth, kicked him; Bāli&#x27;s son went to the Lord&#x27;: बालिसुत — &#x27;Bāli&#x27;s son.&#x27; संभारि उठि दसकंठ घोर कठोर रव गर्जत भयो — &#x27;recovering, Daśakaṃṭha rose, roaring a dread harsh sound&#x27;: रव गर्जत — &#x27;roaring a sound.&#x27; करि दाप चाप चढ़ाइ दस संधानि सर बहु बरषई — &#x27;boasting, stringing all ten bows, fitting arrows, he rained many&#x27;: दाप — &#x27;boast.&#x27; किए सकल भट घायल भयाकुल देखि निज बल हरषई — &#x27;he wounded all the warriors and made them fearful, rejoicing at his own might&#x27;: निज बल — &#x27;his own might.&#x27; Tulsī&#x27;s chhand: the slammed — the rejoicing.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो — &#x27;त्याला धरून त्याने जमिनीवर आपटले, लाथ मारली; बालीपुत्र प्रभूंकडे गेला&#x27;: बालिसुत — &#x27;बालीपुत्र.&#x27; संभारि उठि दसकंठ घोर कठोर रव गर्जत भयो — &#x27;सावरून दशकंठ उठला, भयंकर कठोर आवाजात गर्जत&#x27;: रव गर्जत — &#x27;आवाजात गर्जत.&#x27; करि दाप चाप चढ़ाइ दस संधानि सर बहु बरषई — &#x27;बढाई मारत, दहाही धनुष्ये ताणून, बाण लावून त्याने अनेक वर्षावले&#x27;: दाप — &#x27;बढाई.&#x27; किए सकल भट घायल भयाकुल देखि निज बल हरषई — &#x27;त्याने सर्व योद्ध्यांना जखमी केले आणि भयभीत केले, आपल्या बळाने आनंदित होत&#x27;: निज बल — &#x27;आपले बळ.&#x27; तुलसींचा छंद: आपटलेला — आनंदित.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa notes किए सकल भट घायल भयाकुल देखि निज बल हरषई: &#x27;he WOUNDED ALL the WARRIORS and MADE them FEARFUL, REJOICING at his OWN MIGHT&#x27; — गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो — grabbing him, he slammed him to earth, kicked him; Bāli&#x27;s son went to the Lord. The rejoicing, the Pīyūṣa observes, is pride&#x27;s own festival — हरषई.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूष किए सकल भट घायल भयाकुल देखि निज बल हरषई नोंदवते: &#x27;त्याने सर्व योद्ध्यांना जखमी केले आणि भयभीत केले, आपल्या बळाने आनंदित होत&#x27; — गहि भूमि पार् यो लात मार् यो बालिसुत प्रभु पहिं गयो — त्याला धरून त्याने जमिनीवर आपटले, लाथ मारली; बालीपुत्र प्रभूंकडे गेला. आनंद, पीयूष नोंदवते, अभिमानाचाच उत्सव आहे — हरषई.</p></div></div>
+
+<div class="pagenav"><a href="verse-1057.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Laṅkākāṇḍa Chaupaī (after Dohā 96)</div></a><a class="next" href="verse-1059.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Laṅkākāṇḍa Dohā 97</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,411 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayodhyākāṇḍa Chaupaī (after Dohā 265) — Rāmcharitmānas: “भरत भगति तुम्हरे मन आई । तजहु सोच बिधि बात बनाई ॥” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Ayodhyākāṇḍa Chaupaī (after Dohā 265) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 24</a><span>&rsaquo;</span>
+  <span class="here">Ayodhyākāṇḍa Chaupaī (after Dohā 265)</span>
+</div>
+<h1>Ayodhyākāṇḍa Chaupaī (after Dohā 265)</h1>
+<p class="meta">Ayodhyakand &middot; अयोध्याकाण्ड &middot; Chaupaī</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">तुलसीदासः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Tulasīdāsa (narrator)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">चौपाई</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Caupāī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">भरत भगति तुम्हरे मन आई । तजहु सोच बिधि बात बनाई ॥</div>
+  <div class="verse-iast">bharata bhagati tumhare mana āī . tajahu soca bidhi bāta banāī ..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">भरत भगति तुम्हरे मन आई । तजहु सोच बिधि बात बनाई ॥</div><div class="vig-iast">bharata bhagati tumhare mana āī . tajahu soca bidhi bāta banāī ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">भरत भगति तुम्हरे मन आई । तजहु सोच बिधि बात बनाई ।</div><div class="vig-iast">bharata bhagati tumhare mana āī । tajahu soca bidhi bāta banāī ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Hearing the solemn voice from the sky, they showered flowers in many ways; pondering the gods&#x27; welfare in their hearts, they cry, &#x27;Victory to Sītā-Rāma!&#x27;</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>आकाशातून गंभीर वाणी ऐकून त्यांनी अनेक प्रकारे फुलांचा वर्षाव केला; मनात देवांच्या कल्याणाचा विचार करून ते &#x27;सीतारामाचा जय!&#x27; म्हणतात.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">नभग</span>
+    <span class="word-iast">nabhaga</span>
+  </div>
+  <div><span class="word-grammar">noun (नभ); the sky</span></div>
+  
+  <p class="word-meaning lang-en">the sky</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाश</p>
+  <div class="word-usage">
+    <div class="deva">नभग गिरा।</div>
+    <div class="usage-iast">nabhaga girā.</div>
+    <div class="usage-meaning lang-en">The voice from the sky.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आकाशातून वाणी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गिरा</span>
+    <span class="word-iast">girā</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine; voice</span></div>
+  
+  <p class="word-meaning lang-en">voice</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी</p>
+  <div class="word-usage">
+    <div class="deva">गिरा सुनि।</div>
+    <div class="usage-iast">girā suni.</div>
+    <div class="usage-meaning lang-en">Hearing the voice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वाणी ऐकून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">गम्भीर</span>
+    <span class="word-iast">gambhīra</span>
+  </div>
+  <div><span class="word-grammar">adjective; solemn, deep</span></div>
+  
+  <p class="word-meaning lang-en">solemn</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंभीर</p>
+  <div class="word-usage">
+    <div class="deva">गम्भीर गिरा।</div>
+    <div class="usage-iast">gambhīra girā.</div>
+    <div class="usage-meaning lang-en">The solemn voice.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गंभीर वाणी.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुनि</span>
+    <span class="word-iast">suni</span>
+  </div>
+  <div><span class="word-grammar">absolutive of सुनना; &#x27;having heard&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having heard</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकून</p>
+  <div class="word-usage">
+    <div class="deva">सुनि बरसि।</div>
+    <div class="usage-iast">suni barasi.</div>
+    <div class="usage-meaning lang-en">Hearing, they showered.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ऐकून त्यांनी वर्षाव केला.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुमन</span>
+    <span class="word-iast">sumana</span>
+  </div>
+  <div><span class="word-grammar">noun, masculine (plural); flowers</span></div>
+  
+  <p class="word-meaning lang-en">flowers</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुले</p>
+  <div class="word-usage">
+    <div class="deva">सुमन बरसि।</div>
+    <div class="usage-iast">sumana barasi.</div>
+    <div class="usage-meaning lang-en">Showering flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुलांचा वर्षाव करून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बरसि</span>
+    <span class="word-iast">barasi</span>
+  </div>
+  <div><span class="word-grammar">absolutive of बरसना; &#x27;having showered&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having showered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>वर्षाव करून</p>
+  <div class="word-usage">
+    <div class="deva">बरसि सुमन।</div>
+    <div class="usage-iast">barasi sumana.</div>
+    <div class="usage-meaning lang-en">Raining flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>फुले वर्षावून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">बहु</span>
+    <span class="word-iast">bahu</span>
+  </div>
+  <div><span class="word-grammar">adjective; many</span></div>
+  
+  <p class="word-meaning lang-en">many</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक</p>
+  <div class="word-usage">
+    <div class="deva">बहु भाँति।</div>
+    <div class="usage-iast">bahu bhāṃti.</div>
+    <div class="usage-meaning lang-en">In many ways.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक प्रकारे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">भॉंति</span>
+    <span class="word-iast">bhāṃti</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine; way, manner</span></div>
+  
+  <p class="word-meaning lang-en">way</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रकार</p>
+  <div class="word-usage">
+    <div class="deva">बहु भाँति।</div>
+    <div class="usage-iast">bahu bhāṃti.</div>
+    <div class="usage-meaning lang-en">Manifoldly.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अनेक प्रकारे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सुर-हित</span>
+    <span class="word-iast">sura-hita</span>
+  </div>
+  <div><span class="word-grammar">compound; the gods&#x27; welfare</span></div>
+  
+  <p class="word-meaning lang-en">the gods&#x27; welfare</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांचे कल्याण</p>
+  <div class="word-usage">
+    <div class="deva">सुर-हित सोच।</div>
+    <div class="usage-iast">sura-hita soca.</div>
+    <div class="usage-meaning lang-en">Thinking of the gods&#x27; good.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>देवांच्या कल्याणाचा विचार.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मन</span>
+    <span class="word-iast">mana</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter; heart</span></div>
+  
+  <p class="word-meaning lang-en">heart</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मन</p>
+  <div class="word-usage">
+    <div class="deva">मन महुँ।</div>
+    <div class="usage-iast">mana mahuṃ.</div>
+    <div class="usage-meaning lang-en">In the heart.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">महुँ</span>
+    <span class="word-iast">mahuṃ</span>
+  </div>
+  <div><span class="word-grammar">postposition; in</span></div>
+  
+  <p class="word-meaning lang-en">in</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आत</p>
+  <div class="word-usage">
+    <div class="deva">मन महुँ।</div>
+    <div class="usage-iast">mana mahuṃ.</div>
+    <div class="usage-meaning lang-en">Within the mind.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मनाच्या आत.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोच</span>
+    <span class="word-iast">soca</span>
+  </div>
+  <div><span class="word-grammar">absolutive of सोचना; &#x27;having pondered&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having pondered</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करून</p>
+  <div class="word-usage">
+    <div class="deva">सोच करि।</div>
+    <div class="usage-iast">soca kari.</div>
+    <div class="usage-meaning lang-en">Pondering.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">करि</span>
+    <span class="word-iast">kari</span>
+  </div>
+  <div><span class="word-grammar">absolutive of करना; &#x27;having made&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">having made</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>करून</p>
+  <div class="word-usage">
+    <div class="deva">सोच करि।</div>
+    <div class="usage-iast">soca kari.</div>
+    <div class="usage-meaning lang-en">Having reflected.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>विचार करून.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जय</span>
+    <span class="word-iast">jaya</span>
+  </div>
+  <div><span class="word-grammar">exclamation; victory</span></div>
+  
+  <p class="word-meaning lang-en">victory</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जय</p>
+  <div class="word-usage">
+    <div class="deva">जय कहति।</div>
+    <div class="usage-iast">jaya kahati.</div>
+    <div class="usage-meaning lang-en">They cry victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जय म्हणतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सियाराम</span>
+    <span class="word-iast">siyārāma</span>
+  </div>
+  <div><span class="word-grammar">proper noun (dual); Sītā-Rāma</span></div>
+  
+  <p class="word-meaning lang-en">Sītā-Rāma</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीताराम</p>
+  <div class="word-usage">
+    <div class="deva">जय सियाराम।</div>
+    <div class="usage-iast">jaya siyārāma.</div>
+    <div class="usage-meaning lang-en">Victory to Sītā-Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सीतारामाचा जय.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कहति</span>
+    <span class="word-iast">kahati</span>
+  </div>
+  <div><span class="word-grammar">present 3rd plural, कहना; &#x27;they cry&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">they cry</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते म्हणतात</p>
+  <div class="word-usage">
+    <div class="deva">जय कहति।</div>
+    <div class="usage-iast">jaya kahati.</div>
+    <div class="usage-meaning lang-en">They proclaim victory.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>ते जयघोष करतात.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Heaven&#x27;s liturgy in one doha: the solemn voice, the rain of flowers, the resolve for the gods&#x27; welfare, the cry &#x27;Jaya Siyārāma!&#x27; — victory invoked on the Pair. The verse shows how fear is alchemised: panic becomes worship, worship becomes purpose. And the Name that carries the cry weds Sītā to Rāma — grace is never solitary.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>एक दोह्यात स्वर्गाची पूजा: गंभीर वाणी, फुलांचा वर्षाव, देवांच्या कल्याणाचा निर्धार, &#x27;जय सियाराम!&#x27; घोष — युगुलावर मागितलेला विजय. चरण भीतीचे रसायन कसे होते ते दाखवते: घबराट पूजेत बदलते, पूजा उद्देशात. आणि घोष वाहणारे नाव सीतेला रामाशी जोडते — कृपा कधीच एकटी नसते.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar explains the doha: hearing the solemn voice from the sky, (the gods) showered flowers in many ways; pondering the gods&#x27; welfare in their hearts, they cry &#x27;Victory to Sītā-Rāma!&#x27; The ṭīkā notes the sequence — the ākāśavāṇī first, then flowers, then the resolve for &#x27;sura-hita&#x27;: heaven moves from applause to worship to purpose.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार दोहा स्पष्ट करतात: आकाशातून गंभीर वाणी ऐकून (देवांनी) अनेक प्रकारे फुलांचा वर्षाव केला; मनात देवांच्या कल्याणाचा विचार करून ते &#x27;सीतारामाचा जय!&#x27; म्हणतात. टीकेत क्रम नोंदवला आहे — प्रथम आकाशवाणी, मग फुले, मग &#x27;सुर-हित&#x27; चा निर्धार: स्वर्ग टाळ्यांतून पूजेकडे, पूजेतून उद्देशाकडे सरकतो.</p></div></div><div class="commentary"><div class="src">Mānas Pīyūṣa (Anjaninandan Sharan)</div><div class="lang-en"><div class="trans-label">English</div><p>The Pīyūṣa notes &#x27;gambhīra&#x27; — the voice from the sky is solemn: heaven speaks weightily when the matter is weighty. &#x27;Sumana barasi bahu bhāṃti&#x27; — flowers rained manifold: the commentator reads the floral shower as nature joining heaven&#x27;s applause. And the cry &#x27;jaya Siyārāma&#x27; weds Sītā&#x27;s name to Rāma&#x27;s — victory is invoked on the Pair, not the Person.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पीयूषकार &#x27;गम्भीर&#x27; नोंदवतात — आकाशातून वाणी गंभीर आहे: विषय गंभीर असतो तेव्हा स्वर्ग वजनदारपणे बोलते. &#x27;सुमन बरसि बहु भाँति&#x27; — अनेक प्रकारे फुलांचा वर्षाव: टीकाकार पुष्पवृष्टीला स्वर्गाच्या टाळ्यांत सामील होणारे निसर्ग मानतात. आणि &#x27;जय सियाराम&#x27; घोष सीतेचे नाव रामाच्या नावाशी जोडतो — विजय व्यक्तीवर नव्हे तर युगुलावर मागितला जातो.</p></div></div>
+
+<div class="pagenav"><a href="verse-2395.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 265)</div></a><a class="next" href="verse-2397.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 265)</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

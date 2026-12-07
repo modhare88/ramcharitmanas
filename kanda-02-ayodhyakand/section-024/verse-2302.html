@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Ayodhyākāṇḍa Chaupaī (after Dohā 254) — Rāmcharitmānas: “दलि दुख सजइ सकल कल्याना । असि असीस राउरि जग जाना ।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Ayodhyākāṇḍa Chaupaī (after Dohā 254) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Ayodhyakand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अयोध्याकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 24</a><span>&rsaquo;</span>
+  <span class="here">Ayodhyākāṇḍa Chaupaī (after Dohā 254)</span>
+</div>
+<h1>Ayodhyākāṇḍa Chaupaī (after Dohā 254)</h1>
+<p class="meta">Ayodhyakand &middot; अयोध्याकाण्ड &middot; Chaupaī</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">भरतः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Bharata</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">चौपाई</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Caupāī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">दलि दुख सजइ सकल कल्याना । असि असीस राउरि जग जाना ।</div>
+  <div class="verse-iast">dali dukha sajai sakala kalyānā . asi asīsa rāuri jaga jānā .</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">दलि दुख सजइ सकल कल्याना । असि असीस राउरि जग जाना ।</div><div class="vig-iast">dali dukha sajai sakala kalyānā . asi asīsa rāuri jaga jānā .</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">दलि दुख सजइ सकल कल्याना । असि असीस राउरि जग जाना ।</div><div class="vig-iast">dali dukha sajai sakala kalyānā । asi asīsa rāuri jaga jānā ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>Crushing sorrow, You adorn all with complete welfare — such is Your blessing, as the world knows.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>दुःख चिरडून आपण सर्वांना संपूर्ण कल्याणाने सजवता — असा आपला आशीर्वाद आहे, हे जग जाणते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दलि</span>
+    <span class="word-iast">dali</span>
+  </div>
+  <div><span class="word-grammar">absolutive (conjunctive participle) of दलना (to crush, grind); completed prior action</span></div>
+  
+  <p class="word-meaning lang-en">having crushed, having ground down</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिरडून, नष्ट करून</p>
+  <div class="word-usage">
+    <div class="deva">दुख दलि गुरु सिष्य को सुख देइ।</div>
+    <div class="usage-iast">dukha dali guru siṣya ko sukha dei.</div>
+    <div class="usage-meaning lang-en">Having crushed sorrow, the guru gives the disciple joy.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख चिरडून गुरु शिष्याला सुख देतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">दुख</span>
+    <span class="word-iast">dukha</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit दुःखम्); object of दलि</span></div>
+  
+  <p class="word-meaning lang-en">sorrow, suffering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>दुःख</p>
+  <div class="word-usage">
+    <div class="deva">राम नाम दुख हरत है।</div>
+    <div class="usage-iast">rāma nāma dukha harata hai.</div>
+    <div class="usage-meaning lang-en">Rāma&#x27;s name removes sorrow.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>रामनाम दुःख हरते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सजइ</span>
+    <span class="word-iast">sajai</span>
+  </div>
+  <div><span class="word-grammar">present 3rd singular, Awadhi सजना (to adorn); habitual</span></div>
+  
+  <p class="word-meaning lang-en">adorns, decks</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सजवतो</p>
+  <div class="word-usage">
+    <div class="deva">माली बगिया को फूलन से सजइ।</div>
+    <div class="usage-iast">mālī bagiyā ko phūlana se sajai.</div>
+    <div class="usage-meaning lang-en">The gardener decks the garden with flowers.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माळी बाग फुलांनी सजवतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सकल</span>
+    <span class="word-iast">sakala</span>
+  </div>
+  <div><span class="word-grammar">adjective (Sanskrit सकलम्); &#x27;entire&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">all, entire, complete</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>सर्व, संपूर्ण</p>
+  <div class="word-usage">
+    <div class="deva">सकल जग राममय जानो।</div>
+    <div class="usage-iast">sakala jaga rāmamaya jāno.</div>
+    <div class="usage-meaning lang-en">Know the entire world as filled with Rāma.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संपूर्ण जग राममय जाणावे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">कल्याना</span>
+    <span class="word-iast">kalyānā</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit कल्याणम्); welfare, blessedness</span></div>
+  
+  <p class="word-meaning lang-en">welfare, auspiciousness, blessedness</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>कल्याण</p>
+  <div class="word-usage">
+    <div class="deva">संत दरस से होत कल्याना।</div>
+    <div class="usage-iast">santa darasa se hota kalyānā.</div>
+    <div class="usage-meaning lang-en">From the sight of saints comes welfare.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संतदर्शनाने कल्याण होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असि</span>
+    <span class="word-iast">asi</span>
+  </div>
+  <div><span class="word-grammar">demonstrative adjective, feminine (असौ → असि); agrees with असीस</span></div>
+  
+  <p class="word-meaning lang-en">such, of this kind</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशी</p>
+  <div class="word-usage">
+    <div class="deva">असि कृपा संतन की न्यारी।</div>
+    <div class="usage-iast">asi kṛpā santana kī nyārī.</div>
+    <div class="usage-meaning lang-en">Such is the rare grace of the saints.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>अशी संतांची कृपा दुर्मीळ आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">असीस</span>
+    <span class="word-iast">asīsa</span>
+  </div>
+  <div><span class="word-grammar">noun, feminine (Sanskrit आशिष्); blessing</span></div>
+  
+  <p class="word-meaning lang-en">blessing, benediction</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आशीर्वाद</p>
+  <div class="word-usage">
+    <div class="deva">गुरु की असीस से काज सरत है।</div>
+    <div class="usage-iast">guru kī asīsa se kāja sarata hai.</div>
+    <div class="usage-meaning lang-en">Through the guru&#x27;s blessing, tasks succeed.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>गुरूच्या आशीर्वादाने कामे सिद्ध होतात.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">राउरि</span>
+    <span class="word-iast">rāuri</span>
+  </div>
+  <div><span class="word-grammar">honorific 2nd-person possessive pronoun, Awadhi (राउर = आपका); respectful &#x27;your&#x27;</span></div>
+  
+  <p class="word-meaning lang-en">your (honorific, respectful)</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपला (आदरार्थी)</p>
+  <div class="word-usage">
+    <div class="deva">राउरि कृपा से सब सिधि होइ।</div>
+    <div class="usage-iast">rāuri kṛpā se saba sidhi hoi.</div>
+    <div class="usage-meaning lang-en">Through your grace all success comes.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>आपल्या कृपेने सर्व सिद्धी होते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जग</span>
+    <span class="word-iast">jaga</span>
+  </div>
+  <div><span class="word-grammar">noun, neuter (Sanskrit जगत्); the world</span></div>
+  
+  <p class="word-meaning lang-en">the world, people at large</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग</p>
+  <div class="word-usage">
+    <div class="deva">जग में राम नाम बड़भागी।</div>
+    <div class="usage-iast">jaga meṃ rāma nāma baḍa़bhāgī.</div>
+    <div class="usage-meaning lang-en">In the world, Rāma&#x27;s name is most fortunate.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जगात रामनाम सर्वात भाग्यवान आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">जाना</span>
+    <span class="word-iast">jānā</span>
+  </div>
+  <div><span class="word-grammar">past 3rd singular, जानना (to know)</span></div>
+  
+  <p class="word-meaning lang-en">knows, has known</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जाणते</p>
+  <div class="word-usage">
+    <div class="deva">जग जाना संतन की महिमा।</div>
+    <div class="usage-iast">jaga jānā santana kī mahimā.</div>
+    <div class="usage-meaning lang-en">The world knows the glory of the saints.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>जग संतांची महिमा जाणते.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>Bharata describes grace as having two hands: one that crushes (dali) sorrow, another that adorns (sajai) with welfare. Grace is not merely the removal of pain but the positive bestowal of auspiciousness. His appeal to the guru rests on public testimony — &#x27;the world knows&#x27; — because grace, though intimate, is never private in its fruits.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>भरत कृपेचे दोन हात वर्णन करतो: एक दुःख चिरडणारा (दलि), दुसरा कल्याणाने सजवणारा (सजइ). कृपा म्हणजे केवळ दुःख निवारण नव्हे, तर शुभाचे सकारात्मक दान आहे. गुरूंकडे त्याची विनंती सार्वजनिक साक्षीवर उभी आहे — &#x27;जग जाणते&#x27; — कारण कृपा जिव्हाळ्याची असली तरी तिची फळे कधीच खाजगी नसतात.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar explains the address: Bharata is speaking to Vashishtha himself — &#x27;dali dukha&#x27; recalls how the guru&#x27;s grace crushes the disciple&#x27;s sorrow, and &#x27;sajai sakala kalyānā&#x27; how it adorns him with welfare. &#x27;Rāuri asīsa jaga jānā&#x27; is both praise and plea: the world knows the guru&#x27;s blessing; let it now work for this crisis too.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार स्पष्ट करतात: भरत स्वतः वसिष्ठांनाच उद्देशून बोलतो — &#x27;दलि दुख&#x27; म्हणजे गुरुकृपा शिष्याचे दुःख चिरडते, &#x27;सजइ सकल कल्याना&#x27; म्हणजे त्याला कल्याणाने सजवते. &#x27;राउरि असीस जग जाना&#x27; हे स्तुतीही आहे आणि विनंतीही: जग गुरूच्या आशीर्वादाला ओळखते; तो या संकटातही कामी येवो.</p></div></div><div class="commentary"><div class="src">Kathā tradition (Morari Bapu)</div><div class="lang-en"><div class="trans-label">English</div><p>In kathā, this chaupai is savoured as the devotee&#x27;s perfect logic: Bharata does not ask Vashishtha for a kingdom or a verdict — he asks for the guru&#x27;s grace itself, because grace &#x27;crushes sorrow and decks all in welfare.&#x27; The blessing is not a tool for one problem; it is the whole solution.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कथेत ही चौपाई भक्ताच्या परिपूर्ण तर्काने चाखली जाते: भरत वसिष्ठांकडे राज्य किंवा निकाल मागत नाही — तो गुरुकृपाच मागतो, कारण कृपा &#x27;दुःख चिरडते आणि सर्वांना कल्याणाने सजवते.&#x27; आशीर्वाद हा एका प्रश्नाचे साधन नाही; तोच संपूर्ण उपाय आहे.</p></div></div>
+
+<div class="pagenav"><a href="verse-2301.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 254)</div></a><a class="next" href="verse-2303.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Ayodhyākāṇḍa Chaupaī (after Dohā 254)</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

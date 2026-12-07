@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>History &amp; Dating — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <span class="here"><span class="lang-en">History & Dating</span><span class="lang-sep"> &middot; </span><span class="lang-mr">इतिहास आणि कालनिश्चय</span></span>
+</div>
+<h1><span class="lang-en">History & Dating of the Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस — इतिहास आणि कालनिश्चय</span></h1>
+<p class="meta"><span class="lang-en">Vālmīki is honoured first — the Mānas bows to him, then sings in its own voice.</span><span class="lang-sep"> &middot; </span><span class="lang-mr">प्रथम वाल्मीकींना वंदन — मानस त्यांना नमन करून मग स्वतःच्या स्वरात गाते.</span></p>
+
+<h2><span class="lang-en">The poet and his date — in his own words</span><span class="lang-sep"> &middot; </span><span class="lang-mr">कवी आणि त्याची तारीख — त्याच्याच शब्दांत</span></h2>
+<div class="lang-en"><p>Unlike the Vālmīki Rāmāyaṇa, whose date must be argued from astronomy and archaeology, the Rāmcharitmānas carries its own birth certificate. In the Bālakāṇḍa Tulsīdās writes: “saṃvat soraha sai ikatīsā, karau kathā haripada dhari sīsā” — “In Samvat 1631, placing my head at Hari&#x27;s feet, I begin the story.” He began on Rāma-navamī (Chaitra śukla navamī) at Ayodhyā — Vikram Samvat 1631, i.e. March–April 1574 CE. He also records the duration: two years, seven months and twenty-six days, placing completion around Mārgaśīrṣa śukla pañchamī (Vivāha-pañchamī) of VS 1633, about December 1576 CE. The work was composed across Ayodhyā, Kāśī (Varanasi) and Chitrakūṭa.</p></div><div class="lang-mr">वाल्मीकि रामायणाप्रमाणे जिची तारीख खगोलशास्त्र आणि पुरातत्त्वावरून सिद्ध करावी लागते, तशी रामचरितमानसाची स्थिती नाही — मानसाचे स्वतःचेच जन्मप्रमाण आहे. बालकाण्डात तुलसीदास लिहितात: “संवत सोरह सै इकतीसा, करउँ कथा हरिपद धरि सीसा” — “संवत् 1631 मध्ये, हरीच्या चरणी मस्तक ठेवून मी कथा आरंभितो.” त्यांनी रामनवमीला (चैत्र शुक्ल नवमी) अयोध्येत आरंभ केला — विक्रम संवत् 1631, म्हणजे मार्च–एप्रिल 1574 इसवी. कालावधीही त्यांनीच नोंदवला आहे: दोन वर्षे, सात महिने, सव्वीस दिवस — पूर्णता संवत् 1633 च्या मार्गशीर्ष शुक्ल पंचमीस (विवाहपंचमी), सुमारे डिसेंबर 1576 इसवी. रचना अयोध्या, काशी (वाराणसी) आणि चित्रकूट येथे झाली.</div>
+
+<h2><span class="lang-en">The world around the Mānas — Akbar's India</span><span class="lang-sep"> &middot; </span><span class="lang-mr">मानसाभोवतालचे जग — अकबराचे हिंदुस्थान</span></h2>
+<div class="lang-en"><p>Tulsīdās (traditional dates c. 1511–1623) lived under the Mughal emperor Akbar (r. 1556–1605) — making him an exact contemporary of William Shakespeare (1564–1616). It was the high noon of the Bhakti movement: Kabīr, Sūrdās, Mīrābāī and Nānak had already shown that devotion need not wait on Sanskrit or priesthood. Tulsīdās, himself a great Sanskrit scholar, deliberately chose Awadhi — the people&#x27;s tongue — and tradition records that the Sanskrit paṇḍits of Varanasi criticised him bitterly for it. He held his ground: the Vedas&#x27; and Purāṇas&#x27; essence, he insisted, belonged to everyone. The Tulsi Ghat at Varanasi still bears his name, and the Rāmlīlā plays he is credited with starting still enact his verses every autumn.</p></div><div class="lang-mr">तुलसीदास (पारंपरिक तारखा सुमारे 1511–1623) मुघल बादशाह अकबराच्या (राज्य 1556–1605) काळात जगले — त्यामुळे ते विल्यम शेक्सपियरचे (1564–1616) नेमके समकालीन ठरतात. भक्ती चळवळीचा हा मध्यान्हकाळ होता: कबीर, सूरदास, मीराबाई आणि नानक यांनी भक्तीला संस्कृताची वा पुरोहिताची वाट पाहावी लागत नाही हे आधीच दाखवून दिले होते. स्वतः थोर संस्कृत पंडित असलेल्या तुलसीदासांनी जाणूनबुजून अवधी — लोकांची बोली — निवडली; वाराणसीच्या संस्कृत पंडितांनी त्यावर तीव्र टीका केल्याची परंपरा आहे. ते ठाम राहिले: वेद-पुराणांचे सार सर्वांचे आहे, असा त्यांचा आग्रह होता. वाराणसीतील तुलसी घाट आजही त्यांचे नाव धारण करतो, आणि त्यांनी सुरू केल्याचे मानले जाणारे रामलीला नाटके दर शरद ऋतूत त्यांच्याच ओव्या सादर करतात.</div>
+
+<h2><span class="lang-en">Why Awadhi, why these metres</span><span class="lang-sep"> &middot; </span><span class="lang-mr">अवधीच का, हेच वृत्त का</span></h2>
+<div class="lang-en"><p>The Mānas is not a translation of Vālmīki — it is a retelling (punarākhyāna) in the musical metres of the people: dohā and soraṭhā (couplets), chaupāī (quatrains, the workhorse of narration), and chhands (lyric metres), opened by seven Sanskrit ślokas of maṅgalācaraṇa. At 10,902 verses (traditional count) across seven sōpānas (literally “staircases” — Tulsīdās&#x27;s humble word for kāṇḍas), it is less than half Vālmīki&#x27;s length but carries the whole story in singable form. That singability is the point: the Mānas was made to be recited daily in homes, and it still is — the Sundarkāṇḍa alone is a daily devotion for millions.</p></div><div class="lang-mr">मानस हे वाल्मीकींचे भाषांतर नाही — ते लोकांच्या संगीतमय वृत्तांतील पुनर्कथन (पुनराख्यान) आहे: दोहा आणि सोरठा (युग्मके), चौपाई (कथनाचे मुख्य वृत्त), आणि छंद (गीतवृत्ते), सुरुवातीला मंगलाचरणाचे सात संस्कृत श्लोक. सात सोपानांत (तुलसीदासांचा कांडांसाठीचा नम्र शब्द — शब्दशः “पायऱ्या”) 10,902 ओव्या (पारंपरिक गणना) — वाल्मीकींच्या निम्म्याहून कमी लांबी, पण संपूर्ण कथा गेय रूपात. ती गेयताच मुद्दा आहे: मानस रोज घराघरांत पठणासाठी रचले गेले, आणि आजही पठण होते — एकटे सुंदरकाण्डच लाखोंची दैनंदिन उपासना आहे.</div>
+
+<h2><span class="lang-en">The four dialogues — how the story is handed down</span><span class="lang-sep"> &middot; </span><span class="lang-mr">चार संवाद — कथा कशी सोपवली जाते</span></h2>
+<div class="lang-en"><p>Tulsīdās frames his epic as a story four times told: Śiva narrates to Pārvatī; Yājñavalkya to Bharadvāja; Kākabhuśuṇḍi (the crow-sage) to Garuḍa; and Tulsīdās himself to the saints. This is more than ornament — it is the Mānas&#x27;s theory of tradition: the story lives because it is spoken and heard, guru to śiṣya, age to age. Vālmīki stands at the head of this lineage — the Mānas bows to him first, then sings in its own voice of bhakti, where Rāma is not only the ideal man (maryādā-puruṣottama) but the supreme Lord himself.</p></div><div class="lang-mr">तुलसीदास आपले महाकाव्य चारदा सांगितलेली कथा म्हणून मांडतात: शिव पार्वतीला सांगतात; याज्ञवल्क्य भरद्वाजाला; काकभुशुण्डि (कावळा-ऋषी) गरुडाला; आणि तुलसीदास स्वतः संतांना. हे केवळ अलंकार नाही — हा मानसाचा परंपरेचा सिद्धान्त आहे: कथा जिवंत राहते कारण ती बोलली आणि ऐकली जाते, गुरूकडून शिष्याला, युगायुगांत. या वंशावळीच्या मस्तकी वाल्मीकी आहेत — मानस प्रथम त्यांना नमन करते, मग भक्तीच्या स्वतःच्या स्वरात गाते, जेथे राम केवळ आदर्श मानव (मर्यादा-पुरुषोत्तम) नसून स्वतः परमेश्वर आहेत.</div>
+
+<h2><span class="lang-en">The commentarial tradition</span><span class="lang-sep"> &middot; </span><span class="lang-mr">टीकापरंपरा</span></h2>
+<div class="lang-en"><p>Four centuries of readers have glossed every line. The most scholarly is the Mānas Pīyūṣa of Anjaninandan Sharan; the most widely read is Hanuman Prasad Poddar&#x27;s lucid Gītā Press ṭīkā; Jagadguru Rambhadracharya&#x27;s discourses carry the literary-devotional reading; and the kathā tradition of Morari Bapu keeps the lived, sung interpretation. Our verse pages draw on these voices — always as original analytical summaries, never as copied text.</p></div><div class="lang-mr">चार शतकांच्या वाचकांनी प्रत्येक ओवीवर टीका लिहिली आहे. सर्वांत पांडित्यपूर्ण म्हणजे अंजनिनंदनशरणांचे मानस पीयूष; सर्वाधिक वाचली जाणारी म्हणजे हनुमानप्रसाद पोद्दारांची सुबोध गीताप्रेस टीका; जगद्गुरु रामभद्राचार्यांची प्रवचने साहित्यिक-भक्तिपर वाचन पुढे नेतात; आणि मोरारी बापूंची कथा-परंपरा जिवंत, गायलेले अर्थ जपते. आमची श्लोकपृष्ठे या स्वरांतून घेतात — नेहमी मौलिक विश्लेषणात्मक सारांश म्हणून, कधीही उतरवलेला मजकूर म्हणून नव्हे.</div>
+
+<h2><span class="lang-en">A note on sources</span><span class="lang-sep"> &middot; </span><span class="lang-mr">स्रोतांविषयी टीप</span></h2>
+<div class="lang-en"><p>Tulsīdās&#x27;s own text is long public domain (he died in 1623 CE); our verse texts follow the public-domain text as preserved on Hindi Wikisource, checked against Gītā Press numbering. Modern translations and commentaries remain under copyright — our English and Marathi renderings, word analyses and commentary summaries are all original work written for this library.</p></div><div class="lang-mr">तुलसीदासांचा मूळ मजकूर केव्हाच सार्वजनिक संपत्ती झाला आहे (त्यांचे निधन 1623 इसवी); आमचे श्लोकपाठ हिंदी विकिस्रोतावरील सार्वजनिक मजकुरानुसार, गीताप्रेस क्रमांकनाशी ताडून घेतले आहेत. आधुनिक अनुवाद आणि टीका हक्काधीन आहेत — आमचे इंग्रजी-मराठी भावानुवाद, शब्दविश्लेषण आणि टीकासारांश हे या ग्रंथालयासाठी लिहिलेले सर्व मौलिक कार्य आहे.</div>
+
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>

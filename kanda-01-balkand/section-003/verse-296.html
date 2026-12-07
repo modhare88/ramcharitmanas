@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Bālakāṇḍa Chaupaī (after Dohā 24) — Rāmcharitmānas: “फिरत सनेहँ मगन सुख अपनें।” — English and Marathi translation, word-by-word analysis and commentary. Rāmāyaṇa Study.">
+<title>Bālakāṇḍa Chaupaī (after Dohā 24) — Rāmcharitmānas</title>
+<style>:root{
+  --paper:#faf6ee; --ink:#2b241c; --muted:#6f6355;
+  --accent:#9a3b1e; --accent-soft:#f5e7d2; --card:#fffdf8;
+  --border:#e5d9c3; --gold:#a8791f;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);
+  font-family:Georgia,'Times New Roman','Noto Serif Devanagari','Tiro Devanagari Sanskrit',serif;
+  line-height:1.7;font-size:17px}
+.deva{font-family:'Tiro Devanagari Sanskrit','Noto Sans Devanagari','Noto Serif Devanagari','Kokila','Mangal',serif}
+.wrap{max-width:780px;margin:0 auto;padding:1.25rem 1.25rem 4rem}
+a{color:var(--accent)}
+.apphead{display:flex;align-items:center;justify-content:space-between;gap:.6rem;
+  padding:.9rem 0;border-bottom:1px solid var(--border);margin-bottom:1.2rem}
+.apphead a.brand{text-decoration:none;color:var(--ink);font-weight:bold;font-size:1.1rem}
+.apphead a.brand span{color:var(--accent)}
+.topbar{display:flex;align-items:center;gap:.6rem;flex-wrap:wrap;
+  font-size:.95rem;margin-bottom:.6rem}
+.topbar .crumb{color:var(--muted);text-decoration:none}
+.topbar .crumb:hover{color:var(--accent)}
+.topbar .here{font-weight:bold}
+.speaker{display:inline-block;background:var(--accent-soft);color:var(--accent);
+  border-radius:20px;padding:.25rem 1rem;font-size:.95rem;margin-bottom:.8rem}
+.verse-block{background:var(--card);border:1px solid var(--border);border-radius:12px;
+  padding:1.75rem 1.5rem;text-align:center;margin:1.5rem 0;box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.verse-deva{font-size:1.65rem;line-height:2.1;color:var(--ink)}
+.verse-iast{font-style:italic;color:var(--muted);margin-top:.9rem;line-height:1.9}
+.verse-trans{margin-top:1rem;padding-top:1rem;border-top:1px dashed var(--border);
+  font-size:1.05rem;text-align:left}
+.verse-vigraha{margin-top:.9rem;padding:.8rem 1rem;background:#f7f1e3;border-radius:8px;text-align:left}
+.verse-vigraha .lbl{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.3rem}
+.verse-vigraha .deva{font-size:1.15rem;line-height:2}
+.vig-iast{font-style:italic;color:var(--muted);font-size:.9rem;margin-top:.3rem}
+.trans-label{font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:.2rem}
+.lang-mr{margin-top:.7rem}
+body[data-lang="en"] .lang-mr{display:none}
+body[data-lang="mr"] .lang-en{display:none}
+body[data-lang="en"] .lang-sep,body[data-lang="mr"] .lang-sep{display:none}
+h2 .lang-mr,h3 .lang-mr{font-weight:normal}
+.langset{display:flex;gap:.25rem;background:var(--accent-soft);border-radius:20px;padding:.2rem}
+.langset button{border:0;background:transparent;border-radius:14px;padding:.25rem .7rem;
+  font-size:.8rem;cursor:pointer;color:var(--muted);font-family:inherit}
+.langset button.on{background:var(--card);color:var(--accent);font-weight:bold;
+  box-shadow:0 1px 3px rgba(0,0,0,.12)}
+h1{font-size:1.9rem;margin:.4rem 0 .2rem}
+h2{font-size:1.3rem;color:var(--accent);margin:2.2rem 0 .8rem;
+  padding-bottom:.3rem;border-bottom:2px solid var(--accent-soft)}
+.meta{color:var(--muted);font-size:.95rem}
+.themes{margin:0 0 1rem;padding-left:1.2rem}
+.themes li{margin:.3rem 0}
+.word{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.1rem;margin:0 0 .9rem}
+.word-head{display:flex;align-items:baseline;gap:.8rem;flex-wrap:wrap}
+.word-deva{font-size:1.35rem;font-weight:bold;color:var(--accent)}
+.word-iast{font-style:italic;color:var(--muted)}
+.word-grammar{display:inline-block;font-size:.8rem;background:var(--accent-soft);
+  color:#7a4a12;border-radius:20px;padding:.1rem .7rem;margin:.5rem 0}
+.word-meaning{margin:.4rem 0}
+.word-form{font-size:.85rem;color:var(--muted);font-style:italic}
+.word-usage{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin-top:.7rem}
+.word-usage .deva{font-size:1.1rem}
+.usage-iast{font-style:italic;color:var(--muted);font-size:.92rem}
+.usage-meaning{font-size:.95rem}
+.commentary{background:var(--card);border:1px solid var(--border);border-radius:10px;
+  padding:1rem 1.2rem;margin:0 0 .9rem}
+.commentary .src{font-weight:bold;color:var(--accent);font-size:.95rem;
+  text-transform:uppercase;letter-spacing:.04em}
+.ch-card{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:12px;padding:1.4rem;margin:0 0 1rem;text-decoration:none;color:var(--ink);
+  box-shadow:0 2px 10px rgba(120,80,30,.06)}
+.ch-card:hover{border-color:var(--accent)}
+.ch-card h3{margin:0 0 .2rem;font-size:1.4rem;color:var(--accent)}
+.ch-card .deva{font-size:1.2rem;color:var(--muted)}
+.verse-link{display:flex;gap:1rem;align-items:baseline;background:var(--card);
+  border:1px solid var(--border);border-radius:10px;padding:.9rem 1.1rem;
+  margin:0 0 .7rem;text-decoration:none;color:var(--ink)}
+.verse-link:hover{border-color:var(--accent)}
+.verse-num{font-weight:bold;color:var(--accent);min-width:5.5rem;flex-shrink:0}
+.verse-first{font-size:1.05rem}
+.pagenav{display:grid;grid-template-columns:1fr 1fr;gap:.8rem;margin-top:2.5rem}
+.pagenav a{display:block;background:var(--card);border:1px solid var(--border);
+  border-radius:10px;padding:.8rem 1rem;text-decoration:none;color:var(--ink)}
+.pagenav a:hover{border-color:var(--accent)}
+.pagenav .lbl{font-size:.8rem;color:var(--muted);text-transform:uppercase;letter-spacing:.05em}
+.pagenav .next{text-align:right}
+.footer{margin-top:3rem;padding-top:1rem;border-top:1px solid var(--border);
+  color:var(--muted);font-size:.85rem;text-align:center}
+.catch{font-size:1.25rem;color:var(--accent);margin:2.2rem 0 .7rem;
+  padding-bottom:.25rem;border-bottom:2px solid var(--accent-soft)}
+.recnote{background:#f7f1e3;border-left:3px solid var(--gold);border-radius:0 8px 8px 0;
+  padding:.7rem .9rem;margin:1rem 0;font-size:.95rem}
+@media (max-width:600px){ .verse-deva{font-size:1.35rem} h1{font-size:1.5rem} }
+@media print{ .apphead,.pagenav{display:none} }
+.jayjay{text-align:center;color:var(--accent);font-size:1.2rem;letter-spacing:.02em;margin:.2rem 0 1.1rem}
+.jayjay.end{margin:2rem 0 1rem}
+.goto{display:flex;gap:.5rem;align-items:center;flex-wrap:wrap;margin:.9rem 0 .4rem;font-size:.92rem;color:var(--muted)}
+.goto select,.goto input{font:inherit;font-size:.92rem;padding:.2rem .5rem;border:1px solid var(--border);border-radius:8px;background:var(--card);color:var(--ink)}
+.goto input{width:4.5rem}.goto button{font:inherit;font-size:.88rem;border:0;border-radius:14px;padding:.25rem .9rem;background:var(--accent);color:#fff;cursor:pointer}
+body[data-lang="both"] .goto .bl-mr{display:inline;margin:0}body[data-lang="both"] .goto .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-num .bl-mr,body[data-lang="both"] .meta .bl-mr{display:inline;margin-top:0}
+body[data-lang="both"] .verse-num .bl-mr::before,body[data-lang="both"] .meta .bl-mr::before{content:" / ";font-weight:normal;opacity:.6}
+body[data-lang="both"] .tag .bl-mr,body[data-lang="both"] .toc a .bl-mr{display:inline;margin:0}
+body[data-lang="both"] .tag .bl-mr::before,body[data-lang="both"] .toc a .bl-mr::before{content:" / ";opacity:.6}
+body[data-lang="both"] .verse-link{flex-wrap:wrap;row-gap:.3rem}body[data-lang="both"] .verse-link .verse-num{min-width:0}
+body[data-lang="both"] .verse-link>span:last-child{flex:1 1 16rem}
+/*CSS-POLISH-2*/body[data-lang="both"] .bl-mr{display:block;margin-top:.12em}/*CSS-BLOCK*/
+/* verse-labels */
+.pillrow{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;justify-content:inherit;margin:0 0 .8rem}
+.pillrow .speaker,.pillrow .chandas{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:20px;padding:.25rem 1rem;font-size:.95rem;line-height:1.5;margin:0}
+.pillrow .lang-mr,.pillrow .lang-en{display:inline;margin:0;font-size:inherit;color:inherit}
+body[data-lang="en"] .pillrow .lang-mr{display:none}
+body[data-lang="mr"] .pillrow .lang-en{display:none}
+body[data-lang="en"] .pillrow .lang-sep,body[data-lang="mr"] .pillrow .lang-sep{display:none}
+</style>
+</head>
+<body data-lang="both">
+<div class="wrap">
+<div class="apphead">
+  <a class="brand" href="../../index.html"><span>&#x0950;</span> <span class="lang-en">Rāmcharitmānas Study</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस अभ्यास</span></a>
+  <div class="langset" role="group" aria-label="Language">
+    <button type="button" data-setlang="en">EN</button><button type="button" data-setlang="both" class="on">EN + मराठी</button><button type="button" data-setlang="mr">मराठी</button>
+  </div>
+</div>
+<div class="jayjay deva">॥ जय सियाराम ॥</div>
+
+<div class="topbar">
+  <a class="crumb" href="../../index.html"><span class="lang-en">Rāmcharitmānas</span><span class="lang-sep"> &middot; </span><span class="lang-mr">रामचरितमानस</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="../index.html"><span class="lang-en">Balkand</span><span class="lang-sep"> &middot; </span><span class="lang-mr">बालकाण्ड</span></a><span>&rsaquo;</span>
+  <a class="crumb" href="index.html">Section 3</a><span>&rsaquo;</span>
+  <span class="here">Bālakāṇḍa Chaupaī (after Dohā 24)</span>
+</div>
+<h1>Bālakāṇḍa Chaupaī (after Dohā 24)</h1>
+<p class="meta">Balkand &middot; बालकाण्ड &middot; Chaupaī (quatrain)</p>
+<div class="pillrow"><span class="speaker"><span class="lang-mr"><span class="deva">तुलसीदासः</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Tulasīdāsa (narrator)</span></span><span class="chandas"><span class="lang-mr">छंद &middot; <span class="deva">चौपाई</span></span><span class="lang-sep"> &middot; </span><span class="lang-en">Chandas &middot; Caupāī</span></span></div>
+<div class="verse-block">
+  <div class="deva verse-deva">फिरत सनेहँ मगन सुख अपनें।<br>नाम प्रसाद सोच नहिं सपनें॥</div>
+  <div class="verse-iast">phirata sanēha̐ magana sukha apanē̐.<br>nāma prasāda sōca nahi̐ sapanē̐..</div>
+  <div class="verse-vigraha"><div class="lbl">&#x092a;&#x0926;&#x0935;&#x093f;&#x091a;&#x094d;&#x091b;&#x0947;&#x0926; &middot; pada-viccheda (word separation)</div><div class="deva">फिरत सनेहँ मगन । सुख अपनें ।<br>नाम प्रसाद । सोच नहिं सपनें ॥</div><div class="vig-iast">phirata sanēha̐ magana . sukha apanē̐ .<br>nāma prasāda sōca nahi̐ sapanē̐ ..</div></div>
+  <div class="verse-vigraha"><div class="lbl">&#x0905;&#x0928;&#x094d;&#x0935;&#x092f; &middot; anvaya (prose order)</div><div class="deva">फिरत सनेहँ मगन सुख अपनें नाम प्रसाद सोच नहिं सपनें ।</div><div class="vig-iast">phirata sanehaṃ magana sukha apaneṃ nāma prasāda soca nahiṃ sapaneṃ ।</div></div>
+  <div class="verse-trans"><div class="lang-en"><div class="trans-label">English</div><p>They move about absorbed in love, in joy that is their own; by the Name&#x27;s grace they know no anxiety even in dream.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>ते प्रेमात मग्न, स्वतःच्या सुखात संचार करतात; नामाच्या कृपेने त्यांना स्वप्नातही चिंता नसते.</p></div></div>
+</div>
+
+<h2><span class="bl-en lang-en">Word by word</span><span class="bl-mr lang-mr">शब्दार्थ</span></h2>
+
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">फिरत</span>
+    <span class="word-iast">phirata</span>
+  </div>
+  <div><span class="word-grammar">present participle</span></div>
+  
+  <p class="word-meaning lang-en">moving about, wandering</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संचार करतात</p>
+  <div class="word-usage">
+    <div class="deva">मगन फिरत हरि ध्याना।</div>
+    <div class="usage-iast">magana phirata hari dhyānā.</div>
+    <div class="usage-meaning lang-en">Absorbed, he moves in Hari&#x27;s meditation.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग्न होऊन तो हरिध्यानात संचार करतो.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सनेहँ</span>
+    <span class="word-iast">sanēha̐</span>
+  </div>
+  <div><span class="word-grammar">noun masculine (oblique)</span></div>
+  
+  <p class="word-meaning lang-en">in love, in affection</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>प्रेमात</p>
+  <div class="word-usage">
+    <div class="deva">सनेहँ मगन संत।</div>
+    <div class="usage-iast">sanēha̐ magana santa.</div>
+    <div class="usage-meaning lang-en">The saint is absorbed in love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>संत प्रेमात मग्न आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">मगन</span>
+    <span class="word-iast">magana</span>
+  </div>
+  <div><span class="word-grammar">adjective</span></div>
+  
+  <p class="word-meaning lang-en">absorbed, immersed</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>मग्न</p>
+  <div class="word-usage">
+    <div class="deva">प्रेम मगन मन मोरा।</div>
+    <div class="usage-iast">prēma magana mana mōrā.</div>
+    <div class="usage-meaning lang-en">My mind is absorbed in love.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>माझे मन प्रेमात मग्न आहे.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सपनें</span>
+    <span class="word-iast">sapanē̐</span>
+  </div>
+  <div><span class="word-grammar">noun neuter (oblique)</span></div>
+  
+  <p class="word-meaning lang-en">in dream</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नात</p>
+  <div class="word-usage">
+    <div class="deva">सपनेंहुँ सोच न होई।</div>
+    <div class="usage-iast">sapanē̐hu̐ sōca na hōī.</div>
+    <div class="usage-meaning lang-en">Even in dream there is no anxiety.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>स्वप्नातही चिंता नसते.</div>
+  </div>
+</article>
+<article class="word">
+  <div class="word-head">
+    <span class="deva word-deva">सोच</span>
+    <span class="word-iast">sōca</span>
+  </div>
+  <div><span class="word-grammar">noun feminine</span></div>
+  
+  <p class="word-meaning lang-en">anxiety, worry, care</p><p class="word-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंता</p>
+  <div class="word-usage">
+    <div class="deva">सोच तजि हरि भजै।</div>
+    <div class="usage-iast">sōca taji hari bhajai.</div>
+    <div class="usage-meaning lang-en">Abandoning worry, he worships Hari.</div><div class="usage-meaning lang-mr"><span class="trans-label">मराठी &middot; </span>चिंता सोडून तो हरीचे भजन करतो.</div>
+  </div>
+</article>
+
+<h2><span class="bl-en lang-en">Spiritual meaning</span><span class="bl-mr lang-mr">आध्यात्मिक अर्थ</span></h2>
+<div class="lang-en"><div class="trans-label">English</div><p>The portrait of the Name&#x27;s victor: &#x27;phirata sanēha̐ magana sukha apanē̐&#x27; — he WALKS AROUND (phirata, in the world, not in a cave), absorbed in love, in joy that is &#x27;apanē&#x27; — HIS OWN, not borrowed, not dependent on Ayodhyā&#x27;s throne or the war&#x27;s outcome. &#x27;Nāma prasāda sōca nahi̐ sapanē̐&#x27; — by the Name&#x27;s grace, no anxiety even in DREAM: the unconscious itself is pacified. The avatāra&#x27;s servants won a kingdom; the Name&#x27;s servants win the night.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>नामाच्या विजेत्याचे चित्र: &#x27;फिरत सनेहँ मगन सुख अपनेँ&#x27; — तो संचार करतो (फिरत, जगात, गुहेत नव्हे), प्रेमात मग्न, &#x27;अपनेँ&#x27; — स्वतःच्या — आनंदात, उसने घेतलेल्या नाही, अयोध्येच्या सिंहासनावर वा युद्धाच्या निकालावर अवलंबून नाही. &#x27;नाम प्रसाद सोच नहिँ सपनेँ&#x27; — नामाच्या कृपेने स्वप्नातही चिंता नाही: अचेतनच शांत झाले आहे. अवताराच्या सेवकांनी राज्य जिंकले; नामाच्या सेवकांनी रात्र जिंकली.</p></div>
+
+<h2><span class="bl-en lang-en">Commentaries</span><span class="bl-mr lang-mr">टीका</span></h2>
+<div class="commentary"><div class="src">Gītā Press ṭīkā (Hanuman Prasad Poddar)</div><div class="lang-en"><div class="trans-label">English</div><p>Poddar notes &#x27;apanē&#x27; (one&#x27;s own): the joy of the Name&#x27;s servant is not contingent — not on victory, coronation, or circumstance, but owned, interior, portable. &#x27;Phirata&#x27; (moving about) shows it survives the marketplace, not only the temple. And &#x27;sapanē̐&#x27; (in dream) is the ṭīkā&#x27;s test of realisation: waking peace can be performed, but dream-peace cannot be faked — the Name pacifies even the unconscious.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>पोद्दार &#x27;अपनेँ&#x27; (स्वतःचे) नोंदवतात: नामाच्या सेवकाचा आनंद आकस्मिक नाही — विजय, राज्याभिषेक वा परिस्थितीवर अवलंबून नाही, तर मालकीचा, आंतरिक, सुवाह्य. &#x27;फिरत&#x27; (संचार करतो) दाखवते की तो बाजारातही टिकतो, फक्त मंदिरात नव्हे. आणि &#x27;सपनेँ&#x27; (स्वप्नात) ही टीकेची साक्षात्काराची कसोटी आहे: जागेपणाची शांती सादर करता येते, पण स्वप्नातील शांती खोटी करता येत नाही — नाम अचेतनालाही शांत करते.</p></div></div><div class="commentary"><div class="src">Kathā tradition (Morari Bapu)</div><div class="lang-en"><div class="trans-label">English</div><p>In kathā this is the verse of the fearless life: &#x27;sōca nahi̐ sapanē̐&#x27; — no worry even in dream. Bapu&#x27;s pastoral reading: anxiety is the tax the mind pays on the future; the Name&#x27;s servant is exempt, asleep and awake. The verse, he says, describes not a saint in samādhi but a servant &#x27;phirata&#x27; — walking, working, living — whose nights are as peaceful as his days because the Name stands guard over both.</p></div><div class="lang-mr"><div class="trans-label">मराठी</div><p>कथेत हा निर्भय जीवनाचा श्लोक आहे: &#x27;सोच नहिँ सपनेँ&#x27; — स्वप्नातही चिंता नाही. बापूंचे पाळकीय वाचन: चिंता हा मन भविष्यावर भरते तो कर आहे; नामाचा सेवक त्यातून मुक्त आहे, झोपेत आणि जागेपणी. श्लोक, ते म्हणतात, समाधीतील संताचे वर्णन करत नाही तर &#x27;फिरत&#x27; — चालणारा, काम करणारा, जगणारा — सेवकाचे वर्णन करतो ज्याच्या रात्री त्याच्या दिवसांइतक्याच शांत आहेत कारण नाम दोघांवरही पहारा देते.</p></div></div>
+
+<div class="pagenav"><a href="verse-295.html"><div class="lbl"><span class="bl-en lang-en">← Previous</span><span class="bl-mr lang-mr">← मागील</span></div><div>Bālakāṇḍa Chaupaī (after Dohā 24)</div></a><a class="next" href="verse-297.html"><div class="lbl"><span class="bl-en lang-en">Next →</span><span class="bl-mr lang-mr">पुढील →</span></div><div>Bālakāṇḍa Dohā 25</div></a></div>
+
+<div class="jayjay end deva">॥ जय सियाराम ॥</div>
+<div class="footer"><span class="bl-en lang-en">Rāmcharitmānas Study &middot; a local library &mdash; works offline, no internet needed.</span><span class="bl-mr lang-mr">रामचरितमानस अभ्यास &middot; स्थानिक ग्रंथालय &mdash; ऑफलाइन चालते, इंटरनेट लागत नाही.</span></div>
+</div>
+
+<script>
+(function(){
+  var LANG_KEY = 'ramayana-lang';
+  function applyLang(l){
+    document.body.setAttribute('data-lang', l);
+    var btns = document.querySelectorAll('[data-setlang]');
+    for(var i = 0; i < btns.length; i++)
+      btns[i].classList.toggle('on', btns[i].getAttribute('data-setlang') === l);
+    try { localStorage.setItem(LANG_KEY, l); } catch(e) {}
+  }
+  var initLang = 'both';
+  try { initLang = localStorage.getItem(LANG_KEY) || 'both'; } catch(e) {}
+  applyLang(initLang);
+  document.addEventListener('click', function(e){
+    var b = e.target.closest ? e.target.closest('[data-setlang]') : null;
+    if(b) applyLang(b.getAttribute('data-setlang'));
+  });
+})();
+</script>
+
+</body>
+</html>
